@@ -1,0 +1,75 @@
+graph TB
+    subgraph CheckIn["P0 - Check-In and Presence Engine - AKS"]
+        CI["P0 - Check-In Service"]
+
+        subgraph Types["Check-In Types"]
+            TEMP["P0 - Temporary - Momentary, Expires on Leave"]
+            FIXED["P0 - Fixed - Ongoing Affiliation, Always-On"]
+        end
+
+        subgraph Modes["P0 - 4 Check-In Modes"]
+            M1["P0 - Solo Receptive - I am here, open to connect"]
+            M2["P0 - Solo Active - I am here doing X, join me"]
+            M3["P0 - Group Receptive - Open Table, seats available"]
+            M4["P0 - Group Active - We are doing X, join us"]
+        end
+
+        subgraph Visibility["Network Rings and Visibility"]
+            R1["P0 - Close Circles Only"]
+            R2["P0 - Friends and Family"]
+            R3["P0 - Friends of Friends"]
+            R4["P0 - Specific Communities"]
+            R5["P0 - Open to Everyone"]
+        end
+
+        GEO["P0 - Geo-Verification - Must Be Physically Present"]
+        INTENT["P0 - Intent Signaling - What, How Long, With Whom"]
+        CONSOLIDATE["P0 - Connection Consolidation - Pending until IRL Met"]
+    end
+
+    subgraph Data["P0 - Data"]
+        COSMOS_GEO["P0 - Cosmos DB Geospatial - Check-ins, Location Events"]
+        REDIS["P0 - Azure Cache for Redis - Real-time Presence"]
+        EH["P0 - Azure Event Hubs - Check-in Stream"]
+    end
+
+    CI --> Types
+    CI --> Modes
+    CI --> Visibility
+    CI --> GEO
+    CI --> INTENT
+    CI --> CONSOLIDATE
+    CI --> COSMOS_GEO
+    CI --> REDIS
+    CI --> EH
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style CI fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style TEMP fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style FIXED fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style M1 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style M2 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style M3 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style M4 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style GEO fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style INTENT fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CONSOLIDATE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COSMOS_GEO fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style REDIS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style EH fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style R1 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style R2 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style R3 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style R4 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style R5 fill:#1a7a3c,color:#fff,stroke:#0f5c2c

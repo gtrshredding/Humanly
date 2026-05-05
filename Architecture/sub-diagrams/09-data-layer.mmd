@@ -1,0 +1,62 @@
+graph TB
+    subgraph NoSQL["P0 - NoSQL Data Layer - Azure Cosmos DB"]
+
+        subgraph CoreAPI["P0 - Cosmos DB Core API - Document Store"]
+            USERS["P0 - Users and Profiles Collection"]
+            GATHERINGS["P0 - Gatherings and Events Collection"]
+            SPHERES["P0 - Spheres and Communities Collection"]
+            CONTENT["P1 - Anchored Content - Stories, Notes, Place Walls"]
+            REWARDS["P2 - Badges, Tags, Points Collection"]
+        end
+
+        subgraph GremlinAPI["P0 - Cosmos DB Gremlin API - Graph Store"]
+            NODES["P0 - Nodes - Users, Spheres, Places, Interactions"]
+            EDGES["P0 - Edges - Connections, Memberships, Interactions"]
+            WEIGHTS["P0 - Edge Weights - Pending vs Consolidated IRL"]
+        end
+
+        subgraph GeoAPI["P0 - Cosmos DB Geospatial - Location Store"]
+            CHECKINS["P0 - Check-in Events with Geo Coordinates"]
+            HEATMAP["P0 - Heatmap Aggregation Data"]
+            PRESENCE["P0 - Real-time Presence Records"]
+        end
+    end
+
+    subgraph Supporting["Supporting Data Services"]
+        REDIS["P0 - Azure Cache for Redis - Sessions, Live Presence"]
+        BLOB["P1 - Azure Blob Storage - Media, Photos, Stories"]
+        ADLS["P3 - Azure Data Lake Gen2 - Raw Behavioral Data, ML Training"]
+    end
+
+    CoreAPI --> REDIS
+    GeoAPI --> REDIS
+    CoreAPI --> BLOB
+    CoreAPI --> ADLS
+    GremlinAPI --> ADLS
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style USERS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style GATHERINGS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style SPHERES fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style NODES fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style EDGES fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style WEIGHTS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CHECKINS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style HEATMAP fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style PRESENCE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style REDIS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CONTENT fill:#e8a020,color:#fff,stroke:#b87a10
+    style BLOB fill:#e8a020,color:#fff,stroke:#b87a10
+    style REWARDS fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style ADLS fill:#9b59b6,color:#fff,stroke:#7d3c98

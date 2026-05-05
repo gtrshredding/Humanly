@@ -1,0 +1,69 @@
+graph TB
+    subgraph MapEngine["P0 - Living Map Engine - AKS"]
+        MS["P0 - Map Service"]
+
+        subgraph Layers["P0 - Map Visualization Layers"]
+            HEAT["P0 - Heat Layer - Social Energy Gradients"]
+            PULSE["P0 - Pulse Layer - Real-time Activity Spikes"]
+            SPHERE_L["P0 - Sphere Layer - Community Zones"]
+            PEOPLE["P0 - People Layer - Anonymized Presence"]
+            OPP["P0 - Opportunity Layer - Joinable Events"]
+            RHYTHM["P0 - Rhythm Layer - Recurring Patterns"]
+        end
+
+        subgraph Privacy["P0 - Privacy Controls"]
+            THRESH["P0 - Min User Threshold for Aggregation"]
+            NOLOC["P0 - No Exact Location Without Consent"]
+            RINGS["P0 - Visibility Ring Filtering"]
+        end
+
+        CTX["P0 - Contextual Actions - Check-in, Send Vibe, RSVP"]
+    end
+
+    subgraph Realtime["P0 - Real-Time Infrastructure"]
+        SIGNALR["P0 - Azure SignalR Service - Live Updates"]
+        ASA["P0 - Azure Stream Analytics - Heatmap Aggregation"]
+        EH["P0 - Azure Event Hubs - Location Event Stream"]
+    end
+
+    subgraph Data["P0 - Data"]
+        COSMOS_GEO["P0 - Cosmos DB Geospatial - Check-ins, Heatmap"]
+        REDIS["P0 - Azure Cache for Redis - Live Presence Cache"]
+    end
+
+    MS --> Layers
+    MS --> Privacy
+    MS --> CTX
+    EH --> ASA
+    ASA --> COSMOS_GEO
+    ASA --> REDIS
+    SIGNALR --> MS
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style MS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style HEAT fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style PULSE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style SPHERE_L fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style PEOPLE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style OPP fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style RHYTHM fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style THRESH fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style NOLOC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style RINGS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CTX fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COSMOS_GEO fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style REDIS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style SIGNALR fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style ASA fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style EH fill:#1a7a3c,color:#fff,stroke:#0f5c2c

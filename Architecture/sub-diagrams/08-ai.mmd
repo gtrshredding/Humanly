@@ -1,0 +1,88 @@
+graph TB
+    subgraph AILayer["AI Layer - Five-Stack Intelligence"]
+
+        subgraph L2["Layer 2 - P0 - Graph Intelligence"]
+            GDB["P0 - Cosmos DB Gremlin API"]
+            FOF["P0 - Friends of Friends"]
+            COMM_DISC["P0 - Community Discovery"]
+            BRIDGE["P0 - Social Bridge Identification"]
+        end
+
+        subgraph L5["Layer 5 - P0 - Semantic Understanding"]
+            SRCH["P0 - Azure AI Search"]
+            NLP["P0 - NLP - Interest Inference"]
+            SEMANTIC["P0 - Semantic Matching"]
+            ONBOARD_AI["P0 - Onboarding Signal Extraction"]
+        end
+
+        subgraph L1["Layer 1 - P1 - Machine Learning - Behavioral"]
+            AML["P1 - Azure Machine Learning"]
+            COMPAT["P1 - Compatibility Prediction"]
+            RECENG["P1 - Recommendation Optimization"]
+            PREDICT["P1 - Predictive Intelligence - Time-series Models"]
+        end
+
+        subgraph L3["Layer 3 - P1 - Auto-Pilot - Ambient Intelligence"]
+            AUTOPILOT["P1 - Auto-Pilot Engine"]
+            CTX_ENG["P1 - Context Engine - Location, Time, Mood, Intent"]
+            SCHED["P1 - Scheduling Optimizer"]
+            NUDGE["P1 - Nudge Engine - Timely, Non-intrusive"]
+        end
+
+        subgraph L4["Layer 4 - P2 and P3 - Generative AI"]
+            AOAI["P2 - Azure OpenAI Service"]
+            CUPID["P2 - Cupid Mode - Multi-agent Orchestration"]
+            COMPANION["P3 - Companion Mode - Conversational Coach"]
+            ICEBREAK["P2 - Contextual Ice-breakers"]
+        end
+    end
+
+    subgraph Data["Shared Data Layer"]
+        COSMOS_DOC["P0 - Cosmos DB Core API"]
+        COSMOS_GRAPH["P0 - Cosmos DB Gremlin API"]
+        ADLS["P3 - Azure Data Lake Gen2 - ML Training"]
+    end
+
+    AML --> ADLS
+    GDB --> COSMOS_GRAPH
+    SRCH --> COSMOS_DOC
+    AOAI --> COSMOS_DOC
+    AUTOPILOT --> CTX_ENG
+    CUPID --> AOAI
+    COMPANION --> AOAI
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style GDB fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style FOF fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COMM_DISC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style BRIDGE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style SRCH fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style NLP fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style SEMANTIC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style ONBOARD_AI fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COSMOS_DOC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COSMOS_GRAPH fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style AML fill:#e8a020,color:#fff,stroke:#b87a10
+    style COMPAT fill:#e8a020,color:#fff,stroke:#b87a10
+    style RECENG fill:#e8a020,color:#fff,stroke:#b87a10
+    style PREDICT fill:#e8a020,color:#fff,stroke:#b87a10
+    style AUTOPILOT fill:#e8a020,color:#fff,stroke:#b87a10
+    style CTX_ENG fill:#e8a020,color:#fff,stroke:#b87a10
+    style SCHED fill:#e8a020,color:#fff,stroke:#b87a10
+    style NUDGE fill:#e8a020,color:#fff,stroke:#b87a10
+    style AOAI fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style CUPID fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style COMPANION fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style ICEBREAK fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style ADLS fill:#9b59b6,color:#fff,stroke:#7d3c98

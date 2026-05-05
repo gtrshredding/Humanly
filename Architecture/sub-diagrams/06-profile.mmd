@@ -1,0 +1,56 @@
+graph TB
+    subgraph Profile["P0 - Profile and User Service - AKS"]
+        US["P0 - User Service"]
+
+        subgraph Layers["Profile Data Layers"]
+            IDENTITY["P0 - Identity Layer - Name, Photo Carousel, City, Facets"]
+            ACTIVITY["P0 - Activity Layer - Last 7 Days and Next 7 Days"]
+            RELATIONAL["P0 - Relational Layer - Common People, Spheres, Interests"]
+            CONTENT["P1 - Content Layer - Anchored Stories, Check-in Notes"]
+            FOOTPRINT["P2 - Social Footprint Layer - Private Streaks and Paths"]
+        end
+
+        subgraph Trust["Trust and Verification"]
+            TSCORE["P0 - Trust Score - Behavioral, Asymmetric, Never Public"]
+            BADGES["P2 - Badges - Verified Host, Community Catalyst"]
+            TAGS["P2 - Tags - Functional Trust Signals"]
+        end
+
+        ONBOARD["P0 - Onboarding Engine - Deep Anthropological Understanding"]
+    end
+
+    subgraph Data["P0 - Data"]
+        COSMOS_DOC["P0 - Cosmos DB Core API - User Profiles"]
+        REDIS["P0 - Azure Cache for Redis - Session and Active Profile"]
+    end
+
+    US --> Layers
+    US --> Trust
+    US --> ONBOARD
+    US --> COSMOS_DOC
+    US --> REDIS
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style US fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style IDENTITY fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style ACTIVITY fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style RELATIONAL fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style TSCORE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style ONBOARD fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COSMOS_DOC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style REDIS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CONTENT fill:#e8a020,color:#fff,stroke:#b87a10
+    style FOOTPRINT fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style BADGES fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style TAGS fill:#9b59b6,color:#fff,stroke:#7d3c98

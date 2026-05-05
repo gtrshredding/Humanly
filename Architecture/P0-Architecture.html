@@ -1,0 +1,1799 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Humanly — P0 Architecture</title>
+  <style>
+
+html {
+color: #1a1a1a;
+background-color: #fdfdfd;
+}
+body {
+margin: 0 auto;
+max-width: 36em;
+padding-left: 50px;
+padding-right: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+hyphens: auto;
+overflow-wrap: break-word;
+text-rendering: optimizeLegibility;
+font-kerning: normal;
+}
+@media (max-width: 600px) {
+body {
+font-size: 0.9em;
+padding: 12px;
+}
+h1 {
+font-size: 1.8em;
+}
+}
+@media print {
+html {
+background-color: white;
+}
+body {
+background-color: transparent;
+color: black;
+font-size: 12pt;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+}
+p {
+margin: 1em 0;
+}
+a {
+color: #1a1a1a;
+}
+a:visited {
+color: #1a1a1a;
+}
+img {
+max-width: 100%;
+}
+svg {
+height: auto;
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+margin-top: 1.4em;
+}
+h5, h6 {
+font-size: 1em;
+font-style: italic;
+}
+h6 {
+font-weight: normal;
+}
+ol, ul {
+padding-left: 1.7em;
+margin-top: 1em;
+}
+li > ol, li > ul {
+margin-top: 0;
+}
+blockquote {
+margin: 1em 0 1em 1.7em;
+padding-left: 1em;
+border-left: 2px solid #e6e6e6;
+color: #606060;
+}
+code {
+white-space: pre-wrap;
+font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+font-size: 85%;
+margin: 0;
+hyphens: manual;
+}
+pre {
+margin: 1em 0;
+overflow: auto;
+}
+pre code {
+padding: 0;
+overflow: visible;
+overflow-wrap: normal;
+}
+.sourceCode {
+background-color: transparent;
+overflow: visible;
+}
+hr {
+border: none;
+border-top: 1px solid #1a1a1a;
+height: 1px;
+margin: 1em 0;
+}
+table {
+margin: 1em 0;
+border-collapse: collapse;
+width: 100%;
+overflow-x: auto;
+display: block;
+font-variant-numeric: lining-nums tabular-nums;
+}
+table caption {
+margin-bottom: 0.75em;
+}
+tbody {
+margin-top: 0.5em;
+border-top: 1px solid #1a1a1a;
+border-bottom: 1px solid #1a1a1a;
+}
+th {
+border-top: 1px solid #1a1a1a;
+padding: 0.25em 0.5em 0.25em 0.5em;
+}
+td {
+padding: 0.125em 0.5em 0.25em 0.5em;
+}
+header {
+margin-bottom: 4em;
+text-align: center;
+}
+#TOC li {
+list-style: none;
+}
+#TOC ul {
+padding-left: 1.3em;
+}
+#TOC > ul {
+padding-left: 0;
+}
+#TOC a:not(:hover) {
+text-decoration: none;
+}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  @import url(&#39;https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap&#39;);
+
+  :root {
+    --green: #1a7a3c;
+    --blue: #0078d4;
+    --border: #e2e8f0;
+    --bg-code: #f8fafc;
+    --text: #1a202c;
+    --muted: #64748b;
+  }
+
+  @page {
+    size: A4;
+    margin: 2.2cm 2.4cm 2.2cm 2.4cm;
+    @bottom-right {
+      content: &quot;Humanly — P0 Architecture  |  Page &quot; counter(page) &quot; of &quot; counter(pages);
+      font-size: 8pt;
+      color: var(--muted);
+      font-family: Inter, sans-serif;
+    }
+    @top-left {
+      content: &quot;CONFIDENTIAL — INTERNAL USE ONLY&quot;;
+      font-size: 7.5pt;
+      color: var(--muted);
+      font-family: Inter, sans-serif;
+      letter-spacing: 0.05em;
+    }
+  }
+
+  @page :first {
+    @bottom-right { content: &quot;&quot;; }
+    @top-left { content: &quot;&quot;; }
+  }
+
+  body {
+    font-family: Inter, -apple-system, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.7;
+    color: var(--text);
+    max-width: 100%;
+  }
+
+  /* Cover-style first heading */
+  h1:first-of-type {
+    font-size: 26pt;
+    font-weight: 700;
+    color: var(--green);
+    border-bottom: 3px solid var(--green);
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 6px;
+  }
+
+  h1 { font-size: 18pt; font-weight: 700; color: var(--green); margin-top: 32px; border-bottom: 2px solid var(--border); padding-bottom: 6px; }
+  h2 { font-size: 13pt; font-weight: 600; color: var(--blue); margin-top: 24px; margin-bottom: 6px; }
+  h3 { font-size: 11pt; font-weight: 600; color: var(--text); margin-top: 18px; margin-bottom: 4px; }
+
+  p { margin: 6px 0 10px 0; }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.5pt;
+    margin: 14px 0 18px 0;
+    page-break-inside: avoid;
+  }
+  thead tr {
+    background-color: var(--green);
+    color: #fff;
+  }
+  thead th {
+    padding: 7px 10px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 9pt;
+    letter-spacing: 0.02em;
+  }
+  tbody tr:nth-child(even) { background-color: #f0faf4; }
+  tbody tr:nth-child(odd)  { background-color: #ffffff; }
+  tbody td {
+    padding: 6px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  /* Code blocks */
+  pre {
+    background: var(--bg-code);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--green);
+    border-radius: 4px;
+    padding: 12px 14px;
+    font-family: &#39;JetBrains Mono&#39;, &#39;Courier New&#39;, monospace;
+    font-size: 8.5pt;
+    line-height: 1.5;
+    overflow-x: auto;
+    page-break-inside: avoid;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  code {
+    font-family: &#39;JetBrains Mono&#39;, &#39;Courier New&#39;, monospace;
+    font-size: 8.5pt;
+    background: var(--bg-code);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    padding: 1px 4px;
+  }
+  pre code { background: none; border: none; padding: 0; }
+
+  /* Lists */
+  ul, ol { margin: 6px 0 10px 0; padding-left: 22px; }
+  li { margin-bottom: 3px; }
+
+  /* Horizontal rule */
+  hr { border: none; border-top: 2px solid var(--border); margin: 28px 0; }
+
+  /* Blockquote */
+  blockquote {
+    border-left: 4px solid var(--blue);
+    margin: 12px 0;
+    padding: 8px 14px;
+    background: #eff6ff;
+    color: #1e3a5f;
+    border-radius: 0 4px 4px 0;
+  }
+
+  /* Page breaks before major sections */
+  h1 { page-break-before: always; }
+  h1:first-of-type { page-break-before: avoid; }
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Humanly — P0 Architecture</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#humanly-p0-architecture-document" id="toc-humanly-p0-architecture-document">Humanly — P0 Architecture
+Document</a>
+<ul>
+<li><a href="#overview" id="toc-overview">1. Overview</a></li>
+<li><a href="#client-layer" id="toc-client-layer">2. Client
+Layer</a></li>
+<li><a href="#identity-and-auth" id="toc-identity-and-auth">3. Identity
+and Auth</a></li>
+<li><a href="#social-graph-engine" id="toc-social-graph-engine">4.
+Social Graph Engine</a></li>
+<li><a href="#user-profile-service" id="toc-user-profile-service">5.
+User Profile Service</a></li>
+<li><a href="#gathering-service" id="toc-gathering-service">6. Gathering
+Service</a></li>
+<li><a href="#check-in-and-presence-engine" id="toc-check-in-and-presence-engine">7. Check-In and Presence
+Engine</a></li>
+<li><a href="#living-map-engine" id="toc-living-map-engine">8. Living
+Map Engine</a></li>
+<li><a href="#ai-layer-p0-components" id="toc-ai-layer-p0-components">9.
+AI Layer — P0 Components</a></li>
+<li><a href="#real-time-infrastructure" id="toc-real-time-infrastructure">10. Real-Time Infrastructure</a></li>
+<li><a href="#nosql-data-layer" id="toc-nosql-data-layer">11. NoSQL Data
+Layer</a></li>
+<li><a href="#trust-safety-and-privacy" id="toc-trust-safety-and-privacy">12. Trust, Safety and Privacy</a></li>
+<li><a href="#observability-and-devops" id="toc-observability-and-devops">13. Observability and DevOps</a></li>
+<li><a href="#service-dependency-map" id="toc-service-dependency-map">14. Service Dependency Map</a></li>
+<li><a href="#infrastructure-sizing-p0-baseline" id="toc-infrastructure-sizing-p0-baseline">15. Infrastructure Sizing —
+P0 Baseline</a></li>
+<li><a href="#what-is-explicitly-out-of-scope-for-p0" id="toc-what-is-explicitly-out-of-scope-for-p0">16. What Is Explicitly
+Out of Scope for P0</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="humanly-p0-architecture-document">Humanly — P0 Architecture
+Document</h1>
+<p>Version: 1.0 | Date: March 2026 Classification: Confidential —
+Internal Use Only Scope: MVP (P0) components only. P1/P2/P3 items are
+referenced for context but not specified here.</p>
+<hr />
+<h2 id="overview">1. Overview</h2>
+<p>This document defines the detailed architecture for all P0
+(must-have) components of the Humanly platform. P0 represents the
+minimum viable system required to deliver the core promise: a social
+operating system that helps people connect in real life.</p>
+<h3 id="p0-design-principles">1.1 P0 Design Principles</h3>
+<p>Every P0 decision is governed by four constraints from the BRD:</p>
+<ol type="1">
+<li>IRL-First — every feature must move people toward real-life
+interaction, not away from it.</li>
+<li>Safety by Default — identity verification and trust scoring are
+non-negotiable from day one.</li>
+<li>Privacy Compliant — GDPR and CCPA compliance is built in, not bolted
+on.</li>
+<li>Graph-Centric — the social graph is the foundation; every other
+system reads from or writes to it.</li>
+</ol>
+<h3 id="p0-component-summary">1.2 P0 Component Summary</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>#</th>
+<th>Component</th>
+<th>Azure Services</th>
+<th>BRD Pillar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Client Layer</td>
+<td>Mobile (iOS/Android), Web, Bots</td>
+<td>Pillar 17</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Edge and Gateway</td>
+<td>Azure Front Door, CDN, API Management</td>
+<td>Pillar 18</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Identity and Auth</td>
+<td>Azure AD B2C, Key Vault</td>
+<td>Pillar 13</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Social Graph Engine</td>
+<td>AKS, Cosmos DB Gremlin API</td>
+<td>Pillar 9, 18</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Sphere and Community Service</td>
+<td>AKS, Cosmos DB Core API</td>
+<td>Pillar 7</td>
+</tr>
+<tr>
+<td>6</td>
+<td>User Profile Service</td>
+<td>AKS, Cosmos DB Core API, Redis</td>
+<td>Pillar 17</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Gathering Service</td>
+<td>AKS, Cosmos DB Core + Geo API</td>
+<td>Pillar 3, 11</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Check-In and Presence Engine</td>
+<td>AKS, Cosmos DB Geo, Redis, Event Hubs</td>
+<td>Pillar 10, 15</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Living Map Engine</td>
+<td>AKS, SignalR, Stream Analytics, Event Hubs</td>
+<td>Pillar 8</td>
+</tr>
+<tr>
+<td>10</td>
+<td>AI Layer (Graph + Semantic)</td>
+<td>Cosmos DB Gremlin, Azure AI Search</td>
+<td>Pillar 9</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Real-Time Infrastructure</td>
+<td>Event Hubs, Stream Analytics, SignalR, Service Bus</td>
+<td>Pillar 8, 10</td>
+</tr>
+<tr>
+<td>12</td>
+<td>NoSQL Data Layer</td>
+<td>Cosmos DB (3 APIs), Redis Cache</td>
+<td>Pillar 18</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Trust and Safety Engine</td>
+<td>AKS, Azure Policy, Key Vault</td>
+<td>Pillar 13, 14</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Observability and DevOps</td>
+<td>Azure Monitor, App Insights, Azure DevOps</td>
+<td>Pillar 18</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="client-layer">2. Client Layer</h2>
+<h3 id="scope-p0">2.1 Scope (P0)</h3>
+<ul>
+<li>Mobile App — iOS and Android (React Native or Flutter)</li>
+<li>Web App — React / Next.js (progressive web app)</li>
+<li>Messaging Bots — WhatsApp, Telegram, SMS (for GTM cold-start)</li>
+</ul>
+<p>Wearables (Apple Watch, smart glasses) are P3. The architecture must
+not preclude them — API contracts and data models must be wearable-ready
+from day one.</p>
+<h3 id="key-requirements">2.2 Key Requirements</h3>
+<ul>
+<li>All clients communicate exclusively through Azure API Management. No
+direct service calls.</li>
+<li>Clients handle proximity detection on-device (edge processing) and
+send only aggregated signals to the backend.</li>
+<li>The mobile app must support offline-first browsing of the map and
+profile data with background sync.</li>
+<li>Bot interface must support natural language commands: “Organize a
+board game night tonight with people my age nearby.”</li>
+</ul>
+<h3 id="azure-services">2.3 Azure Services</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Azure Front Door</td>
+<td>Global anycast routing, WAF, DDoS protection, SSL termination</td>
+</tr>
+<tr>
+<td>Azure CDN</td>
+<td>Static asset delivery, media caching</td>
+</tr>
+<tr>
+<td>Azure API Management</td>
+<td>Single entry point, rate limiting, JWT validation, versioning</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="identity-and-auth">3. Identity and Auth</h2>
+<h3 id="scope-p0-1">3.1 Scope (P0)</h3>
+<p>Progressive identity verification levels L0 through L2 must ship at
+launch. L3 and L4 are P1.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Level</th>
+<th>What Is Verified</th>
+<th>Unlocks</th>
+<th>Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L0</td>
+<td>Email and phone</td>
+<td>Browse map, explore communities</td>
+<td>Email/SMS OTP</td>
+</tr>
+<tr>
+<td>L1</td>
+<td>Real name, face, age</td>
+<td>Check-in, join open gatherings, create profile</td>
+<td>Selfie + ID match (automated)</td>
+</tr>
+<tr>
+<td>L2</td>
+<td>Community membership</td>
+<td>Community-specific features, see members</td>
+<td>Verification by community leader</td>
+</tr>
+</tbody>
+</table>
+<h3 id="azure-services-1">3.2 Azure Services</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Azure AD B2C</td>
+<td>Social login (Google, Apple), MFA, custom user flows for progressive
+verification</td>
+</tr>
+<tr>
+<td>Azure Key Vault</td>
+<td>Secrets, certificates, API keys — zero hardcoded credentials</td>
+</tr>
+</tbody>
+</table>
+<h3 id="key-design-decisions">3.3 Key Design Decisions</h3>
+<ul>
+<li>Custom B2C user flows enforce the progressive verification model.
+Users cannot skip levels.</li>
+<li>Identity tokens carry the user’s current verification level as a
+claim, consumed by all downstream services.</li>
+<li>Selfie + ID matching at L1 uses Azure AI Services (Face API) —
+result stored as a boolean flag, raw biometric data is never
+persisted.</li>
+<li>Key Vault references are used in all AKS workloads via the Secrets
+Store CSI driver.</li>
+</ul>
+<hr />
+<h2 id="social-graph-engine">4. Social Graph Engine</h2>
+<h3 id="scope-p0-2">4.1 Scope (P0)</h3>
+<p>The social graph is the technical moat. Everything else depends on
+it.</p>
+<p>Graph entities (nodes): - User - Sphere (community type) - Place
+(physical location) - Interaction (check-in, gathering, meeting)</p>
+<p>Graph relationships (edges): - User → User: <code>CONNECTED_TO</code>
+(weight: pending | consolidated) - User → Sphere:
+<code>MEMBER_OF</code>, <code>CHECKED_INTO</code> - User → Place:
+<code>VISITED</code>, <code>CHECKED_INTO</code> - Sphere → Sphere:
+<code>INTERCONNECTED_WITH</code> - User → Interaction:
+<code>PARTICIPATED_IN</code></p>
+<h3 id="graph-operations-p0">4.2 Graph Operations (P0)</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Friends of Friends traversal</td>
+<td>2-hop traversal to surface mutual connections</td>
+</tr>
+<tr>
+<td>Community Bridge Detection</td>
+<td>Identify users who belong to multiple spheres</td>
+</tr>
+<tr>
+<td>Weak Tie Identification</td>
+<td>Surface low-weight edges with high potential</td>
+</tr>
+<tr>
+<td>Cluster and Sphere Discovery</td>
+<td>Group users by shared sphere membership</td>
+</tr>
+<tr>
+<td>Cross-Sphere Interconnection</td>
+<td>“Someone from your gym is also in your coworking space”</td>
+</tr>
+</tbody>
+</table>
+<h3 id="connection-consolidation">4.3 Connection Consolidation</h3>
+<p>Online connections start as <code>PENDING</code> edges with weight 0.
+After both users confirm an in-person meeting (via geo-verified
+check-in), the edge is promoted to <code>CONSOLIDATED</code> with weight
+1+. Only consolidated edges are used for trust scoring and strong-tie
+recommendations.</p>
+<h3 id="azure-services-2">4.4 Azure Services</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Azure Kubernetes Service (AKS)</td>
+<td>Hosts the Social Graph Service microservice</td>
+</tr>
+<tr>
+<td>Cosmos DB Gremlin API</td>
+<td>Graph store — nodes, edges, weights, traversal queries</td>
+</tr>
+<tr>
+<td>Cosmos DB Core API</td>
+<td>Sphere metadata, community definitions</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sphere-ontology-p0">4.5 Sphere Ontology (P0)</h3>
+<p>The system ships with a pre-defined ontology for the following sphere
+types. Each encodes the social DNA of that environment — interaction
+types, verification method, and default visibility rules.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Sphere Type</th>
+<th>Interaction Types</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Church / Faith</td>
+<td>Service, connect group, prayer circle, volunteer mission</td>
+<td>Community leader</td>
+</tr>
+<tr>
+<td>Coworking Space</td>
+<td>Sprint, feedback circle, lunch hang, skill exchange</td>
+<td>Membership</td>
+</tr>
+<tr>
+<td>Gym / Sports</td>
+<td>Training partner, group session, post-workout social</td>
+<td>Membership</td>
+</tr>
+<tr>
+<td>Neighborhood</td>
+<td>Block party, shared table, park revival, favor exchange</td>
+<td>Residence</td>
+</tr>
+<tr>
+<td>University</td>
+<td>Study hang, rooftop jam, club meeting</td>
+<td>Enrollment</td>
+</tr>
+<tr>
+<td>Company</td>
+<td>Team lunch, cross-department mixer, mentorship</td>
+<td>Employer</td>
+</tr>
+<tr>
+<td>Hotel / Hostel</td>
+<td>City exploration, dinner group, local tips</td>
+<td>Stay</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="user-profile-service">5. User Profile Service</h2>
+<h3 id="scope-p0-3">5.1 Scope (P0)</h3>
+<p>Three of the five profile layers ship at P0. Content and Social
+Footprint layers are P1/P2.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Layer</th>
+<th>P0?</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identity Layer</td>
+<td>Yes</td>
+<td>Name, photo carousel (5-6 images), age range, city, primary
+facets</td>
+</tr>
+<tr>
+<td>Activity Layer</td>
+<td>Yes</td>
+<td>Last 7 days and next 7 days of real-life activity</td>
+</tr>
+<tr>
+<td>Relational Layer</td>
+<td>Yes</td>
+<td>What viewer and viewed have in common — people, spheres, places,
+interests</td>
+</tr>
+<tr>
+<td>Content Layer</td>
+<td>P1</td>
+<td>Anchored stories, check-in notes, place wall messages</td>
+</tr>
+<tr>
+<td>Social Footprint Layer</td>
+<td>P2</td>
+<td>Private streaks, paths, growth metrics</td>
+</tr>
+</tbody>
+</table>
+<h3 id="relational-layer">5.2 Relational Layer</h3>
+<p>This is the most important profile layer. The profile is not static —
+it is dynamically generated per viewer based on the social graph. When
+User A views User B’s profile, the system runs a graph query to surface
+shared nodes: mutual connections, shared spheres, common places visited,
+overlapping interests.</p>
+<h3 id="onboarding-engine-p0">5.3 Onboarding Engine (P0)</h3>
+<p>The onboarding must extract maximum signal from minimal interaction.
+P0 phases:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Phase</th>
+<th>What Is Gathered</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spark</td>
+<td>Name, city, what brought them here</td>
+<td>Conversational, welcoming</td>
+</tr>
+<tr>
+<td>Identity Sketch</td>
+<td>Age, primary spheres, 3 identity facets</td>
+<td>Interactive, visual</td>
+</tr>
+<tr>
+<td>Social Style</td>
+<td>Energy preferences, group size comfort, spontaneity tolerance</td>
+<td>Personality quiz feel</td>
+</tr>
+<tr>
+<td>Life Context</td>
+<td>Life stage, social satisfaction, what they wish they had more
+of</td>
+<td>AI-guided conversation</td>
+</tr>
+</tbody>
+</table>
+<p>Behavioral micro-signals (scroll speed, pause patterns, first taps)
+are captured silently from the first session and fed into the semantic
+layer.</p>
+<h3 id="trust-score-p0">5.4 Trust Score (P0)</h3>
+<p>The trust score is computed by the system and never displayed
+publicly. It is used internally to gate access to higher verification
+levels and filter recommendations.</p>
+<p>Inputs: - Verification level achieved - Check-in history (showed up
+to committed gatherings) - Post-interaction binary feedback received -
+Account age and activity consistency</p>
+<p>Design constraints: asymmetric (user never sees their own score),
+behavioral not judgmental, no star ratings.</p>
+<h3 id="azure-services-3">5.5 Azure Services</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AKS</td>
+<td>Hosts User Service microservice</td>
+</tr>
+<tr>
+<td>Cosmos DB Core API</td>
+<td>User profiles, onboarding data, trust score metadata</td>
+</tr>
+<tr>
+<td>Azure Cache for Redis</td>
+<td>Active session cache, profile hot-path reads</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="gathering-service">6. Gathering Service</h2>
+<h3 id="scope-p0-4">6.1 Scope (P0)</h3>
+<p>The gathering data model must be flexible enough to represent the
+full spectrum of social interactions — not just events.</p>
+<h3 id="flexible-event-model">6.2 Flexible Event Model</h3>
+<p>Every gathering is described across five dimensions:</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Formality</td>
+<td>Spontaneous drop-in → Structured event</td>
+</tr>
+<tr>
+<td>Scale</td>
+<td>1-on-1 → Small group (3-8) → Large gathering (50+)</td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>15-minute micro-moment → Multi-hour experience</td>
+</tr>
+<tr>
+<td>Purpose</td>
+<td>Social / fun → Professional → Civic / service → Spiritual</td>
+</tr>
+<tr>
+<td>Recurrence</td>
+<td>One-time → Ritual (weekly/monthly) → Always-on</td>
+</tr>
+</tbody>
+</table>
+<h3 id="calendar-sync-p0">6.3 Calendar Sync (P0)</h3>
+<ul>
+<li>Users connect their calendar (Google, Apple, Outlook) at
+onboarding.</li>
+<li>The system reads availability windows — never event content.</li>
+<li>Availability is used by the gathering service to surface relevant
+opportunities and by the AI layer (P1) for scheduling optimization.</li>
+</ul>
+<h3 id="meeting-proposal-interface-p0">6.4 Meeting Proposal Interface
+(P0)</h3>
+<p>When two users express mutual interest, the flow is: 1. Platform
+generates 2-3 real-life meeting options based on shared interests,
+availability, and nearby places. 2. The other person selects one or
+proposes an alternative. 3. A 48-hour time-limited logistics chat window
+opens for coordination only. 4. After the meeting, both users confirm it
+happened (geo-verified). 5. The connection edge is promoted from
+<code>PENDING</code> to <code>CONSOLIDATED</code> in the graph.</p>
+<h3 id="azure-services-4">6.5 Azure Services</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AKS</td>
+<td>Hosts Gathering Service microservice</td>
+</tr>
+<tr>
+<td>Cosmos DB Core API</td>
+<td>Gathering documents, RSVP records, availability windows</td>
+</tr>
+<tr>
+<td>Cosmos DB Geospatial</td>
+<td>Event location data, geo-queries for nearby gatherings</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="check-in-and-presence-engine">7. Check-In and Presence
+Engine</h2>
+<h3 id="scope-p0-5">7.1 Scope (P0)</h3>
+<p>The check-in system is the primary mechanism by which users write
+presence into the social graph. Every check-in is a node + edge creation
+event.</p>
+<h3 id="check-in-types">7.2 Check-In Types</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temporary</td>
+<td>Tied to a specific time and place. Expires when the user
+leaves.</td>
+</tr>
+<tr>
+<td>Fixed</td>
+<td>Ongoing affiliation — “I am part of this neighborhood / church /
+coworking space.” Always-on.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="four-check-in-modes-p0">7.3 Four Check-In Modes (P0)</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Solo Receptive</td>
+<td>“I am here, open to connect”</td>
+</tr>
+<tr>
+<td>Solo Active</td>
+<td>“I am here doing X — join me if you want”</td>
+</tr>
+<tr>
+<td>Group Receptive (Open Table)</td>
+<td>“We are here, we have space — join us”</td>
+</tr>
+<tr>
+<td>Group Active</td>
+<td>“We are doing X — one more person needed”</td>
+</tr>
+</tbody>
+</table>
+<h3 id="geo-verification">7.4 Geo-Verification</h3>
+<p>Users can only check in if they are physically present at the
+location. Verification uses device GPS cross-referenced with the place’s
+registered coordinates (within a configurable radius, default 100m).
+This is enforced server-side — the client sends a signed location token,
+not raw coordinates.</p>
+<h3 id="intent-signaling">7.5 Intent Signaling</h3>
+<p>Every check-in carries an intent payload: - Topic or activity (“open
+to talking about graphic design”) - Duration (“just for 15 minutes”) -
+Audience (“anyone from my coworking sphere”) - Visibility ring (close
+circles / friends of friends / open)</p>
+<h3 id="network-rings-and-visibility">7.6 Network Rings and
+Visibility</h3>
+<p>Every check-in includes a visibility configuration. Users choose one
+of five rings at check-in time — never by default:</p>
+<table>
+<thead>
+<tr>
+<th>Ring</th>
+<th>Audience</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Close Circles</td>
+<td>Verified connections only</td>
+</tr>
+<tr>
+<td>Friends and Family</td>
+<td>Direct connections</td>
+</tr>
+<tr>
+<td>Friends of Friends</td>
+<td>2-hop graph neighbors</td>
+</tr>
+<tr>
+<td>Specific Communities</td>
+<td>Members of selected spheres</td>
+</tr>
+<tr>
+<td>Open to Everyone</td>
+<td>All users within proximity</td>
+</tr>
+</tbody>
+</table>
+<h3 id="azure-services-5">7.7 Azure Services</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AKS</td>
+<td>Hosts Check-In Service microservice</td>
+</tr>
+<tr>
+<td>Cosmos DB Geospatial</td>
+<td>Check-in events with geo coordinates, TTL for temporary
+check-ins</td>
+</tr>
+<tr>
+<td>Azure Cache for Redis</td>
+<td>Real-time presence state, active check-in lookup</td>
+</tr>
+<tr>
+<td>Azure Event Hubs</td>
+<td>Check-in event stream — feeds the map and graph engines</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="living-map-engine">8. Living Map Engine</h2>
+<h3 id="scope-p0-6">8.1 Scope (P0)</h3>
+<p>The map is the most visually differentiating P0 feature. It is a
+real-time radar, compass, and heatmap — not a static event listing.</p>
+<h3 id="six-visualization-layers-all-p0">8.2 Six Visualization Layers
+(all P0)</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Layer</th>
+<th>What It Shows</th>
+<th>Privacy Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Heat</td>
+<td>Where social energy is building</td>
+<td>Aggregated — minimum user threshold enforced</td>
+</tr>
+<tr>
+<td>Pulse</td>
+<td>Real-time activity spikes</td>
+<td>Aggregated — animated ripples, no individual data</td>
+</tr>
+<tr>
+<td>Sphere</td>
+<td>Community zones on the map</td>
+<td>Colored zones by sphere type</td>
+</tr>
+<tr>
+<td>People</td>
+<td>Who is nearby and discoverable</td>
+<td>Anonymized presence indicators only</td>
+</tr>
+<tr>
+<td>Opportunity</td>
+<td>What you could join right now</td>
+<td>Highlighted pins with brief descriptions</td>
+</tr>
+<tr>
+<td>Rhythm</td>
+<td>Recurring patterns and rituals</td>
+<td>“Every Tuesday at 7pm this cafe comes alive”</td>
+</tr>
+</tbody>
+</table>
+<h3 id="privacy-controls-p0-non-negotiable">8.3 Privacy Controls (P0,
+non-negotiable)</h3>
+<ul>
+<li>No exact location is ever visible without explicit user
+consent.</li>
+<li>Heat and Pulse layers require a minimum of N users (configurable,
+default 5) before rendering.</li>
+<li>Individual presence is shown only within the user’s configured
+visibility ring.</li>
+<li>All aggregation happens server-side in Azure Stream Analytics before
+reaching the client.</li>
+</ul>
+<h3 id="contextual-actions">8.4 Contextual Actions</h3>
+<p>Every entity on the map has contextual action buttons driven by the
+user’s relationship to that entity: - Viewing a cafe: “3 people you’d
+click with are here” → Check in / Send a vibe / Ask AI to introduce -
+Viewing a community: “Your connect group meets Wednesdays” → RSVP /
+Browse members / Message leader</p>
+<h3 id="data-flow">8.5 Data Flow</h3>
+<pre><code>Device GPS (on-device) → signed location token
+→ Azure Event Hubs (check-in and location stream)
+→ Azure Stream Analytics (aggregation, privacy threshold, geo-clustering)
+→ Cosmos DB Geospatial (persisted heatmap data)
+→ Azure Cache for Redis (live presence hot cache)
+→ Azure SignalR Service (push to connected clients)
+→ Map Service (AKS) → Client</code></pre>
+<h3 id="azure-services-6">8.6 Azure Services</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AKS</td>
+<td>Hosts Map Service microservice</td>
+</tr>
+<tr>
+<td>Azure Event Hubs</td>
+<td>Ingests high-throughput location and check-in events</td>
+</tr>
+<tr>
+<td>Azure Stream Analytics</td>
+<td>Real-time aggregation, privacy threshold enforcement,
+geo-clustering</td>
+</tr>
+<tr>
+<td>Azure SignalR Service</td>
+<td>WebSocket push for live map updates and presence changes</td>
+</tr>
+<tr>
+<td>Cosmos DB Geospatial</td>
+<td>Persisted heatmap data, geo-indexed check-in events</td>
+</tr>
+<tr>
+<td>Azure Cache for Redis</td>
+<td>Live presence cache, sub-millisecond map reads</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="ai-layer-p0-components">9. AI Layer — P0 Components</h2>
+<p>Only two of the five AI layers are P0. The remaining three (ML,
+Auto-Pilot, GenAI) are P1/P2/P3.</p>
+<h3 id="layer-2-graph-intelligence-p0">9.1 Layer 2 — Graph Intelligence
+(P0)</h3>
+<p>Powered by Cosmos DB Gremlin API. No separate ML model required at P0
+— graph traversal queries deliver immediate value.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Capability</th>
+<th>Implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Friends of Friends</td>
+<td>2-hop Gremlin traversal from user node</td>
+</tr>
+<tr>
+<td>Community Discovery</td>
+<td>Cluster detection on sphere membership edges</td>
+</tr>
+<tr>
+<td>Social Bridge Identification</td>
+<td>Users with edges spanning multiple sphere clusters</td>
+</tr>
+<tr>
+<td>Cross-Sphere Interconnection</td>
+<td>“Someone from your gym is also in your coworking space”</td>
+</tr>
+</tbody>
+</table>
+<h3 id="layer-5-semantic-understanding-p0">9.2 Layer 5 — Semantic
+Understanding (P0)</h3>
+<p>Powered by Azure AI Search with semantic ranking enabled.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Capability</th>
+<th>Implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interest Inference</td>
+<td>“I’m into design” → tags: design, creativity, visual arts</td>
+</tr>
+<tr>
+<td>Semantic Matching</td>
+<td>Match users whose stated interests overlap semantically, not just
+lexically</td>
+</tr>
+<tr>
+<td>Onboarding Signal Extraction</td>
+<td>Parse free-text onboarding responses into structured interest
+vectors</td>
+</tr>
+<tr>
+<td>Sphere Recommendation</td>
+<td>Match user interest vectors to sphere ontology entries</td>
+</tr>
+</tbody>
+</table>
+<h3 id="shared-data-layer">9.3 Shared Data Layer</h3>
+<p>Both AI layers read from and write to the same Cosmos DB instances
+used by all other services. There is no separate AI data store at
+P0.</p>
+<hr />
+<h2 id="real-time-infrastructure">10. Real-Time Infrastructure</h2>
+<h3 id="event-flow-p0">10.1 Event Flow (P0)</h3>
+<p>All real-time events follow a single pipeline:</p>
+<pre><code>Client action (check-in, location update, social interaction)
+→ Azure Event Hubs (partitioned by city/region)
+→ Azure Stream Analytics (aggregation, filtering, privacy enforcement)
+→ Cosmos DB Geospatial (persistence)
+→ Azure Cache for Redis (hot cache)
+→ Azure SignalR Service (push to subscribed clients)</code></pre>
+<h3 id="azure-event-hubs">10.2 Azure Event Hubs</h3>
+<ul>
+<li>Partitioned by city/region for horizontal scale.</li>
+<li>Three event types at P0: check-in events, location updates, social
+interactions.</li>
+<li>Retention: 24 hours at P0 (extended at P1 for ML training).</li>
+</ul>
+<h3 id="azure-stream-analytics">10.3 Azure Stream Analytics</h3>
+<ul>
+<li>Enforces privacy thresholds before any data reaches the map
+layer.</li>
+<li>Geo-clustering: groups nearby check-ins into heatmap cells.</li>
+<li>Outputs to both Cosmos DB (persistence) and Redis (live cache).</li>
+</ul>
+<h3 id="azure-signalr-service">10.4 Azure SignalR Service</h3>
+<ul>
+<li>Manages WebSocket connections for live map updates and presence
+changes.</li>
+<li>Connection groups are scoped by city and visibility ring — users
+only receive updates relevant to their current context.</li>
+</ul>
+<h3 id="azure-service-bus">10.5 Azure Service Bus</h3>
+<ul>
+<li>Handles async inter-service messaging at P0.</li>
+<li>Used for: check-in → graph update, gathering confirmation →
+connection consolidation.</li>
+<li>Dead-letter queue monitored by Azure Monitor alerts.</li>
+</ul>
+<hr />
+<h2 id="nosql-data-layer">11. NoSQL Data Layer</h2>
+<h3 id="cosmos-db-three-apis-one-service">11.1 Cosmos DB — Three APIs,
+One Service</h3>
+<p>All three Cosmos DB APIs are provisioned under a single globally
+distributed account with multi-region writes enabled from day one.</p>
+<h4 id="core-api-document-store-p0-collections">Core API (Document
+Store) — P0 Collections</h4>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Collection</th>
+<th>Contents</th>
+<th>Partition Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>users</td>
+<td>Profile documents, onboarding data, trust score metadata</td>
+<td><code>/userId</code></td>
+</tr>
+<tr>
+<td>gatherings</td>
+<td>Gathering documents, RSVP records, availability windows</td>
+<td><code>/cityId</code></td>
+</tr>
+<tr>
+<td>spheres</td>
+<td>Sphere definitions, ontology data, community metadata</td>
+<td><code>/sphereType</code></td>
+</tr>
+</tbody>
+</table>
+<h4 id="gremlin-api-graph-store-p0">Gremlin API (Graph Store) — P0</h4>
+<table>
+<thead>
+<tr>
+<th>Entity</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nodes</td>
+<td>Users, Spheres, Places, Interactions</td>
+</tr>
+<tr>
+<td>Edges</td>
+<td>CONNECTED_TO, MEMBER_OF, CHECKED_INTO, PARTICIPATED_IN</td>
+</tr>
+<tr>
+<td>Edge weights</td>
+<td>0 = pending, 1+ = consolidated IRL connections</td>
+</tr>
+</tbody>
+</table>
+<h4 id="core-api-geospatial-location-store-p0">Core API — Geospatial
+(Location Store) — P0</h4>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Collection</th>
+<th>Contents</th>
+<th>Index</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>checkins</td>
+<td>Check-in events with GeoJSON coordinates, TTL for temporary</td>
+<td>Geospatial + TTL</td>
+</tr>
+<tr>
+<td>heatmap</td>
+<td>Aggregated heatmap cells by city grid</td>
+<td>Geospatial</td>
+</tr>
+<tr>
+<td>presence</td>
+<td>Active presence records with expiry</td>
+<td>TTL = check-in duration</td>
+</tr>
+</tbody>
+</table>
+<h3 id="azure-cache-for-redis">11.2 Azure Cache for Redis</h3>
+<table>
+<thead>
+<tr>
+<th>Use Case</th>
+<th>TTL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Active user session</td>
+<td>24 hours sliding</td>
+</tr>
+<tr>
+<td>Live presence state</td>
+<td>Duration of check-in</td>
+</tr>
+<tr>
+<td>Map hot-path reads</td>
+<td>30 seconds</td>
+</tr>
+<tr>
+<td>Profile relational layer cache</td>
+<td>5 minutes</td>
+</tr>
+</tbody>
+</table>
+<h3 id="consistency-model">11.3 Consistency Model</h3>
+<ul>
+<li>Core API: Session consistency for profile reads/writes.</li>
+<li>Gremlin API: Eventual consistency for graph traversals (acceptable
+for recommendations).</li>
+<li>Geospatial: Strong consistency for check-in writes (geo-verification
+must be authoritative).</li>
+</ul>
+<hr />
+<h2 id="trust-safety-and-privacy">12. Trust, Safety and Privacy</h2>
+<h3 id="trust-score-engine-p0">12.1 Trust Score Engine (P0)</h3>
+<p>The trust score is a system-internal signal. It is never exposed to
+users.</p>
+<p>Computation inputs: - Verification level (L0-L2 at P0) - Check-in
+reliability (committed vs. showed up ratio) - Post-interaction binary
+feedback (would meet again: yes/no) - Account age and activity
+consistency</p>
+<p>The score maps to verification level thresholds — it is the mechanism
+that gates progression from L2 to L3+ (P1).</p>
+<h3 id="privacy-architecture-p0">12.2 Privacy Architecture (P0)</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Principle</th>
+<th>Implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Comprehensive but Compliant</td>
+<td>Every data point has a declared purpose and explicit consent</td>
+</tr>
+<tr>
+<td>Edge Processing</td>
+<td>Proximity detection runs on-device; only signed tokens sent to
+backend</td>
+</tr>
+<tr>
+<td>Encryption at Rest</td>
+<td>All Cosmos DB collections encrypted with customer-managed keys via
+Key Vault</td>
+</tr>
+<tr>
+<td>Encryption in Transit</td>
+<td>TLS 1.3 enforced at Front Door and API Management</td>
+</tr>
+<tr>
+<td>E2E for Messages</td>
+<td>48h logistics chat uses end-to-end encryption</td>
+</tr>
+<tr>
+<td>Granular Consent</td>
+<td>Users grant/revoke consent per data use category independently</td>
+</tr>
+<tr>
+<td>Data Portability</td>
+<td>Export endpoint available from day one (GDPR Article 20)</td>
+</tr>
+<tr>
+<td>Transparency Dashboard</td>
+<td>In-app view of all data held, collection source, and usage</td>
+</tr>
+<tr>
+<td>User-Configurable Retention</td>
+<td>Users set their own history retention window</td>
+</tr>
+</tbody>
+</table>
+<h3 id="azure-services-7">12.3 Azure Services</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Azure Policy</td>
+<td>Enforces GDPR/CCPA guardrails across all resources</td>
+</tr>
+<tr>
+<td>Microsoft Defender for Cloud</td>
+<td>Continuous security posture assessment</td>
+</tr>
+<tr>
+<td>Azure Key Vault</td>
+<td>Customer-managed encryption keys, secrets rotation</td>
+</tr>
+<tr>
+<td>Audit Logs (Azure Monitor)</td>
+<td>All data access events logged and retained for 90 days</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="observability-and-devops">13. Observability and DevOps</h2>
+<h3 id="observability-stack-p0">13.1 Observability Stack (P0)</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Service</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Azure Monitor</td>
+<td>Platform metrics, alerts, dashboards</td>
+</tr>
+<tr>
+<td>Application Insights</td>
+<td>Distributed tracing across all AKS microservices</td>
+</tr>
+<tr>
+<td>Log Analytics Workspace</td>
+<td>Centralized log aggregation, KQL queries</td>
+</tr>
+</tbody>
+</table>
+<p>All microservices emit structured JSON logs and OpenTelemetry traces.
+Correlation IDs are propagated across service boundaries via API
+Management.</p>
+<h3 id="key-alerts-p0">13.2 Key Alerts (P0)</h3>
+<ul>
+<li>Check-in geo-verification failure rate &gt; 1%</li>
+<li>Graph traversal p99 latency &gt; 500ms</li>
+<li>Event Hubs consumer lag &gt; 10,000 events</li>
+<li>Cosmos DB RU consumption &gt; 80% provisioned</li>
+<li>SignalR connection drop rate &gt; 5%</li>
+<li>Any Azure Policy compliance violation</li>
+</ul>
+<h3 id="cicd-p0">13.3 CI/CD (P0)</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Component</th>
+<th>Tooling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source control</td>
+<td>Azure DevOps Repos (or GitHub with Azure DevOps Pipelines)</td>
+</tr>
+<tr>
+<td>Build pipelines</td>
+<td>Azure DevOps Pipelines — build, test, container image push</td>
+</tr>
+<tr>
+<td>Deployment</td>
+<td>AKS rolling deployments with automated rollback on health check
+failure</td>
+</tr>
+<tr>
+<td>Infrastructure as Code</td>
+<td>Bicep (preferred) or Terraform — all Azure resources defined as
+code</td>
+</tr>
+<tr>
+<td>Secret management</td>
+<td>Key Vault references in all pipeline variable groups — no plaintext
+secrets</td>
+</tr>
+</tbody>
+</table>
+<h3 id="north-star-metrics-p0-tracking">13.4 North Star Metrics (P0
+Tracking)</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Metric</th>
+<th>How Tracked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tier 1</td>
+<td>Daily Habit — ~4 meaningful sessions per day</td>
+<td>App Insights custom events</td>
+</tr>
+<tr>
+<td>Tier 2</td>
+<td>Weekly Real-Life Activations per User — verified IRL interactions
+per week</td>
+<td>Geo-verified check-in + consolidation events</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="service-dependency-map">14. Service Dependency Map</h2>
+<pre><code>Client
+  └── Azure Front Door + CDN
+        └── Azure API Management
+              ├── Azure AD B2C (auth)
+              └── AKS Microservices
+                    ├── User Service ──────────────── Cosmos DB Core (users)
+                    │                                  Redis (session)
+                    ├── Social Graph Service ────────── Cosmos DB Gremlin
+                    │                                  Cosmos DB Core (spheres)
+                    ├── Sphere Service ──────────────── Cosmos DB Core (spheres)
+                    ├── Gathering Service ───────────── Cosmos DB Core (gatherings)
+                    │                                  Cosmos DB Geo (locations)
+                    ├── Check-In Service ────────────── Cosmos DB Geo (checkins)
+                    │                                  Redis (presence)
+                    │                                  Event Hubs (stream)
+                    ├── Map Service ─────────────────── Cosmos DB Geo (heatmap)
+                    │                                  Redis (live cache)
+                    │                                  SignalR (push)
+                    └── Trust Score Service ─────────── Cosmos DB Core (users)
+
+Event Hubs → Stream Analytics → Cosmos DB Geo + Redis → SignalR → Client
+Azure Service Bus → async inter-service (graph updates, connection consolidation)
+Azure AI Search → User Service, Gathering Service (semantic matching)</code></pre>
+<hr />
+<h2 id="infrastructure-sizing-p0-baseline">15. Infrastructure Sizing —
+P0 Baseline</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Resource</th>
+<th>P0 Baseline</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AKS</td>
+<td>3-node system pool + 2-node user pool (Standard_D4s_v3)</td>
+<td>Auto-scale to 10 nodes</td>
+</tr>
+<tr>
+<td>Cosmos DB</td>
+<td>4,000 RU/s per container, autoscale enabled</td>
+<td>Multi-region: primary + 1 read replica</td>
+</tr>
+<tr>
+<td>Redis Cache</td>
+<td>C2 Standard (6GB)</td>
+<td>Upgrade to P1 Premium at P1 for geo-replication</td>
+</tr>
+<tr>
+<td>Event Hubs</td>
+<td>Standard tier, 4 throughput units</td>
+<td>Scale to Premium at P1</td>
+</tr>
+<tr>
+<td>SignalR</td>
+<td>Standard tier, 1 unit (1,000 concurrent connections)</td>
+<td>Scale per city launch</td>
+</tr>
+<tr>
+<td>Azure Front Door</td>
+<td>Standard tier</td>
+<td>Upgrade to Premium for WAF custom rules at P1</td>
+</tr>
+<tr>
+<td>API Management</td>
+<td>Developer tier for alpha, Standard for beta/launch</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="what-is-explicitly-out-of-scope-for-p0">16. What Is Explicitly
+Out of Scope for P0</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Priority</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI Auto-Pilot recommendations</td>
+<td>P1</td>
+<td>Requires behavioral ML training data</td>
+</tr>
+<tr>
+<td>Community Seeding Tools</td>
+<td>P1</td>
+<td>GTM tooling, not core platform</td>
+</tr>
+<tr>
+<td>Anchored Content System</td>
+<td>P1</td>
+<td>Stories, notes, place walls</td>
+</tr>
+<tr>
+<td>AI Cupid Mode</td>
+<td>P2</td>
+<td>Multi-agent orchestration complexity</td>
+</tr>
+<tr>
+<td>Social Footprint and Gamification</td>
+<td>P2</td>
+<td>Retention mechanic, not core value</td>
+</tr>
+<tr>
+<td>Dating Pathways</td>
+<td>P2</td>
+<td>Emergent from social OS, not built separately</td>
+</tr>
+<tr>
+<td>AI Companion (conversational)</td>
+<td>P3</td>
+<td>Significant LLM infrastructure</td>
+</tr>
+<tr>
+<td>Deep Localization</td>
+<td>P3</td>
+<td>International expansion phase</td>
+</tr>
+<tr>
+<td>Analytics North Star Dashboard</td>
+<td>P1</td>
+<td>Metrics tracked at P0, dashboard at P1</td>
+</tr>
+<tr>
+<td>Wearables</td>
+<td>P3</td>
+<td>Architecture must support, not implement</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

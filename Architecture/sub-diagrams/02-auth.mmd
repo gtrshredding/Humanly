@@ -1,0 +1,42 @@
+graph TB
+    APIM["P0 - Azure API Management"]
+
+    subgraph Auth["Identity and Auth"]
+        B2C["P0 - Azure AD B2C - Social Login, MFA"]
+        KV["P0 - Azure Key Vault - Secrets and Certs"]
+
+        subgraph Levels["Progressive Verification Levels"]
+            L0["P0 - L0 - Email and Phone - Browse Map"]
+            L1["P0 - L1 - Face and ID Match - Check-in, Join Gatherings"]
+            L2["P0 - L2 - Community Leader Verify - Community Features"]
+            L3["P1 - L3 - Address Verify - Neighborhood Gatherings"]
+            L4["P1 - L4 - Social Vouching - Private Gatherings"]
+            L5["P2 - L5 - Track Record - Host Events"]
+        end
+    end
+
+    APIM --> B2C
+    B2C --> KV
+    B2C --> L0 --> L1 --> L2 --> L3 --> L4 --> L5
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style APIM fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style B2C fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style KV fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style L0 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style L1 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style L2 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style L3 fill:#e8a020,color:#fff,stroke:#b87a10
+    style L4 fill:#e8a020,color:#fff,stroke:#b87a10
+    style L5 fill:#9b59b6,color:#fff,stroke:#7d3c98

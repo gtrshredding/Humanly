@@ -1,0 +1,62 @@
+graph TB
+    subgraph Gamification["P2 - Social Footprint and Gamification - AKS"]
+
+        subgraph Footprint["P2 - Social Footprint - Private Dashboard"]
+            BREADTH["P2 - Breadth - Diversity of Interactions"]
+            DEPTH["P2 - Depth - Strength of Connections"]
+            CONSISTENCY["P2 - Consistency - Weekly and Monthly Rhythm"]
+            COURAGE["P2 - Courage - Stepping Outside Comfort Zone"]
+            CONTRIBUTION["P2 - Contribution - Hosting, Volunteering, Mentoring"]
+            EXPLORATION["P2 - Exploration - New Places and Communities"]
+        end
+
+        subgraph Streaks["P2 - Streaks and Paths"]
+            STREAK["P2 - Streak - Weeks with at Least One IRL Interaction"]
+            PATH_NEW["P2 - Path - The Newcomer"]
+            PATH_CONN["P2 - Path - The Connector"]
+            PATH_NEIGH["P2 - Path - The Neighbor"]
+        end
+
+        subgraph Rewards["P2 - Tags, Badges and Rewards"]
+            VERIFIED_HOST["P2 - Verified Host - Unlocks Private Gatherings"]
+            CATALYST["P2 - Community Catalyst - Creates Experiences"]
+            NEWCOMER["P2 - Newcomer Welcome - Helps New Arrivals"]
+            DATA_REWARD["P2 - Data Value Exchange - Points for ML Consent"]
+        end
+    end
+
+    subgraph Data["Data"]
+        COSMOS_DOC["P0 - Cosmos DB Core API - Footprint, Badges, Points"]
+    end
+
+    Footprint --> COSMOS_DOC
+    Streaks --> COSMOS_DOC
+    Rewards --> COSMOS_DOC
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style BREADTH fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style DEPTH fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style CONSISTENCY fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style COURAGE fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style CONTRIBUTION fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style EXPLORATION fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style STREAK fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style PATH_NEW fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style PATH_CONN fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style PATH_NEIGH fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style VERIFIED_HOST fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style CATALYST fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style NEWCOMER fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style DATA_REWARD fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style COSMOS_DOC fill:#1a7a3c,color:#fff,stroke:#0f5c2c

@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --green: #1a7a3c;
+  --blue: #0078d4;
+  --border: #e2e8f0;
+  --bg-code: #f8fafc;
+  --text: #1a202c;
+  --muted: #64748b;
+}
+
+@page {
+  size: A4;
+  margin: 2.2cm 2.4cm 2.2cm 2.4cm;
+  @bottom-right {
+    content: "Humanly — P0 Architecture  |  Page " counter(page) " of " counter(pages);
+    font-size: 8pt;
+    color: var(--muted);
+    font-family: Inter, sans-serif;
+  }
+  @top-left {
+    content: "CONFIDENTIAL — INTERNAL USE ONLY";
+    font-size: 7.5pt;
+    color: var(--muted);
+    font-family: Inter, sans-serif;
+    letter-spacing: 0.05em;
+  }
+}
+
+@page :first {
+  @bottom-right { content: ""; }
+  @top-left { content: ""; }
+}
+
+body {
+  font-family: Inter, -apple-system, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.7;
+  color: var(--text);
+  max-width: 100%;
+}
+
+/* Cover-style first heading */
+h1:first-of-type {
+  font-size: 26pt;
+  font-weight: 700;
+  color: var(--green);
+  border-bottom: 3px solid var(--green);
+  padding-bottom: 10px;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+h1 { font-size: 18pt; font-weight: 700; color: var(--green); margin-top: 32px; border-bottom: 2px solid var(--border); padding-bottom: 6px; }
+h2 { font-size: 13pt; font-weight: 600; color: var(--blue); margin-top: 24px; margin-bottom: 6px; }
+h3 { font-size: 11pt; font-weight: 600; color: var(--text); margin-top: 18px; margin-bottom: 4px; }
+
+p { margin: 6px 0 10px 0; }
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9.5pt;
+  margin: 14px 0 18px 0;
+  page-break-inside: avoid;
+}
+thead tr {
+  background-color: var(--green);
+  color: #fff;
+}
+thead th {
+  padding: 7px 10px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 9pt;
+  letter-spacing: 0.02em;
+}
+tbody tr:nth-child(even) { background-color: #f0faf4; }
+tbody tr:nth-child(odd)  { background-color: #ffffff; }
+tbody td {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+/* Code blocks */
+pre {
+  background: var(--bg-code);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--green);
+  border-radius: 4px;
+  padding: 12px 14px;
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 8.5pt;
+  line-height: 1.5;
+  overflow-x: auto;
+  page-break-inside: avoid;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+code {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 8.5pt;
+  background: var(--bg-code);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 1px 4px;
+}
+pre code { background: none; border: none; padding: 0; }
+
+/* Lists */
+ul, ol { margin: 6px 0 10px 0; padding-left: 22px; }
+li { margin-bottom: 3px; }
+
+/* Horizontal rule */
+hr { border: none; border-top: 2px solid var(--border); margin: 28px 0; }
+
+/* Blockquote */
+blockquote {
+  border-left: 4px solid var(--blue);
+  margin: 12px 0;
+  padding: 8px 14px;
+  background: #eff6ff;
+  color: #1e3a5f;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Page breaks before major sections */
+h1 { page-break-before: always; }
+h1:first-of-type { page-break-before: avoid; }

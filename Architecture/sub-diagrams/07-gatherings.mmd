@@ -1,0 +1,64 @@
+graph TB
+    subgraph Gatherings["P0 - Gathering Service - AKS"]
+        GS["P0 - Gathering Service"]
+
+        subgraph EventModel["P0 - Flexible Event Model"]
+            FORM["P0 - Formality - Spontaneous to Structured"]
+            SCALE["P0 - Scale - 1-on-1 to Large Gathering 50+"]
+            DUR["P0 - Duration - 15 min Micro to Multi-hour"]
+            PURPOSE["P0 - Purpose - Social, Professional, Civic, Spiritual"]
+            RECUR["P0 - Recurrence - One-time, Ritual, Always-on"]
+        end
+
+        subgraph Calendar["P0 - Calendar and Availability"]
+            CAL_SYNC["P0 - Calendar Sync - Availability Detection"]
+            RSVP["P0 - RSVP and Commitment Tracking"]
+            REMIND["P1 - Reminders and Pre-event Nudges"]
+        end
+
+        subgraph MeetingProposal["P0 - Meeting Proposal Interface"]
+            PROPOSE["P0 - Suggest Real-life Meeting Options"]
+            CHOOSE["P0 - Other Person Chooses or Counter-proposes"]
+            CHAT["P0 - 48h Time-limited Logistics Chat"]
+            CONFIRM["P0 - Post-meeting IRL Confirmation"]
+        end
+    end
+
+    subgraph Data["P0 - Data"]
+        COSMOS_DOC["P0 - Cosmos DB Core API - Gatherings, Events"]
+        COSMOS_GEO["P0 - Cosmos DB Geospatial - Event Locations"]
+    end
+
+    GS --> EventModel
+    GS --> Calendar
+    GS --> MeetingProposal
+    GS --> COSMOS_DOC
+    GS --> COSMOS_GEO
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style GS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style FORM fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style SCALE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style DUR fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style PURPOSE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style RECUR fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CAL_SYNC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style RSVP fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style PROPOSE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CHOOSE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CHAT fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CONFIRM fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COSMOS_DOC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COSMOS_GEO fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style REMIND fill:#e8a020,color:#fff,stroke:#b87a10

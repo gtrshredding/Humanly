@@ -1,0 +1,43 @@
+graph TB
+    subgraph Clients["Clients"]
+        MOB["Mobile App - iOS / Android"]
+        WEB["Web App - React / Next.js"]
+        BOT["Messaging Bots - WhatsApp / Telegram / SMS"]
+        WEAR["Wearables - Apple Watch / Smart Glasses"]
+    end
+
+    subgraph Edge["Edge and Delivery"]
+        AFD["P0 - Azure Front Door - Global LB + WAF + DDoS"]
+        CDN["P0 - Azure CDN - Static Assets and Media"]
+    end
+
+    subgraph Gateway["API Gateway"]
+        APIM["P0 - Azure API Management - Rate Limiting, Auth, Versioning"]
+    end
+
+    MOB --> AFD
+    WEB --> AFD
+    BOT --> AFD
+    WEAR --> AFD
+    AFD --> CDN
+    AFD --> APIM
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style MOB fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style WEB fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style BOT fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style WEAR fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style AFD fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CDN fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style APIM fill:#1a7a3c,color:#fff,stroke:#0f5c2c

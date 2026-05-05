@@ -1,0 +1,1001 @@
+event_id,event_name,event_type,date,venue,city,state,capacity
+EVT-00001,Community Rochester Outdoor Movie Night,Outdoor Movie Night,2026-08-10,Rochester Park Lawn,Rochester,NY,428
+EVT-00002,Premier Kansas City Photography Walk,Photography Walk,2026-06-08,Kansas City Arts District,Kansas City,MO,16
+EVT-00003,Downtown Durham Outdoor Movie Night,Outdoor Movie Night,2026-07-31,Durham Waterfront,Durham,NC,277
+EVT-00004,Local Nashville Painting Class,Painting Class,2026-10-01,Nashville Creative Space,Nashville,TN,24
+EVT-00005,Spring Knoxville Trivia Night,Trivia Night,2026-08-05,Knoxville Pub,Knoxville,TN,48
+EVT-00006,Grand Cedar Rapids Art Exhibition,Art Exhibition,2025-09-29,The Cedar Rapids Gallery,Cedar Rapids,IA,192
+EVT-00007,Evening Oklahoma City Charity Gala,Charity Gala,2024-08-27,Oklahoma City Convention Center,Oklahoma City,OK,393
+EVT-00008,Downtown Saint Paul Yoga Class,Yoga Class,2024-06-05,Saint Paul Yoga Studio,Saint Paul,MN,29
+EVT-00009,Local Honolulu Comedy Night,Comedy Night,2025-09-23,Honolulu Comedy Club,Honolulu,HI,261
+EVT-00010,Community Buffalo Marathon,Marathon,2026-02-03,Buffalo Riverfront,Buffalo,NY,6520
+EVT-00011,Annual Charleston Cooking Class,Cooking Class,2025-09-16,The Charleston Kitchen,Charleston,SC,12
+EVT-00012,Annual Buffalo Scavenger Hunt,Scavenger Hunt,2024-06-15,Buffalo Historic District,Buffalo,NY,13
+EVT-00013,Spring Rochester Cycling Tour,Cycling Tour,2025-03-29,Rochester Greenway,Rochester,NY,241
+EVT-00014,Community Knoxville Pottery Workshop,Pottery Workshop,2026-07-10,The Knoxville Pottery,Knoxville,TN,13
+EVT-00015,Special Chicago Pottery Workshop,Pottery Workshop,2025-02-28,Chicago Clay Studio,Chicago,IL,17
+EVT-00016,Local Pittsburgh Outdoor Movie Night,Outdoor Movie Night,2026-04-20,Pittsburgh Amphitheater,Pittsburgh,PA,524
+EVT-00017,Monthly Tulsa Holiday Market,Holiday Market,2024-12-31,Tulsa Town Square,Tulsa,OK,924
+EVT-00018,Community Ann Arbor Hackathon,Hackathon,2025-11-01,Code Ann Arbor,Ann Arbor,MI,84
+EVT-00019,Premier Birmingham Fitness Bootcamp,Fitness Bootcamp,2025-12-28,Birmingham Athletic Club,Birmingham,AL,10
+EVT-00020,Weekend Lexington Painting Class,Painting Class,2024-01-19,Lexington Creative Space,Lexington,KY,11
+EVT-00021,Summer Raleigh Networking Event,Networking Event,2026-10-29,Raleigh Convention Center,Raleigh,NC,89
+EVT-00022,Evening Raleigh Painting Class,Painting Class,2025-07-02,Raleigh Creative Space,Raleigh,NC,26
+EVT-00023,Weekend Austin Meditation Session,Meditation Session,2026-07-22,Calm Austin,Austin,TX,25
+EVT-00024,Monthly Norfolk Painting Class,Painting Class,2026-04-21,Norfolk Art Studio,Norfolk,VA,23
+EVT-00025,Spring Kansas City Farmers Market,Farmers Market,2025-08-31,Kansas City Central Park,Kansas City,MO,468
+EVT-00026,Grand Columbus Marathon,Marathon,2025-09-29,Columbus Riverfront,Columbus,OH,2717
+EVT-00027,Monthly Lincoln Charity Gala,Charity Gala,2026-03-19,The Lincoln Hotel,Lincoln,NE,615
+EVT-00028,Premier Oklahoma City Farmers Market,Farmers Market,2025-02-02,Downtown Oklahoma City Square,Oklahoma City,OK,220
+EVT-00029,Downtown Saint Paul Movie Screening,Movie Screening,2025-05-30,Saint Paul Rooftop Cinema,Saint Paul,MN,135
+EVT-00030,Spring Denver Cooking Class,Cooking Class,2026-04-19,Denver Culinary School,Denver,CO,36
+EVT-00031,Premier St. Louis Concert,Concert,2025-11-30,St. Louis Arena,St. Louis,MO,15490
+EVT-00032,Weekend St. Louis Hackathon,Hackathon,2025-06-18,St. Louis Tech Campus,St. Louis,MO,55
+EVT-00033,Grand Jersey City Dance Class,Dance Class,2024-08-21,Jersey City Dance Studio,Jersey City,NJ,10
+EVT-00034,Spring Cedar Rapids Volunteer Day,Volunteer Day,2026-03-28,Cedar Rapids Habitat Site,Cedar Rapids,IA,109
+EVT-00035,Fall Naperville Open Mic Night,Open Mic Night,2026-03-18,The Naperville Stage,Naperville,IL,157
+EVT-00036,Summer Cincinnati Wine Tasting,Wine Tasting,2025-01-10,Cincinnati Cellar,Cincinnati,OH,78
+EVT-00037,Winter Omaha Charity Gala,Charity Gala,2026-10-03,The Omaha Hotel,Omaha,NE,298
+EVT-00038,Special Wichita Jazz Night,Jazz Night,2026-09-03,Blue Note Wichita,Wichita,KS,263
+EVT-00039,Special Wichita Wine Tasting,Wine Tasting,2025-06-26,Wichita Wine Bar,Wichita,KS,31
+EVT-00040,Local Colorado Springs Street Fair,Street Fair,2025-11-26,Colorado Springs Main Street,Colorado Springs,CO,9563
+EVT-00041,Monthly Nashville Ghost Tour,Ghost Tour,2026-12-24,Old Town Nashville,Nashville,TN,29
+EVT-00042,Fall Annapolis Speed Dating,Speed Dating,2024-06-23,Annapolis Social Club,Annapolis,MD,58
+EVT-00043,Grand Columbus Cycling Tour,Cycling Tour,2026-05-01,Columbus Bike Path,Columbus,OH,497
+EVT-00044,Annual Portland Singles Mixer,Singles Mixer,2026-02-12,Portland Cocktail Lounge,Portland,OR,141
+EVT-00045,Fall Jersey City Cultural Festival,Cultural Festival,2026-04-28,Jersey City Fairgrounds,Jersey City,NJ,2423
+EVT-00046,Weekend Durham Volunteer Day,Volunteer Day,2026-07-21,Durham Habitat Site,Durham,NC,55
+EVT-00047,Evening Newark Beer Festival,Beer Festival,2025-06-20,Newark Fairgrounds,Newark,NJ,2667
+EVT-00048,Community Albuquerque Farmers Brunch,Farmers Brunch,2026-05-09,Albuquerque Farm Table,Albuquerque,NM,121
+EVT-00049,Summer Saint Paul Holiday Market,Holiday Market,2025-12-19,Downtown Saint Paul Plaza,Saint Paul,MN,2069
+EVT-00050,Fall Scottsdale Game Night,Game Night,2026-11-22,Level Up Scottsdale,Scottsdale,AZ,45
+EVT-00051,Grand Nashville Cooking Class,Cooking Class,2026-01-10,Nashville Culinary School,Nashville,TN,30
+EVT-00052,Community Virginia Beach Language Exchange,Language Exchange,2026-10-07,Lingua Virginia Beach,Virginia Beach,VA,79
+EVT-00053,Special Salt Lake City Cooking Class,Cooking Class,2026-04-17,The Salt Lake City Kitchen,Salt Lake City,UT,22
+EVT-00054,Summer Jacksonville Farmers Market,Farmers Market,2024-08-06,Jacksonville Central Park,Jacksonville,FL,698
+EVT-00055,Winter Lexington Book Club,Book Club,2025-12-09,Lexington Coffee House,Lexington,KY,30
+EVT-00056,Fall Scottsdale Tech Meetup,Tech Meetup,2025-06-28,WeWork Scottsdale,Scottsdale,AZ,245
+EVT-00057,Spring Virginia Beach Karaoke Night,Karaoke Night,2024-10-30,The Virginia Beach Lounge,Virginia Beach,VA,55
+EVT-00058,Evening Portland Rooftop Party,Rooftop Party,2025-11-25,Sky Bar Portland,Portland,OR,137
+EVT-00059,Community Nashville Sports Watch Party,Sports Watch Party,2024-01-24,Nashville Fan Zone,Nashville,TN,397
+EVT-00060,Community Columbia Farmers Brunch,Farmers Brunch,2024-06-30,Columbia Farm Table,Columbia,SC,62
+EVT-00061,Summer Milwaukee Street Fair,Street Fair,2026-06-24,Milwaukee Main Street,Milwaukee,WI,7869
+EVT-00062,Community Tacoma Speed Dating,Speed Dating,2024-07-11,Tacoma Social Club,Tacoma,WA,74
+EVT-00063,Annual Reno Singles Mixer,Singles Mixer,2024-01-24,The Reno Social,Reno,NV,97
+EVT-00064,Winter Madison Cycling Tour,Cycling Tour,2026-03-22,Madison Waterfront,Madison,WI,168
+EVT-00065,Spring Scottsdale Painting Class,Painting Class,2025-03-24,Brush & Canvas Scottsdale,Scottsdale,AZ,35
+EVT-00066,Special Tulsa Farmers Brunch,Farmers Brunch,2025-03-27,Tulsa Rooftop Garden,Tulsa,OK,176
+EVT-00067,Grand Seattle Scavenger Hunt,Scavenger Hunt,2025-07-16,Seattle Waterfront,Seattle,WA,57
+EVT-00068,Downtown Boston Escape Room,Escape Room,2025-06-18,Puzzle House Boston,Boston,MA,14
+EVT-00069,Fall Rochester Open Mic Night,Open Mic Night,2024-10-16,Rochester Arts Cafe,Rochester,NY,156
+EVT-00070,Premier Louisville Marathon,Marathon,2024-09-18,Louisville Sports Complex,Louisville,KY,8271
+EVT-00071,Downtown Chicago Networking Event,Networking Event,2024-12-15,The Chicago Club,Chicago,IL,138
+EVT-00072,Fall Scottsdale Outdoor Movie Night,Outdoor Movie Night,2026-07-27,Scottsdale Waterfront,Scottsdale,AZ,60
+EVT-00073,Evening Tampa Yoga Class,Yoga Class,2026-04-28,Tampa Yoga Studio,Tampa,FL,36
+EVT-00074,Summer Ann Arbor Board Game Cafe,Board Game Cafe,2025-04-08,Ann Arbor Board Room,Ann Arbor,MI,58
+EVT-00075,Evening New York City Dance Class,Dance Class,2026-02-17,Move New York City,New York City,NY,35
+EVT-00076,Downtown Phoenix Painting Class,Painting Class,2024-12-27,Phoenix Creative Space,Phoenix,AZ,38
+EVT-00077,Weekend Worcester Photography Walk,Photography Walk,2024-05-13,Worcester Arts District,Worcester,MA,41
+EVT-00078,Special Colorado Springs Outdoor Movie Night,Outdoor Movie Night,2024-07-16,Colorado Springs Park Lawn,Colorado Springs,CO,454
+EVT-00079,Summer Little Rock Game Night,Game Night,2024-06-27,Little Rock Arcade Bar,Little Rock,AR,14
+EVT-00080,Community Phoenix Dance Class,Dance Class,2024-02-29,Move Phoenix,Phoenix,AZ,40
+EVT-00081,Evening Seattle Movie Screening,Movie Screening,2024-02-01,The Seattle Theater,Seattle,WA,193
+EVT-00082,Premier Kansas City Charity Gala,Charity Gala,2024-04-14,Kansas City Convention Center,Kansas City,MO,591
+EVT-00083,Weekend Detroit Ghost Tour,Ghost Tour,2026-08-15,Old Town Detroit,Detroit,MI,27
+EVT-00084,Downtown Jacksonville Comedy Night,Comedy Night,2025-05-09,Jacksonville Comedy Club,Jacksonville,FL,302
+EVT-00085,Summer Lexington Language Exchange,Language Exchange,2024-04-13,Lexington Cultural Center,Lexington,KY,30
+EVT-00086,Community Minneapolis Yoga Class,Yoga Class,2026-06-30,Minneapolis Yoga Studio,Minneapolis,MN,37
+EVT-00087,Community Colorado Springs Networking Event,Networking Event,2026-09-15,Colorado Springs Convention Center,Colorado Springs,CO,116
+EVT-00088,Fall Memphis Comedy Night,Comedy Night,2025-06-18,The Memphis Improv,Memphis,TN,274
+EVT-00089,Special Miami Sports Watch Party,Sports Watch Party,2024-04-18,Miami Sports Bar,Miami,FL,246
+EVT-00090,Premier Jacksonville Marathon,Marathon,2026-11-16,Jacksonville Sports Complex,Jacksonville,FL,8495
+EVT-00091,Spring Colorado Springs Ghost Tour,Ghost Tour,2024-06-29,Old Town Colorado Springs,Colorado Springs,CO,28
+EVT-00092,Winter Denver Sunset Cruise,Sunset Cruise,2025-03-13,Denver Marina,Denver,CO,81
+EVT-00093,Spring Jersey City Pottery Workshop,Pottery Workshop,2026-11-15,Jersey City Arts Co-op,Jersey City,NJ,18
+EVT-00094,Summer Nashville Scavenger Hunt,Scavenger Hunt,2025-07-19,Nashville Historic District,Nashville,TN,15
+EVT-00095,Weekend San Jose Book Club,Book Club,2024-01-09,San Jose Public Library,San Jose,CA,22
+EVT-00096,Summer Cambridge Sunset Cruise,Sunset Cruise,2026-03-16,Cambridge Harbor,Cambridge,MA,98
+EVT-00097,Spring Aurora Beer Festival,Beer Festival,2024-11-16,Downtown Aurora Park,Aurora,IL,1921
+EVT-00098,Evening Tampa Startup Pitch Night,Startup Pitch Night,2025-06-09,Tampa Innovation Hub,Tampa,FL,198
+EVT-00099,Summer Austin Street Fair,Street Fair,2025-12-22,Austin Arts District,Austin,TX,8660
+EVT-00100,Community Boulder Escape Room,Escape Room,2025-03-30,Puzzle House Boulder,Boulder,CO,8
+EVT-00101,Premier Pittsburgh Holiday Market,Holiday Market,2025-04-23,Pittsburgh Town Square,Pittsburgh,PA,1338
+EVT-00102,Evening Omaha Holiday Market,Holiday Market,2026-01-05,Downtown Omaha Plaza,Omaha,NE,2214
+EVT-00103,Downtown Jacksonville Meditation Session,Meditation Session,2025-07-31,Jacksonville Yoga & Meditation,Jacksonville,FL,22
+EVT-00104,Fall Ann Arbor Rooftop Party,Rooftop Party,2024-02-10,Sky Bar Ann Arbor,Ann Arbor,MI,204
+EVT-00105,Premier Atlanta Cycling Tour,Cycling Tour,2026-11-14,Atlanta Bike Path,Atlanta,GA,394
+EVT-00106,Annual Rochester Scavenger Hunt,Scavenger Hunt,2026-09-22,Rochester Waterfront,Rochester,NY,34
+EVT-00107,Weekend Montgomery Farmers Market,Farmers Market,2024-12-29,Montgomery Community Plaza,Montgomery,AL,514
+EVT-00108,Spring Madison Sports Watch Party,Sports Watch Party,2025-07-10,Madison Fan Zone,Madison,WI,405
+EVT-00109,Local Minneapolis Fitness Bootcamp,Fitness Bootcamp,2026-11-26,FitCamp Minneapolis,Minneapolis,MN,37
+EVT-00110,Grand Anchorage Rooftop Party,Rooftop Party,2026-07-29,Sky Bar Anchorage,Anchorage,AK,177
+EVT-00111,Summer Cedar Rapids Cooking Class,Cooking Class,2026-02-01,Cedar Rapids Culinary School,Cedar Rapids,IA,39
+EVT-00112,Annual San Jose Painting Class,Painting Class,2024-11-13,San Jose Art Studio,San Jose,CA,17
+EVT-00113,Local Cincinnati Book Club,Book Club,2025-06-23,Cincinnati Public Library,Cincinnati,OH,18
+EVT-00114,Winter Saint Paul Marathon,Marathon,2024-04-26,Saint Paul Riverfront,Saint Paul,MN,8065
+EVT-00115,Grand Aurora Yoga Class,Yoga Class,2026-06-11,Aurora Yoga Studio,Aurora,IL,26
+EVT-00116,Special San Francisco Singles Mixer,Singles Mixer,2024-05-25,San Francisco Cocktail Lounge,San Francisco,CA,58
+EVT-00117,Downtown Pittsburgh Cooking Class,Cooking Class,2025-11-21,Cook & Learn Pittsburgh,Pittsburgh,PA,35
+EVT-00118,Weekend Honolulu Game Night,Game Night,2025-04-01,Honolulu Arcade Bar,Honolulu,HI,42
+EVT-00119,Annual Memphis Marathon,Marathon,2026-09-25,Memphis City Center,Memphis,TN,5648
+EVT-00120,Downtown Scottsdale Beer Festival,Beer Festival,2024-07-24,Downtown Scottsdale Park,Scottsdale,AZ,640
+EVT-00121,Annual Anchorage Hackathon,Hackathon,2024-09-06,Anchorage Tech Campus,Anchorage,AK,29
+EVT-00122,Fall Miami Fitness Bootcamp,Fitness Bootcamp,2025-03-20,FitCamp Miami,Miami,FL,16
+EVT-00123,Fall Buffalo Farmers Brunch,Farmers Brunch,2026-04-26,Buffalo Farm Table,Buffalo,NY,197
+EVT-00124,Spring Sacramento Ghost Tour,Ghost Tour,2026-01-10,Old Town Sacramento,Sacramento,CA,14
+EVT-00125,Summer Boston Painting Class,Painting Class,2025-11-02,Boston Creative Space,Boston,MA,34
+EVT-00126,Local Boulder Flea Market,Flea Market,2024-05-25,Boulder Open Market,Boulder,CO,396
+EVT-00127,Winter Los Angeles Jazz Night,Jazz Night,2026-11-20,The Los Angeles Speakeasy,Los Angeles,CA,268
+EVT-00128,Evening St. Louis Escape Room,Escape Room,2025-11-29,The St. Louis Escape,St. Louis,MO,11
+EVT-00129,Evening Scottsdale Sports Watch Party,Sports Watch Party,2026-04-21,Scottsdale Fan Zone,Scottsdale,AZ,206
+EVT-00130,Summer St. Louis Hackathon,Hackathon,2026-05-20,Code St. Louis,St. Louis,MO,127
+EVT-00131,Monthly Austin Ghost Tour,Ghost Tour,2026-09-08,Old Town Austin,Austin,TX,30
+EVT-00132,Evening Richmond Hiking Trip,Hiking Trip,2025-12-24,Richmond State Park,Richmond,VA,17
+EVT-00133,Local Fayetteville Art Exhibition,Art Exhibition,2026-11-19,Fayetteville Museum of Art,Fayetteville,AR,443
+EVT-00134,Evening San Jose Tech Meetup,Tech Meetup,2025-05-03,San Jose Tech Center,San Jose,CA,267
+EVT-00135,Winter Cedar Rapids Charity Gala,Charity Gala,2024-10-29,The Cedar Rapids Hotel,Cedar Rapids,IA,542
+EVT-00136,Weekend Aurora Dance Class,Dance Class,2026-08-26,Aurora Dance Studio,Aurora,IL,11
+EVT-00137,Premier Anchorage Outdoor Movie Night,Outdoor Movie Night,2026-05-20,Anchorage Waterfront,Anchorage,AK,67
+EVT-00138,Spring Indianapolis Photography Walk,Photography Walk,2026-06-22,Indianapolis Arts District,Indianapolis,IN,36
+EVT-00139,Local Birmingham Painting Class,Painting Class,2025-04-21,Birmingham Creative Space,Birmingham,AL,27
+EVT-00140,Special Tucson Craft Fair,Craft Fair,2025-10-15,Tucson Fairgrounds,Tucson,AZ,375
+EVT-00141,Grand Montgomery Book Club,Book Club,2025-07-03,Montgomery Coffee House,Montgomery,AL,11
+EVT-00142,Premier Richmond Open Mic Night,Open Mic Night,2024-01-21,Richmond Arts Cafe,Richmond,VA,61
+EVT-00143,Spring Cambridge Book Club,Book Club,2025-06-04,Cambridge Coffee House,Cambridge,MA,11
+EVT-00144,Monthly Worcester Ghost Tour,Ghost Tour,2025-07-03,Old Town Worcester,Worcester,MA,19
+EVT-00145,Local Denver Speed Dating,Speed Dating,2024-04-01,Denver Wine Bar,Denver,CO,36
+EVT-00146,Grand Birmingham Language Exchange,Language Exchange,2026-03-06,Birmingham Cultural Center,Birmingham,AL,77
+EVT-00147,Monthly Houston Comedy Night,Comedy Night,2025-12-15,Houston Comedy Club,Houston,TX,394
+EVT-00148,Annual San Jose Pottery Workshop,Pottery Workshop,2026-11-08,The San Jose Pottery,San Jose,CA,28
+EVT-00149,Downtown Montgomery Cycling Tour,Cycling Tour,2025-08-19,Montgomery Greenway,Montgomery,AL,121
+EVT-00150,Winter Detroit Movie Screening,Movie Screening,2026-03-16,The Detroit Theater,Detroit,MI,55
+EVT-00151,Grand San Diego Outdoor Movie Night,Outdoor Movie Night,2024-08-02,San Diego Waterfront,San Diego,CA,242
+EVT-00152,Weekend Fayetteville Ghost Tour,Ghost Tour,2025-12-26,Fayetteville Historic District,Fayetteville,AR,44
+EVT-00153,Weekend Seattle Rooftop Party,Rooftop Party,2026-12-27,The Seattle Penthouse,Seattle,WA,126
+EVT-00154,Grand Baton Rouge Scavenger Hunt,Scavenger Hunt,2025-05-12,Baton Rouge Waterfront,Baton Rouge,LA,73
+EVT-00155,Fall Boulder Painting Class,Painting Class,2026-07-10,Brush & Canvas Boulder,Boulder,CO,8
+EVT-00156,Annual Minneapolis Farmers Market,Farmers Market,2026-05-24,Downtown Minneapolis Square,Minneapolis,MN,868
+EVT-00157,Community Denver Open Mic Night,Open Mic Night,2025-09-16,The Denver Stage,Denver,CO,171
+EVT-00158,Annual San Francisco Game Night,Game Night,2026-10-11,San Francisco Game Lounge,San Francisco,CA,62
+EVT-00159,Weekend Miami Ghost Tour,Ghost Tour,2025-11-13,Miami Cemetery Walk,Miami,FL,59
+EVT-00160,Local Cedar Rapids Food Festival,Food Festival,2026-03-02,Cedar Rapids Fairgrounds,Cedar Rapids,IA,2533
+EVT-00161,Monthly San Jose Fitness Bootcamp,Fitness Bootcamp,2026-08-05,San Jose Athletic Club,San Jose,CA,31
+EVT-00162,Annual Aurora Pottery Workshop,Pottery Workshop,2024-01-15,Aurora Clay Studio,Aurora,IL,9
+EVT-00163,Annual Jacksonville Startup Pitch Night,Startup Pitch Night,2024-04-18,Jacksonville Startup Studio,Jacksonville,FL,191
+EVT-00164,Spring St. Louis Startup Pitch Night,Startup Pitch Night,2026-03-20,St. Louis Startup Studio,St. Louis,MO,168
+EVT-00165,Fall Portland Cooking Class,Cooking Class,2025-10-13,The Portland Kitchen,Portland,OR,22
+EVT-00166,Summer Baltimore Marathon,Marathon,2024-12-25,Baltimore Riverfront,Baltimore,MD,8972
+EVT-00167,Downtown Richmond Dance Class,Dance Class,2025-04-09,Richmond Dance Studio,Richmond,VA,36
+EVT-00168,Summer New York City 5K Run,5K Run,2026-03-07,New York City Trail,New York City,NY,602
+EVT-00169,Monthly Des Moines Sports Watch Party,Sports Watch Party,2025-03-16,Des Moines Fan Zone,Des Moines,IA,393
+EVT-00170,Grand Dallas Jazz Night,Jazz Night,2024-01-11,The Dallas Speakeasy,Dallas,TX,99
+EVT-00171,Annual Fayetteville Book Club,Book Club,2025-07-04,Fayetteville Coffee House,Fayetteville,AR,14
+EVT-00172,Winter Annapolis Scavenger Hunt,Scavenger Hunt,2026-10-11,Annapolis Waterfront,Annapolis,MD,91
+EVT-00173,Local Naperville Open Mic Night,Open Mic Night,2024-02-27,Naperville Arts Cafe,Naperville,IL,138
+EVT-00174,Monthly Omaha Photography Walk,Photography Walk,2024-06-04,Omaha Arts District,Omaha,NE,35
+EVT-00175,Premier Austin Pottery Workshop,Pottery Workshop,2026-01-23,Austin Arts Co-op,Austin,TX,21
+EVT-00176,Annual San Diego Networking Event,Networking Event,2024-03-10,The San Diego Club,San Diego,CA,92
+EVT-00177,Premier Atlanta Street Fair,Street Fair,2025-03-06,Downtown Atlanta,Atlanta,GA,12015
+EVT-00178,Summer Scottsdale Scavenger Hunt,Scavenger Hunt,2024-07-12,Scottsdale Waterfront,Scottsdale,AZ,12
+EVT-00179,Premier Boulder Flea Market,Flea Market,2025-12-26,Boulder Open Market,Boulder,CO,841
+EVT-00180,Monthly Phoenix Holiday Market,Holiday Market,2024-08-05,Downtown Phoenix Plaza,Phoenix,AZ,2805
+EVT-00181,Premier Madison Book Club,Book Club,2024-03-02,Madison Coffee House,Madison,WI,16
+EVT-00182,Summer Worcester Dance Class,Dance Class,2025-04-30,Worcester Arts Center,Worcester,MA,28
+EVT-00183,Premier Columbus Networking Event,Networking Event,2024-02-22,Columbus Convention Center,Columbus,OH,105
+EVT-00184,Spring Spokane Volunteer Day,Volunteer Day,2026-04-03,Spokane Food Bank,Spokane,WA,200
+EVT-00185,Local Overland Park Karaoke Night,Karaoke Night,2024-09-12,Overland Park Karaoke Bar,Overland Park,KS,90
+EVT-00186,Grand Albuquerque Jazz Night,Jazz Night,2024-03-10,The Albuquerque Speakeasy,Albuquerque,NM,250
+EVT-00187,Local New York City Cooking Class,Cooking Class,2024-10-19,New York City Culinary School,New York City,NY,10
+EVT-00188,Evening Omaha 5K Run,5K Run,2026-10-01,Omaha Park,Omaha,NE,540
+EVT-00189,Evening Jersey City Trivia Night,Trivia Night,2026-08-04,Jersey City Pub,Jersey City,NJ,134
+EVT-00190,Community New York City Escape Room,Escape Room,2025-05-27,The New York City Escape,New York City,NY,10
+EVT-00191,Special Reno Food Festival,Food Festival,2026-01-18,Reno Waterfront Park,Reno,NV,3701
+EVT-00192,Evening Minneapolis Meditation Session,Meditation Session,2025-08-07,Calm Minneapolis,Minneapolis,MN,39
+EVT-00193,Annual Albuquerque Language Exchange,Language Exchange,2025-09-27,Albuquerque Community Hub,Albuquerque,NM,45
+EVT-00194,Downtown Pittsburgh Rooftop Party,Rooftop Party,2026-04-30,The Pittsburgh Penthouse,Pittsburgh,PA,237
+EVT-00195,Weekend Kansas City Hackathon,Hackathon,2025-12-26,Kansas City Tech Campus,Kansas City,MO,72
+EVT-00196,Spring Cincinnati Painting Class,Painting Class,2024-05-26,Cincinnati Art Studio,Cincinnati,OH,9
+EVT-00197,Weekend Montgomery Speed Dating,Speed Dating,2024-07-17,The Montgomery Lounge,Montgomery,AL,44
+EVT-00198,Summer St. Louis Board Game Cafe,Board Game Cafe,2024-12-27,St. Louis Board Room,St. Louis,MO,34
+EVT-00199,Summer Fort Wayne Concert,Concert,2026-09-06,Fort Wayne Live,Fort Wayne,IN,2191
+EVT-00200,Downtown Tucson Pottery Workshop,Pottery Workshop,2025-05-14,Tucson Clay Studio,Tucson,AZ,20
+EVT-00201,Downtown Jacksonville Volunteer Day,Volunteer Day,2025-05-05,Jacksonville Community Center,Jacksonville,FL,100
+EVT-00202,Downtown Los Angeles Game Night,Game Night,2024-12-12,Los Angeles Arcade Bar,Los Angeles,CA,45
+EVT-00203,Annual Los Angeles Game Night,Game Night,2025-08-29,Level Up Los Angeles,Los Angeles,CA,78
+EVT-00204,Summer Baton Rouge Cycling Tour,Cycling Tour,2025-07-12,Baton Rouge Bike Path,Baton Rouge,LA,415
+EVT-00205,Community Jacksonville 5K Run,5K Run,2026-10-11,Jacksonville Lakefront,Jacksonville,FL,1430
+EVT-00206,Grand Raleigh Yoga Class,Yoga Class,2025-02-19,Raleigh Wellness Center,Raleigh,NC,39
+EVT-00207,Evening Scottsdale Cycling Tour,Cycling Tour,2024-07-04,Scottsdale Greenway,Scottsdale,AZ,424
+EVT-00208,Weekend San Francisco Trivia Night,Trivia Night,2026-10-27,The San Francisco Tap Room,San Francisco,CA,90
+EVT-00209,Summer Austin Hackathon,Hackathon,2024-02-16,Code Austin,Austin,TX,125
+EVT-00210,Premier Anchorage Marathon,Marathon,2025-06-07,Anchorage Riverfront,Anchorage,AK,6172
+EVT-00211,Special Reno Farmers Market,Farmers Market,2026-02-17,Downtown Reno Square,Reno,NV,837
+EVT-00212,Winter San Francisco Volunteer Day,Volunteer Day,2024-10-30,San Francisco Community Center,San Francisco,CA,127
+EVT-00213,Spring Phoenix Painting Class,Painting Class,2024-12-25,Phoenix Creative Space,Phoenix,AZ,39
+EVT-00214,Monthly Newark Wine Tasting,Wine Tasting,2026-10-27,Vino Newark,Newark,NJ,68
+EVT-00215,Fall Des Moines Cultural Festival,Cultural Festival,2026-12-31,Des Moines Fairgrounds,Des Moines,IA,7069
+EVT-00216,Fall Rochester Sports Watch Party,Sports Watch Party,2024-10-02,Rochester Fan Zone,Rochester,NY,465
+EVT-00217,Summer Ann Arbor Game Night,Game Night,2026-10-21,Ann Arbor Game Lounge,Ann Arbor,MI,67
+EVT-00218,Summer Portland Trivia Night,Trivia Night,2025-04-30,Portland Pub,Portland,OR,84
+EVT-00219,Evening Knoxville Yoga Class,Yoga Class,2026-02-26,Zen Knoxville,Knoxville,TN,60
+EVT-00220,Summer Omaha Yoga Class,Yoga Class,2025-04-12,Zen Omaha,Omaha,NE,49
+EVT-00221,Winter Cincinnati Board Game Cafe,Board Game Cafe,2026-09-18,Cincinnati Game Cafe,Cincinnati,OH,50
+EVT-00222,Local Tucson Book Club,Book Club,2026-05-31,Tucson Coffee House,Tucson,AZ,20
+EVT-00223,Special Anchorage Photography Walk,Photography Walk,2026-05-19,Anchorage Arts District,Anchorage,AK,56
+EVT-00224,Weekend Tampa Speed Dating,Speed Dating,2026-12-27,The Tampa Lounge,Tampa,FL,33
+EVT-00225,Weekend Jersey City Cycling Tour,Cycling Tour,2024-02-29,Jersey City Greenway,Jersey City,NJ,122
+EVT-00226,Special Honolulu Street Fair,Street Fair,2026-07-06,Honolulu Arts District,Honolulu,HI,10580
+EVT-00227,Spring Oklahoma City Ghost Tour,Ghost Tour,2025-03-29,Oklahoma City Cemetery Walk,Oklahoma City,OK,22
+EVT-00228,Annual Philadelphia Farmers Market,Farmers Market,2025-05-27,Philadelphia Central Park,Philadelphia,PA,175
+EVT-00229,Downtown Jacksonville Scavenger Hunt,Scavenger Hunt,2026-01-18,Jacksonville Historic District,Jacksonville,FL,56
+EVT-00230,Local Annapolis Cultural Festival,Cultural Festival,2025-11-17,Annapolis Cultural Park,Annapolis,MD,7730
+EVT-00231,Fall Albuquerque Fitness Bootcamp,Fitness Bootcamp,2026-03-18,Albuquerque Sports Park,Albuquerque,NM,44
+EVT-00232,Grand Oklahoma City Photography Walk,Photography Walk,2024-11-28,Oklahoma City Waterfront,Oklahoma City,OK,17
+EVT-00233,Annual Sacramento Hackathon,Hackathon,2025-01-28,Sacramento Innovation Center,Sacramento,CA,157
+EVT-00234,Spring Tacoma Cooking Class,Cooking Class,2026-09-27,Cook & Learn Tacoma,Tacoma,WA,9
+EVT-00235,Annual Orlando Holiday Market,Holiday Market,2026-03-24,Orlando Winter Village,Orlando,FL,1295
+EVT-00236,Premier Minneapolis Wine Tasting,Wine Tasting,2025-04-01,Minneapolis Cellar,Minneapolis,MN,21
+EVT-00237,Monthly Grand Rapids Escape Room,Escape Room,2024-11-18,Puzzle House Grand Rapids,Grand Rapids,MI,4
+EVT-00238,Downtown Philadelphia Craft Fair,Craft Fair,2024-03-24,Philadelphia Arts Center,Philadelphia,PA,933
+EVT-00239,Spring Kansas City Open Mic Night,Open Mic Night,2024-07-12,Kansas City Coffee House,Kansas City,MO,69
+EVT-00240,Spring San Francisco Book Club,Book Club,2026-06-07,The San Francisco Bookshop,San Francisco,CA,26
+EVT-00241,Annual Los Angeles Concert,Concert,2026-09-04,Los Angeles Arena,Los Angeles,CA,4024
+EVT-00242,Winter Cincinnati Street Fair,Street Fair,2024-11-10,Cincinnati Arts District,Cincinnati,OH,8257
+EVT-00243,Fall Fort Wayne Scavenger Hunt,Scavenger Hunt,2026-03-09,Fort Wayne Downtown,Fort Wayne,IN,78
+EVT-00244,Downtown New York City Cooking Class,Cooking Class,2024-07-22,Cook & Learn New York City,New York City,NY,20
+EVT-00245,Annual Knoxville Marathon,Marathon,2025-01-18,Knoxville City Center,Knoxville,TN,6433
+EVT-00246,Premier Colorado Springs Comedy Night,Comedy Night,2026-04-28,The Colorado Springs Improv,Colorado Springs,CO,310
+EVT-00247,Local Austin Tech Meetup,Tech Meetup,2026-10-28,Austin Tech Center,Austin,TX,87
+EVT-00248,Spring Baton Rouge Painting Class,Painting Class,2024-07-20,Brush & Canvas Baton Rouge,Baton Rouge,LA,37
+EVT-00249,Summer San Antonio Photography Walk,Photography Walk,2024-10-08,San Antonio Historic District,San Antonio,TX,42
+EVT-00250,Downtown Baton Rouge Comedy Night,Comedy Night,2024-07-23,Laugh Factory Baton Rouge,Baton Rouge,LA,244
+EVT-00251,Downtown Seattle Beer Festival,Beer Festival,2026-11-10,Seattle Fairgrounds,Seattle,WA,1575
+EVT-00252,Premier Lincoln Tech Meetup,Tech Meetup,2026-04-26,Lincoln Innovation Hub,Lincoln,NE,120
+EVT-00253,Weekend Charleston Karaoke Night,Karaoke Night,2024-04-27,Charleston Karaoke Bar,Charleston,SC,81
+EVT-00254,Summer Las Vegas Networking Event,Networking Event,2026-11-17,Las Vegas Rooftop Lounge,Las Vegas,NV,103
+EVT-00255,Evening Worcester Cultural Festival,Cultural Festival,2024-04-15,Worcester Cultural Park,Worcester,MA,4455
+EVT-00256,Annual Denver Hackathon,Hackathon,2026-03-23,Denver Innovation Center,Denver,CO,180
+EVT-00257,Monthly Overland Park Board Game Cafe,Board Game Cafe,2025-08-03,Meeple Overland Park,Overland Park,KS,26
+EVT-00258,Grand Memphis Rooftop Party,Rooftop Party,2026-02-28,The Memphis Penthouse,Memphis,TN,154
+EVT-00259,Community St. Louis Painting Class,Painting Class,2025-07-03,St. Louis Art Studio,St. Louis,MO,21
+EVT-00260,Weekend Spokane Language Exchange,Language Exchange,2024-08-19,Spokane Community Hub,Spokane,WA,10
+EVT-00261,Downtown Jersey City Language Exchange,Language Exchange,2026-08-08,Jersey City Cultural Center,Jersey City,NJ,16
+EVT-00262,Special Salt Lake City Trivia Night,Trivia Night,2025-11-20,The Salt Lake City Tap Room,Salt Lake City,UT,40
+EVT-00263,Summer St. Louis Cycling Tour,Cycling Tour,2024-08-24,St. Louis Greenway,St. Louis,MO,491
+EVT-00264,Spring Minneapolis Holiday Market,Holiday Market,2026-07-08,Minneapolis Winter Village,Minneapolis,MN,2337
+EVT-00265,Fall Provo Hiking Trip,Hiking Trip,2024-09-06,Provo State Park,Provo,UT,49
+EVT-00266,Annual Virginia Beach Speed Dating,Speed Dating,2024-04-01,Virginia Beach Wine Bar,Virginia Beach,VA,24
+EVT-00267,Premier New Orleans Startup Pitch Night,Startup Pitch Night,2026-03-24,New Orleans Innovation Hub,New Orleans,LA,149
+EVT-00268,Downtown Birmingham Movie Screening,Movie Screening,2024-12-17,Birmingham Drive-In,Birmingham,AL,186
+EVT-00269,Community Richmond Concert,Concert,2025-12-21,Richmond Live,Richmond,VA,8807
+EVT-00270,Winter Charlotte Karaoke Night,Karaoke Night,2026-03-12,Sing Along Charlotte,Charlotte,NC,108
+EVT-00271,Spring Annapolis Ghost Tour,Ghost Tour,2024-01-17,Annapolis Cemetery Walk,Annapolis,MD,33
+EVT-00272,Special Memphis Ghost Tour,Ghost Tour,2025-04-18,Memphis Cemetery Walk,Memphis,TN,44
+EVT-00273,Community Miami Language Exchange,Language Exchange,2025-04-25,Lingua Miami,Miami,FL,52
+EVT-00274,Evening Cambridge Street Fair,Street Fair,2024-06-13,Cambridge Main Street,Cambridge,MA,5613
+EVT-00275,Spring Atlanta Flea Market,Flea Market,2025-11-16,Atlanta Open Market,Atlanta,GA,1919
+EVT-00276,Spring Richmond Language Exchange,Language Exchange,2026-02-21,Richmond Community Hub,Richmond,VA,61
+EVT-00277,Community Saint Paul Language Exchange,Language Exchange,2025-05-19,Lingua Saint Paul,Saint Paul,MN,38
+EVT-00278,Local Spokane Comedy Night,Comedy Night,2026-04-25,Laugh Factory Spokane,Spokane,WA,124
+EVT-00279,Evening Charleston Board Game Cafe,Board Game Cafe,2025-08-10,Charleston Board Room,Charleston,SC,23
+EVT-00280,Local Grand Rapids Beer Festival,Beer Festival,2025-04-10,Grand Rapids Fairgrounds,Grand Rapids,MI,2990
+EVT-00281,Weekend Cleveland Karaoke Night,Karaoke Night,2024-05-02,Cleveland Karaoke Bar,Cleveland,OH,24
+EVT-00282,Evening Annapolis Meditation Session,Meditation Session,2026-01-17,Calm Annapolis,Annapolis,MD,38
+EVT-00283,Fall Cedar Rapids Hiking Trip,Hiking Trip,2025-08-08,Cedar Rapids Trail Head,Cedar Rapids,IA,14
+EVT-00284,Downtown Denver Cycling Tour,Cycling Tour,2026-04-26,Denver Bike Path,Denver,CO,284
+EVT-00285,Downtown Atlanta Trivia Night,Trivia Night,2026-06-22,Atlanta Brewery,Atlanta,GA,30
+EVT-00286,Summer Indianapolis Sports Watch Party,Sports Watch Party,2025-12-16,Indianapolis Fan Zone,Indianapolis,IN,476
+EVT-00287,Special Tucson Street Fair,Street Fair,2025-05-06,Downtown Tucson,Tucson,AZ,1241
+EVT-00288,Special San Antonio Outdoor Movie Night,Outdoor Movie Night,2026-11-21,San Antonio Waterfront,San Antonio,TX,423
+EVT-00289,Special San Francisco Language Exchange,Language Exchange,2025-10-25,Lingua San Francisco,San Francisco,CA,26
+EVT-00290,Monthly Sacramento Marathon,Marathon,2026-01-27,Sacramento Sports Complex,Sacramento,CA,6960
+EVT-00291,Winter Jacksonville Trivia Night,Trivia Night,2026-09-02,Jacksonville Brewery,Jacksonville,FL,107
+EVT-00292,Evening Salem Trivia Night,Trivia Night,2024-01-04,Salem Brewery,Salem,OR,85
+EVT-00293,Annual Orlando Yoga Class,Yoga Class,2025-10-24,Orlando Wellness Center,Orlando,FL,16
+EVT-00294,Winter Eugene Sports Watch Party,Sports Watch Party,2025-01-18,Eugene Fan Zone,Eugene,OR,425
+EVT-00295,Premier San Jose Outdoor Movie Night,Outdoor Movie Night,2026-12-30,San Jose Waterfront,San Jose,CA,406
+EVT-00296,Monthly Albuquerque Holiday Market,Holiday Market,2024-08-30,Albuquerque Town Square,Albuquerque,NM,251
+EVT-00297,Weekend Salem Networking Event,Networking Event,2025-10-06,Salem Convention Center,Salem,OR,65
+EVT-00298,Premier Albuquerque Tech Meetup,Tech Meetup,2025-05-10,WeWork Albuquerque,Albuquerque,NM,97
+EVT-00299,Summer Wichita Startup Pitch Night,Startup Pitch Night,2025-09-05,Wichita Innovation Hub,Wichita,KS,50
+EVT-00300,Annual Chicago Concert,Concert,2024-11-16,The Chicago Music Hall,Chicago,IL,739
+EVT-00301,Fall Cambridge Cultural Festival,Cultural Festival,2024-07-06,Downtown Cambridge,Cambridge,MA,2022
+EVT-00302,Evening Memphis Hiking Trip,Hiking Trip,2024-11-05,Memphis Nature Reserve,Memphis,TN,21
+EVT-00303,Local Virginia Beach Speed Dating,Speed Dating,2024-06-21,The Virginia Beach Lounge,Virginia Beach,VA,24
+EVT-00304,Winter Phoenix Board Game Cafe,Board Game Cafe,2024-10-16,Phoenix Game Cafe,Phoenix,AZ,49
+EVT-00305,Grand Boston Charity Gala,Charity Gala,2025-03-23,Boston Grand Ballroom,Boston,MA,150
+EVT-00306,Community San Diego Concert,Concert,2024-03-18,San Diego Arena,San Diego,CA,17862
+EVT-00307,Grand Madison Outdoor Movie Night,Outdoor Movie Night,2025-05-01,Madison Amphitheater,Madison,WI,121
+EVT-00308,Fall Spokane Holiday Market,Holiday Market,2024-07-05,Spokane Town Square,Spokane,WA,2407
+EVT-00309,Premier New Orleans Farmers Market,Farmers Market,2025-01-06,New Orleans Community Plaza,New Orleans,LA,464
+EVT-00310,Premier Durham Open Mic Night,Open Mic Night,2026-11-23,Durham Coffee House,Durham,NC,124
+EVT-00311,Evening Houston Language Exchange,Language Exchange,2024-01-01,Houston Cultural Center,Houston,TX,16
+EVT-00312,Evening Austin Beer Festival,Beer Festival,2025-12-05,Downtown Austin Park,Austin,TX,2784
+EVT-00313,Local Salt Lake City Wine Tasting,Wine Tasting,2024-08-03,Vino Salt Lake City,Salt Lake City,UT,77
+EVT-00314,Community St. Louis Picnic in the Park,Picnic in the Park,2024-09-13,St. Louis Botanical Garden,St. Louis,MO,143
+EVT-00315,Downtown Dallas Trivia Night,Trivia Night,2026-04-18,Dallas Pub,Dallas,TX,30
+EVT-00316,Annual Naperville Food Festival,Food Festival,2026-04-28,Naperville Fairgrounds,Naperville,IL,2315
+EVT-00317,Summer San Jose Networking Event,Networking Event,2025-05-25,San Jose Rooftop Lounge,San Jose,CA,60
+EVT-00318,Annual Albuquerque Open Mic Night,Open Mic Night,2026-07-15,Albuquerque Coffee House,Albuquerque,NM,34
+EVT-00319,Annual Durham Art Exhibition,Art Exhibition,2025-04-23,The Durham Gallery,Durham,NC,179
+EVT-00320,Special Raleigh Marathon,Marathon,2024-07-29,Raleigh City Center,Raleigh,NC,3559
+EVT-00321,Monthly Wichita Sunset Cruise,Sunset Cruise,2025-04-13,Wichita Marina,Wichita,KS,43
+EVT-00322,Community Oklahoma City Painting Class,Painting Class,2025-04-10,Brush & Canvas Oklahoma City,Oklahoma City,OK,19
+EVT-00323,Local Eugene Networking Event,Networking Event,2024-11-22,The Eugene Club,Eugene,OR,60
+EVT-00324,Winter Knoxville Jazz Night,Jazz Night,2025-04-30,Knoxville Jazz Club,Knoxville,TN,258
+EVT-00325,Summer Annapolis Marathon,Marathon,2026-10-27,Annapolis Riverfront,Annapolis,MD,7510
+EVT-00326,Community Cambridge Beer Festival,Beer Festival,2024-10-26,Cambridge Brewery District,Cambridge,MA,2359
+EVT-00327,Evening Scottsdale Picnic in the Park,Picnic in the Park,2026-08-15,Scottsdale Botanical Garden,Scottsdale,AZ,85
+EVT-00328,Downtown Cambridge Board Game Cafe,Board Game Cafe,2026-11-08,Cambridge Game Cafe,Cambridge,MA,30
+EVT-00329,Weekend Richmond Karaoke Night,Karaoke Night,2026-12-02,Richmond Karaoke Bar,Richmond,VA,111
+EVT-00330,Fall Rochester Cultural Festival,Cultural Festival,2024-10-05,Rochester Cultural Park,Rochester,NY,1177
+EVT-00331,Annual Cambridge Wine Tasting,Wine Tasting,2024-12-11,Cambridge Cellar,Cambridge,MA,47
+EVT-00332,Summer Las Vegas Sunset Cruise,Sunset Cruise,2025-02-17,Las Vegas Marina,Las Vegas,NV,39
+EVT-00333,Community New Orleans Holiday Market,Holiday Market,2024-11-04,New Orleans Winter Village,New Orleans,LA,2611
+EVT-00334,Spring Norfolk Fitness Bootcamp,Fitness Bootcamp,2025-10-21,Norfolk Athletic Club,Norfolk,VA,36
+EVT-00335,Summer Orlando Farmers Market,Farmers Market,2026-07-27,Orlando Community Plaza,Orlando,FL,762
+EVT-00336,Community Anchorage Charity Gala,Charity Gala,2026-01-03,Anchorage Grand Ballroom,Anchorage,AK,305
+EVT-00337,Monthly Honolulu Volunteer Day,Volunteer Day,2026-07-16,Honolulu Food Bank,Honolulu,HI,112
+EVT-00338,Downtown Virginia Beach Wine Tasting,Wine Tasting,2025-05-28,Virginia Beach Wine Bar,Virginia Beach,VA,36
+EVT-00339,Summer Jersey City Meditation Session,Meditation Session,2025-01-14,Calm Jersey City,Jersey City,NJ,25
+EVT-00340,Monthly Phoenix Painting Class,Painting Class,2025-10-14,Brush & Canvas Phoenix,Phoenix,AZ,34
+EVT-00341,Grand Denver Craft Fair,Craft Fair,2026-08-01,Denver Fairgrounds,Denver,CO,873
+EVT-00342,Weekend Baton Rouge Art Exhibition,Art Exhibition,2025-12-10,Baton Rouge Arts Center,Baton Rouge,LA,149
+EVT-00343,Downtown Cambridge Pottery Workshop,Pottery Workshop,2024-10-13,The Cambridge Pottery,Cambridge,MA,26
+EVT-00344,Local Austin Tech Meetup,Tech Meetup,2026-07-25,WeWork Austin,Austin,TX,40
+EVT-00345,Grand Oklahoma City Holiday Market,Holiday Market,2024-02-01,Oklahoma City Winter Village,Oklahoma City,OK,1355
+EVT-00346,Summer Baton Rouge Fitness Bootcamp,Fitness Bootcamp,2024-08-11,FitCamp Baton Rouge,Baton Rouge,LA,36
+EVT-00347,Winter St. Louis Karaoke Night,Karaoke Night,2024-07-21,The St. Louis Lounge,St. Louis,MO,77
+EVT-00348,Winter Los Angeles Singles Mixer,Singles Mixer,2026-11-30,Los Angeles Cocktail Lounge,Los Angeles,CA,138
+EVT-00349,Special San Jose Singles Mixer,Singles Mixer,2026-11-20,The San Jose Social,San Jose,CA,39
+EVT-00350,Annual Overland Park Singles Mixer,Singles Mixer,2024-02-10,The Overland Park Social,Overland Park,KS,64
+EVT-00351,Spring Nashville Farmers Market,Farmers Market,2025-03-30,Nashville Central Park,Nashville,TN,291
+EVT-00352,Spring Tacoma Beer Festival,Beer Festival,2024-02-25,Downtown Tacoma Park,Tacoma,WA,1060
+EVT-00353,Special Worcester Dance Class,Dance Class,2026-07-22,Worcester Dance Studio,Worcester,MA,18
+EVT-00354,Winter New York City Startup Pitch Night,Startup Pitch Night,2026-08-06,New York City Innovation Hub,New York City,NY,64
+EVT-00355,Premier St. Louis Painting Class,Painting Class,2025-04-25,St. Louis Art Studio,St. Louis,MO,35
+EVT-00356,Monthly Pittsburgh Singles Mixer,Singles Mixer,2024-04-08,Pittsburgh Cocktail Lounge,Pittsburgh,PA,60
+EVT-00357,Monthly Cedar Rapids Sunset Cruise,Sunset Cruise,2026-09-29,Cedar Rapids Marina,Cedar Rapids,IA,142
+EVT-00358,Downtown Eugene Charity Gala,Charity Gala,2024-04-25,The Eugene Hotel,Eugene,OR,790
+EVT-00359,Special Boulder Singles Mixer,Singles Mixer,2025-02-05,Boulder Rooftop Bar,Boulder,CO,143
+EVT-00360,Fall Madison Beer Festival,Beer Festival,2026-09-27,Madison Fairgrounds,Madison,WI,318
+EVT-00361,Weekend Overland Park Sports Watch Party,Sports Watch Party,2024-01-14,The Overland Park Grill,Overland Park,KS,75
+EVT-00362,Grand Louisville Art Exhibition,Art Exhibition,2026-10-18,The Louisville Gallery,Louisville,KY,163
+EVT-00363,Evening Norfolk Cultural Festival,Cultural Festival,2025-06-19,Norfolk Cultural Park,Norfolk,VA,2980
+EVT-00364,Special Lincoln Speed Dating,Speed Dating,2024-03-05,Lincoln Wine Bar,Lincoln,NE,47
+EVT-00365,Spring Salem Flea Market,Flea Market,2026-01-24,Salem Open Market,Salem,OR,1944
+EVT-00366,Spring Montgomery Speed Dating,Speed Dating,2026-06-17,Montgomery Social Club,Montgomery,AL,60
+EVT-00367,Annual Denver Speed Dating,Speed Dating,2026-03-18,The Denver Lounge,Denver,CO,55
+EVT-00368,Annual Anchorage Cooking Class,Cooking Class,2025-01-07,The Anchorage Kitchen,Anchorage,AK,28
+EVT-00369,Winter Buffalo Speed Dating,Speed Dating,2025-04-04,Buffalo Social Club,Buffalo,NY,77
+EVT-00370,Evening Des Moines Scavenger Hunt,Scavenger Hunt,2024-02-06,Des Moines Historic District,Des Moines,IA,62
+EVT-00371,Evening Phoenix Sunset Cruise,Sunset Cruise,2024-05-08,Phoenix Harbor,Phoenix,AZ,36
+EVT-00372,Fall Charlotte Concert,Concert,2026-06-25,Charlotte Amphitheater,Charlotte,NC,9246
+EVT-00373,Summer Boulder Pottery Workshop,Pottery Workshop,2025-08-19,Boulder Clay Studio,Boulder,CO,22
+EVT-00374,Winter New York City Craft Fair,Craft Fair,2024-02-01,New York City Arts Center,New York City,NY,606
+EVT-00375,Winter Honolulu Photography Walk,Photography Walk,2026-05-12,Honolulu Arts District,Honolulu,HI,20
+EVT-00376,Winter Durham Meditation Session,Meditation Session,2024-12-15,Durham Wellness Center,Durham,NC,18
+EVT-00377,Premier Grand Rapids Book Club,Book Club,2024-09-08,Grand Rapids Coffee House,Grand Rapids,MI,12
+EVT-00378,Premier Houston Art Exhibition,Art Exhibition,2024-02-16,The Houston Gallery,Houston,TX,170
+EVT-00379,Annual Saint Paul Art Exhibition,Art Exhibition,2026-12-27,The Saint Paul Gallery,Saint Paul,MN,328
+EVT-00380,Community Cincinnati Cultural Festival,Cultural Festival,2025-03-03,Downtown Cincinnati,Cincinnati,OH,1517
+EVT-00381,Special Naperville Game Night,Game Night,2025-08-10,Naperville Arcade Bar,Naperville,IL,68
+EVT-00382,Monthly Omaha Wine Tasting,Wine Tasting,2025-03-25,Omaha Wine Bar,Omaha,NE,62
+EVT-00383,Monthly Buffalo Painting Class,Painting Class,2025-09-22,Buffalo Art Studio,Buffalo,NY,22
+EVT-00384,Spring Seattle Hackathon,Hackathon,2025-06-06,Seattle Tech Campus,Seattle,WA,252
+EVT-00385,Fall Indianapolis 5K Run,5K Run,2025-08-20,Indianapolis Lakefront,Indianapolis,IN,1070
+EVT-00386,Premier Charlotte Flea Market,Flea Market,2026-05-15,Charlotte Fairgrounds,Charlotte,NC,372
+EVT-00387,Spring Des Moines Cultural Festival,Cultural Festival,2026-12-01,Des Moines Fairgrounds,Des Moines,IA,3371
+EVT-00388,Community Colorado Springs Hackathon,Hackathon,2026-02-27,Colorado Springs Innovation Center,Colorado Springs,CO,117
+EVT-00389,Grand Oklahoma City Hiking Trip,Hiking Trip,2025-09-20,Oklahoma City Trail Head,Oklahoma City,OK,18
+EVT-00390,Spring Jacksonville Street Fair,Street Fair,2026-05-08,Jacksonville Arts District,Jacksonville,FL,3892
+EVT-00391,Annual San Diego Charity Gala,Charity Gala,2025-06-17,The San Diego Hotel,San Diego,CA,433
+EVT-00392,Fall Jersey City Singles Mixer,Singles Mixer,2024-05-10,Jersey City Rooftop Bar,Jersey City,NJ,109
+EVT-00393,Weekend Atlanta Holiday Market,Holiday Market,2025-04-30,Atlanta Winter Village,Atlanta,GA,1186
+EVT-00394,Downtown Newark Tech Meetup,Tech Meetup,2026-11-29,Newark Tech Center,Newark,NJ,181
+EVT-00395,Summer Kansas City Yoga Class,Yoga Class,2025-09-04,Kansas City Wellness Center,Kansas City,MO,36
+EVT-00396,Grand Des Moines Street Fair,Street Fair,2026-07-08,Des Moines Arts District,Des Moines,IA,2365
+EVT-00397,Evening Montgomery Book Club,Book Club,2024-10-28,The Montgomery Bookshop,Montgomery,AL,25
+EVT-00398,Weekend Kansas City Marathon,Marathon,2025-08-29,Kansas City Riverfront,Kansas City,MO,5514
+EVT-00399,Grand Minneapolis Dance Class,Dance Class,2024-04-03,Minneapolis Arts Center,Minneapolis,MN,13
+EVT-00400,Local Jacksonville Rooftop Party,Rooftop Party,2026-10-27,Sky Bar Jacksonville,Jacksonville,FL,104
+EVT-00401,Spring Lincoln Holiday Market,Holiday Market,2025-01-02,Downtown Lincoln Plaza,Lincoln,NE,302
+EVT-00402,Premier Santa Fe Art Exhibition,Art Exhibition,2025-05-05,Santa Fe Museum of Art,Santa Fe,NM,96
+EVT-00403,Summer Colorado Springs Marathon,Marathon,2026-11-01,Colorado Springs City Center,Colorado Springs,CO,1449
+EVT-00404,Evening Orlando Game Night,Game Night,2025-09-02,Orlando Game Lounge,Orlando,FL,12
+EVT-00405,Special Minneapolis Karaoke Night,Karaoke Night,2026-01-28,The Minneapolis Lounge,Minneapolis,MN,51
+EVT-00406,Premier Orlando Ghost Tour,Ghost Tour,2025-04-01,Orlando Historic District,Orlando,FL,27
+EVT-00407,Community Boulder Trivia Night,Trivia Night,2026-02-04,The Boulder Tap Room,Boulder,CO,35
+EVT-00408,Spring Fayetteville Farmers Brunch,Farmers Brunch,2024-03-10,Fayetteville Brunch Spot,Fayetteville,AR,124
+EVT-00409,Evening Naperville Board Game Cafe,Board Game Cafe,2025-10-02,Naperville Board Room,Naperville,IL,29
+EVT-00410,Annual Cedar Rapids Cooking Class,Cooking Class,2024-07-10,The Cedar Rapids Kitchen,Cedar Rapids,IA,35
+EVT-00411,Grand Worcester Networking Event,Networking Event,2025-05-01,Worcester Convention Center,Worcester,MA,30
+EVT-00412,Winter New Orleans Escape Room,Escape Room,2025-10-04,Puzzle House New Orleans,New Orleans,LA,7
+EVT-00413,Fall Albuquerque Beer Festival,Beer Festival,2025-01-30,Albuquerque Fairgrounds,Albuquerque,NM,341
+EVT-00414,Winter Charlotte Trivia Night,Trivia Night,2024-11-17,Charlotte Pub,Charlotte,NC,98
+EVT-00415,Grand Birmingham Karaoke Night,Karaoke Night,2026-07-31,The Birmingham Lounge,Birmingham,AL,46
+EVT-00416,Annual Richmond Startup Pitch Night,Startup Pitch Night,2025-05-06,Richmond Startup Studio,Richmond,VA,114
+EVT-00417,Community Aurora Cultural Festival,Cultural Festival,2026-11-18,Downtown Aurora,Aurora,IL,5377
+EVT-00418,Evening San Francisco Cultural Festival,Cultural Festival,2025-11-25,Downtown San Francisco,San Francisco,CA,5206
+EVT-00419,Weekend Baton Rouge Cooking Class,Cooking Class,2024-02-15,Cook & Learn Baton Rouge,Baton Rouge,LA,23
+EVT-00420,Local Columbia Hackathon,Hackathon,2025-08-18,Columbia Tech Campus,Columbia,SC,261
+EVT-00421,Premier Baton Rouge Speed Dating,Speed Dating,2024-01-17,Baton Rouge Social Club,Baton Rouge,LA,46
+EVT-00422,Annual Columbus Street Fair,Street Fair,2024-06-28,Columbus Arts District,Columbus,OH,13613
+EVT-00423,Summer Baltimore Yoga Class,Yoga Class,2026-04-10,Baltimore Yoga Studio,Baltimore,MD,60
+EVT-00424,Downtown Jersey City Networking Event,Networking Event,2026-09-15,Jersey City Convention Center,Jersey City,NJ,186
+EVT-00425,Downtown Kansas City Dance Class,Dance Class,2026-11-14,Kansas City Arts Center,Kansas City,MO,12
+EVT-00426,Weekend Virginia Beach Farmers Brunch,Farmers Brunch,2025-10-10,Virginia Beach Rooftop Garden,Virginia Beach,VA,185
+EVT-00427,Summer Colorado Springs Fitness Bootcamp,Fitness Bootcamp,2025-09-04,Colorado Springs Athletic Club,Colorado Springs,CO,50
+EVT-00428,Grand Milwaukee Board Game Cafe,Board Game Cafe,2026-07-26,Milwaukee Board Room,Milwaukee,WI,12
+EVT-00429,Monthly Sacramento Wine Tasting,Wine Tasting,2024-02-21,Vino Sacramento,Sacramento,CA,44
+EVT-00430,Local Spokane 5K Run,5K Run,2024-12-19,Spokane Trail,Spokane,WA,1116
+EVT-00431,Evening Detroit Game Night,Game Night,2024-11-17,Detroit Arcade Bar,Detroit,MI,77
+EVT-00432,Evening Eugene Hiking Trip,Hiking Trip,2026-07-15,Eugene Nature Reserve,Eugene,OR,15
+EVT-00433,Downtown Lexington Rooftop Party,Rooftop Party,2026-12-04,Lexington Rooftop Lounge,Lexington,KY,191
+EVT-00434,Grand Aurora Picnic in the Park,Picnic in the Park,2025-07-02,Aurora Riverside Park,Aurora,IL,241
+EVT-00435,Fall St. Louis 5K Run,5K Run,2026-07-01,St. Louis Trail,St. Louis,MO,1379
+EVT-00436,Monthly San Francisco Holiday Market,Holiday Market,2026-02-07,San Francisco Winter Village,San Francisco,CA,1906
+EVT-00437,Summer Austin Fitness Bootcamp,Fitness Bootcamp,2025-11-09,Austin Athletic Club,Austin,TX,31
+EVT-00438,Special Tulsa Hiking Trip,Hiking Trip,2025-01-11,Tulsa Nature Reserve,Tulsa,OK,22
+EVT-00439,Winter Oklahoma City Street Fair,Street Fair,2026-01-12,Downtown Oklahoma City,Oklahoma City,OK,12575
+EVT-00440,Spring Des Moines Picnic in the Park,Picnic in the Park,2026-01-06,Des Moines Riverside Park,Des Moines,IA,221
+EVT-00441,Premier Annapolis Speed Dating,Speed Dating,2024-03-20,Annapolis Wine Bar,Annapolis,MD,40
+EVT-00442,Evening Milwaukee Open Mic Night,Open Mic Night,2025-07-07,Milwaukee Coffee House,Milwaukee,WI,68
+EVT-00443,Annual Lexington Picnic in the Park,Picnic in the Park,2025-03-07,Lexington Botanical Garden,Lexington,KY,213
+EVT-00444,Local Annapolis Hiking Trip,Hiking Trip,2025-08-19,Annapolis State Park,Annapolis,MD,39
+EVT-00445,Evening San Francisco Charity Gala,Charity Gala,2025-08-09,San Francisco Grand Ballroom,San Francisco,CA,491
+EVT-00446,Monthly Madison Beer Festival,Beer Festival,2025-06-07,Madison Fairgrounds,Madison,WI,2689
+EVT-00447,Community Columbia Jazz Night,Jazz Night,2026-09-28,Blue Note Columbia,Columbia,SC,300
+EVT-00448,Community Baltimore Startup Pitch Night,Startup Pitch Night,2026-11-28,Venture Baltimore,Baltimore,MD,185
+EVT-00449,Spring Honolulu Dance Class,Dance Class,2025-03-13,Move Honolulu,Honolulu,HI,19
+EVT-00450,Fall Virginia Beach Karaoke Night,Karaoke Night,2026-06-26,The Virginia Beach Lounge,Virginia Beach,VA,25
+EVT-00451,Premier Newark Board Game Cafe,Board Game Cafe,2025-03-18,Newark Game Cafe,Newark,NJ,56
+EVT-00452,Weekend Tucson Escape Room,Escape Room,2026-06-06,Tucson Escape Rooms,Tucson,AZ,6
+EVT-00453,Weekend Fayetteville Comedy Night,Comedy Night,2026-04-15,Laugh Factory Fayetteville,Fayetteville,AR,150
+EVT-00454,Monthly San Jose Pottery Workshop,Pottery Workshop,2026-07-28,The San Jose Pottery,San Jose,CA,18
+EVT-00455,Evening Overland Park Jazz Night,Jazz Night,2026-03-19,Overland Park Jazz Club,Overland Park,KS,107
+EVT-00456,Downtown Columbus Networking Event,Networking Event,2024-07-24,Columbus Convention Center,Columbus,OH,199
+EVT-00457,Summer Montgomery Photography Walk,Photography Walk,2026-11-01,Montgomery Arts District,Montgomery,AL,12
+EVT-00458,Community Madison Hackathon,Hackathon,2025-02-23,Madison Tech Campus,Madison,WI,216
+EVT-00459,Weekend Detroit Singles Mixer,Singles Mixer,2026-12-27,Detroit Cocktail Lounge,Detroit,MI,96
+EVT-00460,Grand Columbus Cultural Festival,Cultural Festival,2026-05-24,Columbus Fairgrounds,Columbus,OH,7631
+EVT-00461,Downtown Reno Marathon,Marathon,2025-12-03,Reno Sports Complex,Reno,NV,8494
+EVT-00462,Annual Denver Farmers Brunch,Farmers Brunch,2025-09-28,Denver Farm Table,Denver,CO,84
+EVT-00463,Premier Cincinnati Tech Meetup,Tech Meetup,2026-02-03,Cincinnati Innovation Hub,Cincinnati,OH,171
+EVT-00464,Premier Jacksonville Game Night,Game Night,2024-03-18,Level Up Jacksonville,Jacksonville,FL,80
+EVT-00465,Spring Savannah Craft Fair,Craft Fair,2025-03-20,Savannah Community Center,Savannah,GA,251
+EVT-00466,Grand Oklahoma City Photography Walk,Photography Walk,2024-05-08,Oklahoma City Arts District,Oklahoma City,OK,35
+EVT-00467,Premier Des Moines Cooking Class,Cooking Class,2026-11-20,The Des Moines Kitchen,Des Moines,IA,11
+EVT-00468,Weekend Grand Rapids Karaoke Night,Karaoke Night,2025-09-18,The Grand Rapids Lounge,Grand Rapids,MI,45
+EVT-00469,Evening Los Angeles Picnic in the Park,Picnic in the Park,2026-08-01,Los Angeles Botanical Garden,Los Angeles,CA,300
+EVT-00470,Local Cincinnati Networking Event,Networking Event,2025-11-01,The Cincinnati Club,Cincinnati,OH,148
+EVT-00471,Weekend Oklahoma City 5K Run,5K Run,2026-07-01,Oklahoma City Trail,Oklahoma City,OK,682
+EVT-00472,Fall Eugene Language Exchange,Language Exchange,2025-01-11,Lingua Eugene,Eugene,OR,11
+EVT-00473,Evening Santa Fe Wine Tasting,Wine Tasting,2024-04-24,Santa Fe Wine Bar,Santa Fe,NM,73
+EVT-00474,Premier Sacramento Sunset Cruise,Sunset Cruise,2025-11-11,Sacramento Waterfront Dock,Sacramento,CA,31
+EVT-00475,Premier Aurora Cycling Tour,Cycling Tour,2024-09-08,Aurora Bike Path,Aurora,IL,99
+EVT-00476,Grand Las Vegas Farmers Brunch,Farmers Brunch,2024-06-18,Las Vegas Rooftop Garden,Las Vegas,NV,56
+EVT-00477,Grand St. Louis Movie Screening,Movie Screening,2026-06-18,St. Louis Rooftop Cinema,St. Louis,MO,158
+EVT-00478,Monthly Overland Park Fitness Bootcamp,Fitness Bootcamp,2024-07-08,Overland Park Athletic Club,Overland Park,KS,13
+EVT-00479,Fall Nashville Farmers Market,Farmers Market,2026-07-20,Nashville Community Plaza,Nashville,TN,780
+EVT-00480,Fall Anchorage Wine Tasting,Wine Tasting,2026-01-20,Anchorage Cellar,Anchorage,AK,56
+EVT-00481,Community Philadelphia Cycling Tour,Cycling Tour,2024-08-14,Philadelphia Greenway,Philadelphia,PA,278
+EVT-00482,Weekend Dallas Sunset Cruise,Sunset Cruise,2025-08-28,Dallas Harbor,Dallas,TX,29
+EVT-00483,Spring Las Vegas Cycling Tour,Cycling Tour,2025-08-31,Las Vegas Waterfront,Las Vegas,NV,133
+EVT-00484,Spring Tulsa Jazz Night,Jazz Night,2024-11-17,The Tulsa Speakeasy,Tulsa,OK,92
+EVT-00485,Weekend Atlanta Hiking Trip,Hiking Trip,2026-09-09,Atlanta Nature Reserve,Atlanta,GA,27
+EVT-00486,Summer Los Angeles Street Fair,Street Fair,2025-03-22,Los Angeles Arts District,Los Angeles,CA,2243
+EVT-00487,Community Nashville Holiday Market,Holiday Market,2024-10-13,Downtown Nashville Plaza,Nashville,TN,2558
+EVT-00488,Summer Lexington Pottery Workshop,Pottery Workshop,2024-02-26,Lexington Arts Co-op,Lexington,KY,9
+EVT-00489,Local Tulsa Book Club,Book Club,2024-11-22,Tulsa Public Library,Tulsa,OK,23
+EVT-00490,Local Atlanta Trivia Night,Trivia Night,2026-11-09,The Atlanta Tap Room,Atlanta,GA,123
+EVT-00491,Weekend Ann Arbor Concert,Concert,2026-10-10,Ann Arbor Live,Ann Arbor,MI,2770
+EVT-00492,Grand Cincinnati Jazz Night,Jazz Night,2025-04-29,The Cincinnati Speakeasy,Cincinnati,OH,209
+EVT-00493,Weekend Colorado Springs Sunset Cruise,Sunset Cruise,2026-10-16,Colorado Springs Harbor,Colorado Springs,CO,102
+EVT-00494,Annual Minneapolis Open Mic Night,Open Mic Night,2025-07-26,Minneapolis Coffee House,Minneapolis,MN,143
+EVT-00495,Spring Baton Rouge Scavenger Hunt,Scavenger Hunt,2026-10-07,Baton Rouge Downtown,Baton Rouge,LA,82
+EVT-00496,Winter Annapolis Comedy Night,Comedy Night,2025-11-12,Annapolis Comedy Club,Annapolis,MD,289
+EVT-00497,Weekend Annapolis Board Game Cafe,Board Game Cafe,2026-04-11,Meeple Annapolis,Annapolis,MD,13
+EVT-00498,Evening San Diego Picnic in the Park,Picnic in the Park,2025-12-17,San Diego Botanical Garden,San Diego,CA,159
+EVT-00499,Evening Richmond Art Exhibition,Art Exhibition,2024-12-05,The Richmond Gallery,Richmond,VA,280
+EVT-00500,Special Birmingham Concert,Concert,2025-03-18,The Birmingham Music Hall,Birmingham,AL,7994
+EVT-00501,Grand Annapolis Painting Class,Painting Class,2024-09-02,Annapolis Creative Space,Annapolis,MD,34
+EVT-00502,Spring Indianapolis Picnic in the Park,Picnic in the Park,2025-09-10,Indianapolis Green,Indianapolis,IN,123
+EVT-00503,Fall Fayetteville Beer Festival,Beer Festival,2024-08-26,Fayetteville Fairgrounds,Fayetteville,AR,2938
+EVT-00504,Spring Cedar Rapids Movie Screening,Movie Screening,2026-01-19,Cedar Rapids Drive-In,Cedar Rapids,IA,58
+EVT-00505,Evening Kansas City Beer Festival,Beer Festival,2025-01-19,Kansas City Brewery District,Kansas City,MO,1524
+EVT-00506,Community Annapolis Escape Room,Escape Room,2026-10-04,Annapolis Escape Rooms,Annapolis,MD,20
+EVT-00507,Community San Antonio 5K Run,5K Run,2024-12-07,San Antonio Lakefront,San Antonio,TX,1184
+EVT-00508,Downtown Cedar Rapids Dance Class,Dance Class,2025-12-03,Cedar Rapids Arts Center,Cedar Rapids,IA,52
+EVT-00509,Fall Durham Meditation Session,Meditation Session,2026-02-25,Calm Durham,Durham,NC,20
+EVT-00510,Weekend Salt Lake City Flea Market,Flea Market,2025-02-19,Salt Lake City Fairgrounds,Salt Lake City,UT,1082
+EVT-00511,Spring Tampa Pottery Workshop,Pottery Workshop,2026-12-04,The Tampa Pottery,Tampa,FL,17
+EVT-00512,Community Indianapolis Cycling Tour,Cycling Tour,2025-11-28,Indianapolis Greenway,Indianapolis,IN,54
+EVT-00513,Winter Rochester Escape Room,Escape Room,2026-06-16,Rochester Escape Rooms,Rochester,NY,11
+EVT-00514,Premier Raleigh Street Fair,Street Fair,2024-08-09,Raleigh Arts District,Raleigh,NC,5191
+EVT-00515,Fall Tulsa Hackathon,Hackathon,2025-05-19,Tulsa Innovation Center,Tulsa,OK,200
+EVT-00516,Premier Colorado Springs Art Exhibition,Art Exhibition,2024-02-01,The Colorado Springs Gallery,Colorado Springs,CO,433
+EVT-00517,Summer New Orleans Farmers Market,Farmers Market,2026-01-20,New Orleans Community Plaza,New Orleans,LA,973
+EVT-00518,Downtown Rochester Hackathon,Hackathon,2024-09-02,Code Rochester,Rochester,NY,23
+EVT-00519,Evening Durham Cycling Tour,Cycling Tour,2025-04-02,Durham Bike Path,Durham,NC,340
+EVT-00520,Winter Birmingham Craft Fair,Craft Fair,2024-06-11,Birmingham Arts Center,Birmingham,AL,1455
+EVT-00521,Premier Richmond Charity Gala,Charity Gala,2024-07-30,Richmond Convention Center,Richmond,VA,561
+EVT-00522,Grand Fort Wayne Jazz Night,Jazz Night,2025-08-14,Fort Wayne Jazz Club,Fort Wayne,IN,234
+EVT-00523,Premier San Antonio Board Game Cafe,Board Game Cafe,2024-09-23,San Antonio Board Room,San Antonio,TX,56
+EVT-00524,Fall St. Louis Karaoke Night,Karaoke Night,2025-11-04,The St. Louis Lounge,St. Louis,MO,71
+EVT-00525,Summer Savannah Craft Fair,Craft Fair,2026-11-27,Savannah Arts Center,Savannah,GA,764
+EVT-00526,Weekend Naperville Tech Meetup,Tech Meetup,2025-08-02,Naperville Tech Center,Naperville,IL,165
+EVT-00527,Weekend Lincoln Board Game Cafe,Board Game Cafe,2024-06-06,Lincoln Board Room,Lincoln,NE,25
+EVT-00528,Annual Provo Food Festival,Food Festival,2026-11-14,Provo Waterfront Park,Provo,UT,1240
+EVT-00529,Fall Houston Marathon,Marathon,2026-04-07,Houston City Center,Houston,TX,2407
+EVT-00530,Weekend Phoenix Tech Meetup,Tech Meetup,2026-09-06,WeWork Phoenix,Phoenix,AZ,201
+EVT-00531,Special Pittsburgh Flea Market,Flea Market,2026-11-10,Pittsburgh Parking Lot,Pittsburgh,PA,791
+EVT-00532,Community Philadelphia Book Club,Book Club,2026-10-26,Philadelphia Public Library,Philadelphia,PA,13
+EVT-00533,Downtown Norfolk Trivia Night,Trivia Night,2026-07-14,The Norfolk Tap Room,Norfolk,VA,60
+EVT-00534,Weekend Omaha 5K Run,5K Run,2026-12-22,Omaha Trail,Omaha,NE,685
+EVT-00535,Evening Wichita Karaoke Night,Karaoke Night,2024-01-30,Wichita Karaoke Bar,Wichita,KS,90
+EVT-00536,Evening Austin Cycling Tour,Cycling Tour,2025-09-07,Austin Bike Path,Austin,TX,58
+EVT-00537,Grand Chicago Scavenger Hunt,Scavenger Hunt,2024-08-25,Chicago Waterfront,Chicago,IL,77
+EVT-00538,Grand Tampa Pottery Workshop,Pottery Workshop,2024-05-04,Tampa Arts Co-op,Tampa,FL,29
+EVT-00539,Summer Portland Volunteer Day,Volunteer Day,2025-10-20,Portland Food Bank,Portland,OR,135
+EVT-00540,Downtown Las Vegas Painting Class,Painting Class,2026-12-01,Brush & Canvas Las Vegas,Las Vegas,NV,38
+EVT-00541,Evening Grand Rapids Trivia Night,Trivia Night,2026-02-17,The Grand Rapids Tap Room,Grand Rapids,MI,146
+EVT-00542,Fall Miami Photography Walk,Photography Walk,2025-12-16,Miami Waterfront,Miami,FL,25
+EVT-00543,Summer San Francisco Farmers Market,Farmers Market,2026-12-19,Downtown San Francisco Square,San Francisco,CA,306
+EVT-00544,Summer Portland Book Club,Book Club,2025-03-20,Portland Coffee House,Portland,OR,12
+EVT-00545,Premier Colorado Springs Sports Watch Party,Sports Watch Party,2024-01-14,Colorado Springs Fan Zone,Colorado Springs,CO,224
+EVT-00546,Grand Baton Rouge Speed Dating,Speed Dating,2025-07-06,The Baton Rouge Lounge,Baton Rouge,LA,80
+EVT-00547,Fall Santa Fe Sunset Cruise,Sunset Cruise,2026-01-11,Santa Fe Marina,Santa Fe,NM,21
+EVT-00548,Monthly Lexington Cultural Festival,Cultural Festival,2025-11-16,Lexington Cultural Park,Lexington,KY,1256
+EVT-00549,Special Kansas City Concert,Concert,2026-06-14,The Kansas City Music Hall,Kansas City,MO,14380
+EVT-00550,Annual Omaha Pottery Workshop,Pottery Workshop,2026-07-13,Omaha Clay Studio,Omaha,NE,25
+EVT-00551,Annual St. Louis Startup Pitch Night,Startup Pitch Night,2025-06-12,St. Louis Innovation Hub,St. Louis,MO,188
+EVT-00552,Premier Orlando Holiday Market,Holiday Market,2024-09-28,Orlando Winter Village,Orlando,FL,2083
+EVT-00553,Spring San Diego Open Mic Night,Open Mic Night,2024-01-29,San Diego Arts Cafe,San Diego,CA,80
+EVT-00554,Annual Tucson Hiking Trip,Hiking Trip,2026-11-05,Tucson Nature Reserve,Tucson,AZ,17
+EVT-00555,Special Raleigh Singles Mixer,Singles Mixer,2024-09-01,Raleigh Cocktail Lounge,Raleigh,NC,118
+EVT-00556,Special Santa Fe Concert,Concert,2024-03-05,Santa Fe Arena,Santa Fe,NM,17393
+EVT-00557,Spring Birmingham Rooftop Party,Rooftop Party,2025-12-07,The Birmingham Penthouse,Birmingham,AL,225
+EVT-00558,Spring Charleston Street Fair,Street Fair,2024-10-03,Charleston Arts District,Charleston,SC,10090
+EVT-00559,Summer Colorado Springs Ghost Tour,Ghost Tour,2026-12-27,Colorado Springs Cemetery Walk,Colorado Springs,CO,26
+EVT-00560,Special Salem Outdoor Movie Night,Outdoor Movie Night,2024-04-18,Salem Park Lawn,Salem,OR,170
+EVT-00561,Community Santa Fe Dance Class,Dance Class,2025-09-19,Santa Fe Arts Center,Santa Fe,NM,60
+EVT-00562,Spring Montgomery Hiking Trip,Hiking Trip,2024-10-26,Montgomery Trail Head,Montgomery,AL,21
+EVT-00563,Special Scottsdale Hiking Trip,Hiking Trip,2025-05-14,Scottsdale Trail Head,Scottsdale,AZ,47
+EVT-00564,Summer Overland Park Beer Festival,Beer Festival,2026-08-06,Overland Park Brewery District,Overland Park,KS,2773
+EVT-00565,Evening Sacramento Meditation Session,Meditation Session,2024-04-09,Sacramento Wellness Center,Sacramento,CA,27
+EVT-00566,Spring Reno Yoga Class,Yoga Class,2026-02-21,Zen Reno,Reno,NV,43
+EVT-00567,Evening Reno Farmers Market,Farmers Market,2026-11-07,Reno Central Park,Reno,NV,261
+EVT-00568,Community Minneapolis Language Exchange,Language Exchange,2026-07-24,Minneapolis Community Hub,Minneapolis,MN,46
+EVT-00569,Premier Memphis Volunteer Day,Volunteer Day,2024-03-16,Memphis Habitat Site,Memphis,TN,39
+EVT-00570,Annual Louisville Charity Gala,Charity Gala,2024-06-07,Louisville Convention Center,Louisville,KY,360
+EVT-00571,Spring Chicago Farmers Brunch,Farmers Brunch,2025-09-01,Chicago Farm Table,Chicago,IL,33
+EVT-00572,Weekend Salem Holiday Market,Holiday Market,2025-11-26,Salem Winter Village,Salem,OR,529
+EVT-00573,Evening Colorado Springs Street Fair,Street Fair,2025-06-19,Colorado Springs Arts District,Colorado Springs,CO,6002
+EVT-00574,Annual Little Rock Tech Meetup,Tech Meetup,2025-03-11,WeWork Little Rock,Little Rock,AR,156
+EVT-00575,Fall Worcester Food Festival,Food Festival,2024-12-01,Worcester Waterfront Park,Worcester,MA,636
+EVT-00576,Fall Louisville Marathon,Marathon,2024-07-16,Louisville Riverfront,Louisville,KY,4787
+EVT-00577,Annual Richmond Wine Tasting,Wine Tasting,2025-11-14,Richmond Wine Bar,Richmond,VA,25
+EVT-00578,Summer Eugene Game Night,Game Night,2026-03-10,Level Up Eugene,Eugene,OR,39
+EVT-00579,Evening Columbia Farmers Brunch,Farmers Brunch,2026-04-12,Columbia Farm Table,Columbia,SC,123
+EVT-00580,Monthly New York City Comedy Night,Comedy Night,2025-07-13,New York City Comedy Club,New York City,NY,382
+EVT-00581,Grand Sacramento Movie Screening,Movie Screening,2024-09-23,Sacramento Drive-In,Sacramento,CA,229
+EVT-00582,Winter Chicago Street Fair,Street Fair,2026-06-28,Chicago Arts District,Chicago,IL,14795
+EVT-00583,Annual Houston Movie Screening,Movie Screening,2025-10-04,Houston Drive-In,Houston,TX,112
+EVT-00584,Annual Richmond Holiday Market,Holiday Market,2024-12-21,Richmond Winter Village,Richmond,VA,2045
+EVT-00585,Downtown Newark Book Club,Book Club,2026-12-29,Newark Public Library,Newark,NJ,22
+EVT-00586,Monthly Norfolk Yoga Class,Yoga Class,2026-03-06,Norfolk Yoga Studio,Norfolk,VA,17
+EVT-00587,Spring Portland Cultural Festival,Cultural Festival,2026-11-21,Portland Fairgrounds,Portland,OR,7131
+EVT-00588,Fall Fort Wayne Marathon,Marathon,2025-08-01,Fort Wayne Riverfront,Fort Wayne,IN,6726
+EVT-00589,Spring Tulsa Hiking Trip,Hiking Trip,2024-02-01,Tulsa State Park,Tulsa,OK,14
+EVT-00590,Evening Naperville Outdoor Movie Night,Outdoor Movie Night,2024-11-13,Naperville Amphitheater,Naperville,IL,540
+EVT-00591,Annual Fayetteville Craft Fair,Craft Fair,2026-10-16,Fayetteville Fairgrounds,Fayetteville,AR,1236
+EVT-00592,Premier Oklahoma City Food Festival,Food Festival,2025-11-10,Oklahoma City Fairgrounds,Oklahoma City,OK,1563
+EVT-00593,Premier Houston Trivia Night,Trivia Night,2024-11-10,The Houston Tap Room,Houston,TX,110
+EVT-00594,Evening Memphis Open Mic Night,Open Mic Night,2024-09-05,Memphis Coffee House,Memphis,TN,158
+EVT-00595,Summer Annapolis Yoga Class,Yoga Class,2024-12-09,Zen Annapolis,Annapolis,MD,50
+EVT-00596,Fall Raleigh Scavenger Hunt,Scavenger Hunt,2025-03-21,Raleigh Historic District,Raleigh,NC,88
+EVT-00597,Community Cleveland Open Mic Night,Open Mic Night,2025-12-07,Cleveland Arts Cafe,Cleveland,OH,145
+EVT-00598,Monthly Santa Fe Game Night,Game Night,2026-09-23,Level Up Santa Fe,Santa Fe,NM,30
+EVT-00599,Monthly Los Angeles Dance Class,Dance Class,2026-12-19,Los Angeles Arts Center,Los Angeles,CA,16
+EVT-00600,Summer Columbia Outdoor Movie Night,Outdoor Movie Night,2025-04-14,Columbia Amphitheater,Columbia,SC,230
+EVT-00601,Monthly Kansas City Art Exhibition,Art Exhibition,2025-04-23,Kansas City Arts Center,Kansas City,MO,277
+EVT-00602,Evening Detroit Startup Pitch Night,Startup Pitch Night,2025-12-01,Detroit Innovation Hub,Detroit,MI,64
+EVT-00603,Monthly Honolulu Escape Room,Escape Room,2025-01-16,The Honolulu Escape,Honolulu,HI,19
+EVT-00604,Community Orlando Tech Meetup,Tech Meetup,2024-07-09,Orlando Tech Center,Orlando,FL,83
+EVT-00605,Winter Memphis Karaoke Night,Karaoke Night,2026-01-13,Memphis Karaoke Bar,Memphis,TN,27
+EVT-00606,Summer Kansas City Game Night,Game Night,2025-03-15,Level Up Kansas City,Kansas City,MO,69
+EVT-00607,Fall Buffalo Dance Class,Dance Class,2025-07-06,Move Buffalo,Buffalo,NY,58
+EVT-00608,Local San Jose Ghost Tour,Ghost Tour,2026-12-27,Old Town San Jose,San Jose,CA,21
+EVT-00609,Grand Nashville Food Festival,Food Festival,2025-05-10,Downtown Nashville Plaza,Nashville,TN,2594
+EVT-00610,Annual Rochester Tech Meetup,Tech Meetup,2025-04-08,Rochester Innovation Hub,Rochester,NY,59
+EVT-00611,Summer Madison Photography Walk,Photography Walk,2025-11-24,Madison Waterfront,Madison,WI,29
+EVT-00612,Winter Albuquerque Comedy Night,Comedy Night,2026-08-20,Laugh Factory Albuquerque,Albuquerque,NM,200
+EVT-00613,Downtown Portland Photography Walk,Photography Walk,2024-12-19,Portland Historic District,Portland,OR,50
+EVT-00614,Community Las Vegas Language Exchange,Language Exchange,2025-06-07,Lingua Las Vegas,Las Vegas,NV,42
+EVT-00615,Evening Fort Wayne Picnic in the Park,Picnic in the Park,2024-02-05,Fort Wayne Botanical Garden,Fort Wayne,IN,210
+EVT-00616,Summer Kansas City Trivia Night,Trivia Night,2026-03-27,The Kansas City Tap Room,Kansas City,MO,111
+EVT-00617,Grand Pittsburgh Volunteer Day,Volunteer Day,2025-04-22,Pittsburgh Habitat Site,Pittsburgh,PA,192
+EVT-00618,Special Nashville Picnic in the Park,Picnic in the Park,2025-01-17,Nashville Riverside Park,Nashville,TN,175
+EVT-00619,Weekend Salem Networking Event,Networking Event,2026-08-02,Salem Rooftop Lounge,Salem,OR,69
+EVT-00620,Premier Fayetteville Beer Festival,Beer Festival,2024-01-29,Fayetteville Fairgrounds,Fayetteville,AR,1993
+EVT-00621,Annual Grand Rapids Concert,Concert,2024-06-23,The Grand Rapids Music Hall,Grand Rapids,MI,19360
+EVT-00622,Downtown Baltimore Pottery Workshop,Pottery Workshop,2025-06-20,Baltimore Clay Studio,Baltimore,MD,16
+EVT-00623,Summer Worcester Painting Class,Painting Class,2024-03-17,Worcester Art Studio,Worcester,MA,31
+EVT-00624,Winter Lexington Startup Pitch Night,Startup Pitch Night,2026-12-20,Lexington Innovation Hub,Lexington,KY,110
+EVT-00625,Spring Tampa Food Festival,Food Festival,2025-04-16,Downtown Tampa Plaza,Tampa,FL,506
+EVT-00626,Weekend Naperville Craft Fair,Craft Fair,2025-12-06,Naperville Community Center,Naperville,IL,903
+EVT-00627,Community Birmingham Scavenger Hunt,Scavenger Hunt,2025-10-25,Birmingham Historic District,Birmingham,AL,58
+EVT-00628,Premier Baltimore Comedy Night,Comedy Night,2025-12-09,Baltimore Comedy Club,Baltimore,MD,138
+EVT-00629,Evening Buffalo Charity Gala,Charity Gala,2026-03-18,The Buffalo Hotel,Buffalo,NY,288
+EVT-00630,Special Provo Comedy Night,Comedy Night,2024-08-07,The Provo Improv,Provo,UT,153
+EVT-00631,Fall San Francisco Holiday Market,Holiday Market,2025-08-04,Downtown San Francisco Plaza,San Francisco,CA,1153
+EVT-00632,Fall Cambridge Hackathon,Hackathon,2024-06-11,Cambridge Innovation Center,Cambridge,MA,34
+EVT-00633,Winter San Francisco Jazz Night,Jazz Night,2024-04-09,The San Francisco Speakeasy,San Francisco,CA,137
+EVT-00634,Downtown Dallas Flea Market,Flea Market,2024-03-22,Dallas Fairgrounds,Dallas,TX,1515
+EVT-00635,Local Raleigh Trivia Night,Trivia Night,2024-01-16,The Raleigh Tap Room,Raleigh,NC,84
+EVT-00636,Weekend Overland Park Farmers Brunch,Farmers Brunch,2026-11-07,Overland Park Rooftop Garden,Overland Park,KS,187
+EVT-00637,Weekend Atlanta Meditation Session,Meditation Session,2026-06-17,Atlanta Wellness Center,Atlanta,GA,36
+EVT-00638,Evening Chicago Trivia Night,Trivia Night,2025-03-14,Chicago Brewery,Chicago,IL,87
+EVT-00639,Weekend Cincinnati Wine Tasting,Wine Tasting,2025-11-04,Cincinnati Cellar,Cincinnati,OH,69
+EVT-00640,Fall Memphis Open Mic Night,Open Mic Night,2025-06-15,Memphis Coffee House,Memphis,TN,50
+EVT-00641,Community Dallas Language Exchange,Language Exchange,2025-10-08,Dallas Community Hub,Dallas,TX,47
+EVT-00642,Monthly Miami Meditation Session,Meditation Session,2026-12-16,Calm Miami,Miami,FL,26
+EVT-00643,Community Newark Networking Event,Networking Event,2025-02-06,The Newark Club,Newark,NJ,191
+EVT-00644,Spring Little Rock Art Exhibition,Art Exhibition,2026-12-15,Little Rock Arts Center,Little Rock,AR,332
+EVT-00645,Evening Oklahoma City Volunteer Day,Volunteer Day,2026-09-09,Oklahoma City Food Bank,Oklahoma City,OK,51
+EVT-00646,Weekend Charlotte Language Exchange,Language Exchange,2025-08-19,Charlotte Cultural Center,Charlotte,NC,36
+EVT-00647,Premier Wichita Cultural Festival,Cultural Festival,2026-11-16,Wichita Fairgrounds,Wichita,KS,7193
+EVT-00648,Winter Colorado Springs Photography Walk,Photography Walk,2024-08-16,Colorado Springs Historic District,Colorado Springs,CO,50
+EVT-00649,Special Raleigh Pottery Workshop,Pottery Workshop,2025-08-06,Raleigh Clay Studio,Raleigh,NC,18
+EVT-00650,Premier Wichita Movie Screening,Movie Screening,2026-12-10,The Wichita Theater,Wichita,KS,90
+EVT-00651,Spring Seattle Karaoke Night,Karaoke Night,2025-03-14,The Seattle Lounge,Seattle,WA,74
+EVT-00652,Annual Baltimore Pottery Workshop,Pottery Workshop,2026-10-16,Baltimore Clay Studio,Baltimore,MD,23
+EVT-00653,Special Cedar Rapids Meditation Session,Meditation Session,2025-07-07,Cedar Rapids Wellness Center,Cedar Rapids,IA,11
+EVT-00654,Spring Cambridge Hiking Trip,Hiking Trip,2024-02-18,Cambridge State Park,Cambridge,MA,20
+EVT-00655,Summer Chicago Board Game Cafe,Board Game Cafe,2025-08-19,Chicago Board Room,Chicago,IL,24
+EVT-00656,Special Indianapolis Craft Fair,Craft Fair,2025-06-05,Indianapolis Community Center,Indianapolis,IN,1338
+EVT-00657,Weekend Lexington Painting Class,Painting Class,2025-03-09,Lexington Art Studio,Lexington,KY,39
+EVT-00658,Premier Cambridge Street Fair,Street Fair,2025-04-20,Cambridge Arts District,Cambridge,MA,10787
+EVT-00659,Monthly Dallas Cooking Class,Cooking Class,2026-03-25,Dallas Culinary School,Dallas,TX,19
+EVT-00660,Annual New York City Book Club,Book Club,2026-01-15,New York City Public Library,New York City,NY,18
+EVT-00661,Evening Austin Comedy Night,Comedy Night,2026-12-22,Laugh Factory Austin,Austin,TX,117
+EVT-00662,Monthly Anchorage Ghost Tour,Ghost Tour,2026-12-08,Anchorage Historic District,Anchorage,AK,42
+EVT-00663,Spring Cedar Rapids Beer Festival,Beer Festival,2025-06-03,Downtown Cedar Rapids Park,Cedar Rapids,IA,1216
+EVT-00664,Downtown San Diego Picnic in the Park,Picnic in the Park,2026-05-30,San Diego Green,San Diego,CA,161
+EVT-00665,Winter Kansas City Concert,Concert,2026-12-30,Kansas City Live,Kansas City,MO,6892
+EVT-00666,Downtown Kansas City Trivia Night,Trivia Night,2025-09-24,Kansas City Pub,Kansas City,MO,121
+EVT-00667,Community Los Angeles Craft Fair,Craft Fair,2025-08-26,Los Angeles Community Center,Los Angeles,CA,151
+EVT-00668,Summer Des Moines Volunteer Day,Volunteer Day,2026-09-08,Des Moines Community Center,Des Moines,IA,20
+EVT-00669,Weekend Sacramento Fitness Bootcamp,Fitness Bootcamp,2025-05-02,Sacramento Athletic Club,Sacramento,CA,29
+EVT-00670,Summer Tucson Language Exchange,Language Exchange,2024-02-14,Tucson Cultural Center,Tucson,AZ,32
+EVT-00671,Annual Minneapolis Wine Tasting,Wine Tasting,2024-07-10,Vino Minneapolis,Minneapolis,MN,55
+EVT-00672,Summer Tacoma Networking Event,Networking Event,2025-07-29,Tacoma Rooftop Lounge,Tacoma,WA,38
+EVT-00673,Evening Philadelphia Cultural Festival,Cultural Festival,2025-07-14,Philadelphia Cultural Park,Philadelphia,PA,6733
+EVT-00674,Downtown Philadelphia Karaoke Night,Karaoke Night,2025-10-04,The Philadelphia Lounge,Philadelphia,PA,22
+EVT-00675,Winter New York City Cultural Festival,Cultural Festival,2026-02-10,New York City Fairgrounds,New York City,NY,7082
+EVT-00676,Summer Cambridge Charity Gala,Charity Gala,2024-09-20,The Cambridge Hotel,Cambridge,MA,272
+EVT-00677,Downtown Tulsa Yoga Class,Yoga Class,2025-11-08,Zen Tulsa,Tulsa,OK,28
+EVT-00678,Special Wichita Charity Gala,Charity Gala,2026-02-06,The Wichita Hotel,Wichita,KS,314
+EVT-00679,Spring San Jose Hackathon,Hackathon,2026-02-05,San Jose Tech Campus,San Jose,CA,204
+EVT-00680,Premier Little Rock Outdoor Movie Night,Outdoor Movie Night,2026-05-23,Little Rock Waterfront,Little Rock,AR,203
+EVT-00681,Spring Las Vegas Outdoor Movie Night,Outdoor Movie Night,2026-12-01,Las Vegas Amphitheater,Las Vegas,NV,225
+EVT-00682,Monthly New York City Comedy Night,Comedy Night,2025-02-03,Laugh Factory New York City,New York City,NY,128
+EVT-00683,Grand Milwaukee Meditation Session,Meditation Session,2025-01-25,Milwaukee Wellness Center,Milwaukee,WI,24
+EVT-00684,Summer Tacoma Game Night,Game Night,2024-07-05,Tacoma Game Lounge,Tacoma,WA,60
+EVT-00685,Evening Lincoln Photography Walk,Photography Walk,2024-06-03,Lincoln Waterfront,Lincoln,NE,13
+EVT-00686,Annual Scottsdale Language Exchange,Language Exchange,2025-12-26,Lingua Scottsdale,Scottsdale,AZ,44
+EVT-00687,Winter Aurora Wine Tasting,Wine Tasting,2024-04-26,Aurora Cellar,Aurora,IL,59
+EVT-00688,Fall New Orleans Cultural Festival,Cultural Festival,2026-12-24,Downtown New Orleans,New Orleans,LA,2173
+EVT-00689,Winter Louisville Singles Mixer,Singles Mixer,2026-12-14,Louisville Cocktail Lounge,Louisville,KY,61
+EVT-00690,Community Chicago Pottery Workshop,Pottery Workshop,2026-11-12,Chicago Clay Studio,Chicago,IL,13
+EVT-00691,Community Eugene Karaoke Night,Karaoke Night,2024-06-19,Sing Along Eugene,Eugene,OR,32
+EVT-00692,Community Des Moines Speed Dating,Speed Dating,2025-05-12,The Des Moines Lounge,Des Moines,IA,34
+EVT-00693,Summer Minneapolis Movie Screening,Movie Screening,2024-08-10,Minneapolis Rooftop Cinema,Minneapolis,MN,287
+EVT-00694,Local St. Louis Yoga Class,Yoga Class,2026-04-13,Zen St. Louis,St. Louis,MO,38
+EVT-00695,Annual Rochester Concert,Concert,2024-10-03,Rochester Arena,Rochester,NY,4895
+EVT-00696,Grand Minneapolis Open Mic Night,Open Mic Night,2024-09-17,Minneapolis Arts Cafe,Minneapolis,MN,67
+EVT-00697,Grand Portland Craft Fair,Craft Fair,2026-05-05,Portland Community Center,Portland,OR,1191
+EVT-00698,Annual Miami Singles Mixer,Singles Mixer,2025-04-22,Miami Cocktail Lounge,Miami,FL,78
+EVT-00699,Monthly Scottsdale Ghost Tour,Ghost Tour,2025-12-15,Old Town Scottsdale,Scottsdale,AZ,32
+EVT-00700,Summer Baton Rouge Art Exhibition,Art Exhibition,2024-02-16,The Baton Rouge Gallery,Baton Rouge,LA,171
+EVT-00701,Special Honolulu Cooking Class,Cooking Class,2024-06-26,Cook & Learn Honolulu,Honolulu,HI,28
+EVT-00702,Premier Milwaukee Food Festival,Food Festival,2026-11-29,Milwaukee Waterfront Park,Milwaukee,WI,2150
+EVT-00703,Community Aurora Hackathon,Hackathon,2026-08-09,Aurora Innovation Center,Aurora,IL,248
+EVT-00704,Summer Buffalo Marathon,Marathon,2025-08-20,Buffalo Riverfront,Buffalo,NY,6394
+EVT-00705,Spring Jersey City Street Fair,Street Fair,2024-04-06,Jersey City Arts District,Jersey City,NJ,9156
+EVT-00706,Community Lexington Beer Festival,Beer Festival,2026-06-26,Lexington Brewery District,Lexington,KY,556
+EVT-00707,Premier Detroit Picnic in the Park,Picnic in the Park,2024-07-14,Detroit Riverside Park,Detroit,MI,216
+EVT-00708,Local Cambridge Karaoke Night,Karaoke Night,2024-11-24,Sing Along Cambridge,Cambridge,MA,110
+EVT-00709,Grand Charlotte Book Club,Book Club,2024-07-22,Charlotte Public Library,Charlotte,NC,8
+EVT-00710,Monthly Honolulu Meditation Session,Meditation Session,2025-12-20,Honolulu Wellness Center,Honolulu,HI,35
+EVT-00711,Summer Detroit Networking Event,Networking Event,2026-03-27,Detroit Convention Center,Detroit,MI,68
+EVT-00712,Fall Tulsa Concert,Concert,2026-02-22,Tulsa Amphitheater,Tulsa,OK,14023
+EVT-00713,Local Ann Arbor Book Club,Book Club,2026-03-09,Ann Arbor Coffee House,Ann Arbor,MI,13
+EVT-00714,Special Denver Trivia Night,Trivia Night,2026-02-24,The Denver Tap Room,Denver,CO,134
+EVT-00715,Local Richmond Art Exhibition,Art Exhibition,2025-04-05,The Richmond Gallery,Richmond,VA,367
+EVT-00716,Annual Naperville Trivia Night,Trivia Night,2025-11-05,Naperville Brewery,Naperville,IL,124
+EVT-00717,Winter Little Rock Scavenger Hunt,Scavenger Hunt,2025-08-23,Little Rock Downtown,Little Rock,AR,46
+EVT-00718,Weekend Boston Cooking Class,Cooking Class,2026-05-17,The Boston Kitchen,Boston,MA,23
+EVT-00719,Weekend Tacoma Food Festival,Food Festival,2026-02-16,Downtown Tacoma Plaza,Tacoma,WA,2557
+EVT-00720,Evening Annapolis Board Game Cafe,Board Game Cafe,2024-02-11,Meeple Annapolis,Annapolis,MD,25
+EVT-00721,Weekend Anchorage Ghost Tour,Ghost Tour,2026-04-25,Anchorage Cemetery Walk,Anchorage,AK,51
+EVT-00722,Local Overland Park Cooking Class,Cooking Class,2024-01-11,The Overland Park Kitchen,Overland Park,KS,9
+EVT-00723,Grand Honolulu Beer Festival,Beer Festival,2024-03-27,Honolulu Brewery District,Honolulu,HI,2833
+EVT-00724,Premier Cleveland Concert,Concert,2024-06-27,Cleveland Amphitheater,Cleveland,OH,17462
+EVT-00725,Summer Las Vegas Networking Event,Networking Event,2024-06-04,The Las Vegas Club,Las Vegas,NV,133
+EVT-00726,Annual Columbia Hiking Trip,Hiking Trip,2026-03-28,Columbia State Park,Columbia,SC,29
+EVT-00727,Weekend Durham Open Mic Night,Open Mic Night,2026-07-15,Durham Arts Cafe,Durham,NC,102
+EVT-00728,Winter Cleveland Networking Event,Networking Event,2026-09-29,Cleveland Convention Center,Cleveland,OH,91
+EVT-00729,Community Scottsdale Language Exchange,Language Exchange,2026-07-09,Scottsdale Cultural Center,Scottsdale,AZ,80
+EVT-00730,Spring Cedar Rapids Tech Meetup,Tech Meetup,2025-05-09,Cedar Rapids Innovation Hub,Cedar Rapids,IA,37
+EVT-00731,Downtown Scottsdale Beer Festival,Beer Festival,2026-03-08,Scottsdale Fairgrounds,Scottsdale,AZ,2920
+EVT-00732,Fall Albuquerque Escape Room,Escape Room,2025-10-27,The Albuquerque Escape,Albuquerque,NM,16
+EVT-00733,Summer Columbia Meditation Session,Meditation Session,2025-07-25,Columbia Yoga & Meditation,Columbia,SC,38
+EVT-00734,Spring Annapolis Scavenger Hunt,Scavenger Hunt,2024-07-10,Annapolis Historic District,Annapolis,MD,43
+EVT-00735,Grand Omaha Dance Class,Dance Class,2026-04-12,Omaha Dance Studio,Omaha,NE,19
+EVT-00736,Special Albuquerque Fitness Bootcamp,Fitness Bootcamp,2026-12-25,Albuquerque Sports Park,Albuquerque,NM,39
+EVT-00737,Community Columbia Flea Market,Flea Market,2024-02-02,Columbia Open Market,Columbia,SC,1382
+EVT-00738,Monthly Newark Pottery Workshop,Pottery Workshop,2024-09-11,Newark Clay Studio,Newark,NJ,17
+EVT-00739,Summer Charlotte Cultural Festival,Cultural Festival,2024-05-29,Charlotte Cultural Park,Charlotte,NC,3205
+EVT-00740,Downtown Boulder Singles Mixer,Singles Mixer,2025-07-28,The Boulder Social,Boulder,CO,67
+EVT-00741,Spring Little Rock Language Exchange,Language Exchange,2026-01-04,Little Rock Cultural Center,Little Rock,AR,60
+EVT-00742,Premier Fort Wayne Cycling Tour,Cycling Tour,2025-12-06,Fort Wayne Waterfront,Fort Wayne,IN,192
+EVT-00743,Annual Savannah Ghost Tour,Ghost Tour,2025-01-08,Old Town Savannah,Savannah,GA,52
+EVT-00744,Downtown Savannah Yoga Class,Yoga Class,2025-05-23,Savannah Wellness Center,Savannah,GA,15
+EVT-00745,Special San Antonio Fitness Bootcamp,Fitness Bootcamp,2025-08-07,FitCamp San Antonio,San Antonio,TX,28
+EVT-00746,Winter Provo Painting Class,Painting Class,2026-01-13,Brush & Canvas Provo,Provo,UT,28
+EVT-00747,Annual Overland Park Rooftop Party,Rooftop Party,2024-04-08,The Overland Park Penthouse,Overland Park,KS,79
+EVT-00748,Summer Savannah Concert,Concert,2025-11-21,Savannah Live,Savannah,GA,10882
+EVT-00749,Community Ann Arbor Charity Gala,Charity Gala,2026-11-15,The Ann Arbor Hotel,Ann Arbor,MI,665
+EVT-00750,Evening Albuquerque Cycling Tour,Cycling Tour,2026-04-20,Albuquerque Bike Path,Albuquerque,NM,339
+EVT-00751,Summer Columbus Cycling Tour,Cycling Tour,2024-03-17,Columbus Bike Path,Columbus,OH,478
+EVT-00752,Evening Boston Painting Class,Painting Class,2024-02-15,Boston Creative Space,Boston,MA,25
+EVT-00753,Special Detroit Fitness Bootcamp,Fitness Bootcamp,2025-03-01,Detroit Sports Park,Detroit,MI,36
+EVT-00754,Special Cincinnati Charity Gala,Charity Gala,2025-03-28,Cincinnati Convention Center,Cincinnati,OH,274
+EVT-00755,Special Boulder Networking Event,Networking Event,2025-01-24,The Boulder Club,Boulder,CO,57
+EVT-00756,Grand Omaha Outdoor Movie Night,Outdoor Movie Night,2026-10-23,Omaha Waterfront,Omaha,NE,531
+EVT-00757,Local Atlanta Dance Class,Dance Class,2025-01-26,Atlanta Dance Studio,Atlanta,GA,51
+EVT-00758,Premier Reno Food Festival,Food Festival,2024-05-30,Reno Fairgrounds,Reno,NV,4848
+EVT-00759,Monthly Tacoma Flea Market,Flea Market,2026-02-15,Tacoma Open Market,Tacoma,WA,1912
+EVT-00760,Spring Memphis Cycling Tour,Cycling Tour,2025-09-15,Memphis Bike Path,Memphis,TN,363
+EVT-00761,Winter Honolulu Dance Class,Dance Class,2024-12-03,Honolulu Dance Studio,Honolulu,HI,58
+EVT-00762,Community Milwaukee Craft Fair,Craft Fair,2026-06-30,Milwaukee Fairgrounds,Milwaukee,WI,1137
+EVT-00763,Spring Tucson Craft Fair,Craft Fair,2024-07-13,Tucson Community Center,Tucson,AZ,574
+EVT-00764,Premier Eugene Farmers Market,Farmers Market,2024-12-02,Eugene Central Park,Eugene,OR,590
+EVT-00765,Local New Orleans Speed Dating,Speed Dating,2024-12-05,New Orleans Wine Bar,New Orleans,LA,67
+EVT-00766,Summer Omaha Dance Class,Dance Class,2024-07-18,Omaha Dance Studio,Omaha,NE,28
+EVT-00767,Community Oklahoma City Holiday Market,Holiday Market,2025-10-11,Downtown Oklahoma City Plaza,Oklahoma City,OK,723
+EVT-00768,Spring Austin Farmers Market,Farmers Market,2024-02-09,Austin Community Plaza,Austin,TX,764
+EVT-00769,Local Raleigh Hiking Trip,Hiking Trip,2025-02-18,Raleigh Trail Head,Raleigh,NC,22
+EVT-00770,Winter Buffalo Language Exchange,Language Exchange,2024-05-15,Lingua Buffalo,Buffalo,NY,56
+EVT-00771,Downtown Naperville Singles Mixer,Singles Mixer,2024-08-15,The Naperville Social,Naperville,IL,61
+EVT-00772,Grand Baton Rouge Startup Pitch Night,Startup Pitch Night,2024-04-23,Venture Baton Rouge,Baton Rouge,LA,162
+EVT-00773,Premier Atlanta Game Night,Game Night,2025-07-25,Atlanta Game Lounge,Atlanta,GA,19
+EVT-00774,Spring Colorado Springs Cultural Festival,Cultural Festival,2026-08-10,Colorado Springs Cultural Park,Colorado Springs,CO,5877
+EVT-00775,Downtown Cleveland Speed Dating,Speed Dating,2025-09-04,The Cleveland Lounge,Cleveland,OH,23
+EVT-00776,Weekend Portland Language Exchange,Language Exchange,2024-07-15,Portland Cultural Center,Portland,OR,43
+EVT-00777,Spring New Orleans Outdoor Movie Night,Outdoor Movie Night,2026-01-16,New Orleans Amphitheater,New Orleans,LA,115
+EVT-00778,Special New Orleans Outdoor Movie Night,Outdoor Movie Night,2024-09-12,New Orleans Amphitheater,New Orleans,LA,127
+EVT-00779,Fall Durham Marathon,Marathon,2024-11-13,Durham Riverfront,Durham,NC,5619
+EVT-00780,Monthly Savannah Singles Mixer,Singles Mixer,2026-10-01,Savannah Cocktail Lounge,Savannah,GA,42
+EVT-00781,Evening Memphis Speed Dating,Speed Dating,2024-09-06,Memphis Wine Bar,Memphis,TN,66
+EVT-00782,Local San Diego Cooking Class,Cooking Class,2025-02-08,The San Diego Kitchen,San Diego,CA,40
+EVT-00783,Summer Virginia Beach Concert,Concert,2024-09-01,Virginia Beach Arena,Virginia Beach,VA,5703
+EVT-00784,Community Ann Arbor Marathon,Marathon,2024-08-18,Ann Arbor City Center,Ann Arbor,MI,2944
+EVT-00785,Winter Charlotte Sports Watch Party,Sports Watch Party,2026-02-19,Charlotte Sports Bar,Charlotte,NC,156
+EVT-00786,Special Orlando Hackathon,Hackathon,2026-02-17,Code Orlando,Orlando,FL,279
+EVT-00787,Downtown Wichita Painting Class,Painting Class,2024-12-21,Wichita Creative Space,Wichita,KS,29
+EVT-00788,Community Little Rock Fitness Bootcamp,Fitness Bootcamp,2025-10-12,Little Rock Sports Park,Little Rock,AR,21
+EVT-00789,Monthly Chicago Cooking Class,Cooking Class,2025-07-18,The Chicago Kitchen,Chicago,IL,40
+EVT-00790,Downtown Knoxville Jazz Night,Jazz Night,2025-04-17,Blue Note Knoxville,Knoxville,TN,257
+EVT-00791,Grand Tucson Flea Market,Flea Market,2024-02-12,Tucson Parking Lot,Tucson,AZ,1328
+EVT-00792,Downtown Cincinnati Street Fair,Street Fair,2024-05-30,Cincinnati Arts District,Cincinnati,OH,1661
+EVT-00793,Summer Richmond Picnic in the Park,Picnic in the Park,2024-04-23,Richmond Botanical Garden,Richmond,VA,244
+EVT-00794,Local Minneapolis Scavenger Hunt,Scavenger Hunt,2025-05-28,Minneapolis Historic District,Minneapolis,MN,23
+EVT-00795,Local Madison Wine Tasting,Wine Tasting,2025-02-04,Madison Cellar,Madison,WI,19
+EVT-00796,Downtown Buffalo Open Mic Night,Open Mic Night,2024-08-16,The Buffalo Stage,Buffalo,NY,84
+EVT-00797,Community Portland Movie Screening,Movie Screening,2026-12-17,Portland Rooftop Cinema,Portland,OR,96
+EVT-00798,Special Atlanta Outdoor Movie Night,Outdoor Movie Night,2024-08-17,Atlanta Waterfront,Atlanta,GA,137
+EVT-00799,Summer Madison Art Exhibition,Art Exhibition,2026-03-01,Madison Arts Center,Madison,WI,291
+EVT-00800,Premier Oklahoma City Craft Fair,Craft Fair,2024-02-23,Oklahoma City Fairgrounds,Oklahoma City,OK,237
+EVT-00801,Annual Lexington Marathon,Marathon,2024-02-03,Lexington Riverfront,Lexington,KY,3147
+EVT-00802,Local Dallas Art Exhibition,Art Exhibition,2025-01-24,Dallas Arts Center,Dallas,TX,319
+EVT-00803,Grand Sacramento Hackathon,Hackathon,2025-01-01,Sacramento Innovation Center,Sacramento,CA,289
+EVT-00804,Premier Philadelphia Cooking Class,Cooking Class,2025-09-22,Cook & Learn Philadelphia,Philadelphia,PA,35
+EVT-00805,Downtown Tucson Jazz Night,Jazz Night,2024-11-09,The Tucson Speakeasy,Tucson,AZ,68
+EVT-00806,Winter Portland Pottery Workshop,Pottery Workshop,2026-12-22,Portland Clay Studio,Portland,OR,29
+EVT-00807,Evening Miami Open Mic Night,Open Mic Night,2025-10-17,Miami Coffee House,Miami,FL,84
+EVT-00808,Summer Columbus Volunteer Day,Volunteer Day,2024-01-01,Columbus Community Center,Columbus,OH,179
+EVT-00809,Evening Fort Wayne Trivia Night,Trivia Night,2025-12-18,Fort Wayne Pub,Fort Wayne,IN,112
+EVT-00810,Fall Tampa Meditation Session,Meditation Session,2026-02-23,Tampa Yoga & Meditation,Tampa,FL,28
+EVT-00811,Local Tacoma Sunset Cruise,Sunset Cruise,2025-08-29,Tacoma Waterfront Dock,Tacoma,WA,112
+EVT-00812,Downtown Fort Wayne Cultural Festival,Cultural Festival,2025-01-13,Fort Wayne Fairgrounds,Fort Wayne,IN,3337
+EVT-00813,Community Boulder Cooking Class,Cooking Class,2024-10-03,Cook & Learn Boulder,Boulder,CO,11
+EVT-00814,Summer Minneapolis Wine Tasting,Wine Tasting,2026-09-18,Minneapolis Cellar,Minneapolis,MN,28
+EVT-00815,Spring Atlanta Rooftop Party,Rooftop Party,2025-07-23,Sky Bar Atlanta,Atlanta,GA,175
+EVT-00816,Evening Cedar Rapids Craft Fair,Craft Fair,2025-07-05,Cedar Rapids Community Center,Cedar Rapids,IA,347
+EVT-00817,Grand Fort Wayne Beer Festival,Beer Festival,2026-02-04,Fort Wayne Fairgrounds,Fort Wayne,IN,2651
+EVT-00818,Fall Phoenix Tech Meetup,Tech Meetup,2026-03-26,Phoenix Innovation Hub,Phoenix,AZ,125
+EVT-00819,Summer San Diego Game Night,Game Night,2026-07-24,Level Up San Diego,San Diego,CA,11
+EVT-00820,Local Portland Ghost Tour,Ghost Tour,2026-03-09,Portland Cemetery Walk,Portland,OR,53
+EVT-00821,Local Cambridge Language Exchange,Language Exchange,2026-10-01,Cambridge Cultural Center,Cambridge,MA,12
+EVT-00822,Community Omaha Open Mic Night,Open Mic Night,2024-04-11,Omaha Arts Cafe,Omaha,NE,149
+EVT-00823,Spring Aurora Jazz Night,Jazz Night,2026-09-07,Blue Note Aurora,Aurora,IL,74
+EVT-00824,Winter Provo Dance Class,Dance Class,2024-11-27,Provo Dance Studio,Provo,UT,41
+EVT-00825,Spring Baltimore Yoga Class,Yoga Class,2025-01-12,Baltimore Yoga Studio,Baltimore,MD,60
+EVT-00826,Evening Memphis Cooking Class,Cooking Class,2026-07-28,Memphis Culinary School,Memphis,TN,36
+EVT-00827,Summer St. Louis Trivia Night,Trivia Night,2026-11-03,St. Louis Pub,St. Louis,MO,65
+EVT-00828,Grand Louisville Volunteer Day,Volunteer Day,2025-04-20,Louisville Food Bank,Louisville,KY,111
+EVT-00829,Downtown Nashville Dance Class,Dance Class,2024-08-01,Nashville Dance Studio,Nashville,TN,26
+EVT-00830,Grand Worcester Karaoke Night,Karaoke Night,2025-03-10,Sing Along Worcester,Worcester,MA,106
+EVT-00831,Premier Las Vegas Craft Fair,Craft Fair,2025-11-03,Las Vegas Community Center,Las Vegas,NV,226
+EVT-00832,Monthly Aurora Cooking Class,Cooking Class,2024-01-18,Aurora Culinary School,Aurora,IL,19
+EVT-00833,Community Atlanta Rooftop Party,Rooftop Party,2024-08-29,Sky Bar Atlanta,Atlanta,GA,52
+EVT-00834,Summer Knoxville Scavenger Hunt,Scavenger Hunt,2026-01-10,Knoxville Waterfront,Knoxville,TN,53
+EVT-00835,Fall Dallas Charity Gala,Charity Gala,2026-09-22,The Dallas Hotel,Dallas,TX,520
+EVT-00836,Summer Richmond Wine Tasting,Wine Tasting,2025-09-23,Richmond Wine Bar,Richmond,VA,61
+EVT-00837,Community Raleigh Escape Room,Escape Room,2026-07-10,The Raleigh Escape,Raleigh,NC,18
+EVT-00838,Evening San Jose Dance Class,Dance Class,2025-08-12,San Jose Arts Center,San Jose,CA,23
+EVT-00839,Evening Grand Rapids Pottery Workshop,Pottery Workshop,2024-05-16,Grand Rapids Clay Studio,Grand Rapids,MI,22
+EVT-00840,Annual Scottsdale Beer Festival,Beer Festival,2026-11-20,Downtown Scottsdale Park,Scottsdale,AZ,2289
+EVT-00841,Local San Diego Volunteer Day,Volunteer Day,2025-12-16,San Diego Habitat Site,San Diego,CA,161
+EVT-00842,Annual Detroit Comedy Night,Comedy Night,2024-04-19,Detroit Comedy Club,Detroit,MI,125
+EVT-00843,Downtown Houston Startup Pitch Night,Startup Pitch Night,2025-02-22,Venture Houston,Houston,TX,155
+EVT-00844,Summer Tacoma Jazz Night,Jazz Night,2026-08-30,Blue Note Tacoma,Tacoma,WA,64
+EVT-00845,Spring Eugene Hiking Trip,Hiking Trip,2024-08-01,Eugene State Park,Eugene,OR,18
+EVT-00846,Annual Eugene Comedy Night,Comedy Night,2025-12-16,The Eugene Improv,Eugene,OR,309
+EVT-00847,Premier Knoxville Charity Gala,Charity Gala,2026-12-13,The Knoxville Hotel,Knoxville,TN,582
+EVT-00848,Premier Cedar Rapids Hackathon,Hackathon,2025-08-24,Code Cedar Rapids,Cedar Rapids,IA,75
+EVT-00849,Weekend Norfolk Yoga Class,Yoga Class,2024-10-02,Norfolk Wellness Center,Norfolk,VA,20
+EVT-00850,Winter Louisville Sunset Cruise,Sunset Cruise,2025-01-25,Louisville Waterfront Dock,Louisville,KY,66
+EVT-00851,Annual Reno Wine Tasting,Wine Tasting,2024-08-26,Reno Cellar,Reno,NV,55
+EVT-00852,Community Spokane Farmers Brunch,Farmers Brunch,2024-02-27,Spokane Rooftop Garden,Spokane,WA,86
+EVT-00853,Winter Birmingham Flea Market,Flea Market,2024-09-19,Birmingham Fairgrounds,Birmingham,AL,1194
+EVT-00854,Summer Chicago Cycling Tour,Cycling Tour,2024-10-28,Chicago Greenway,Chicago,IL,233
+EVT-00855,Downtown Knoxville 5K Run,5K Run,2026-01-09,Knoxville Trail,Knoxville,TN,1197
+EVT-00856,Monthly Dallas Yoga Class,Yoga Class,2026-03-14,Dallas Wellness Center,Dallas,TX,32
+EVT-00857,Evening Raleigh Flea Market,Flea Market,2024-05-24,Raleigh Open Market,Raleigh,NC,1075
+EVT-00858,Downtown Atlanta Marathon,Marathon,2026-01-16,Atlanta Riverfront,Atlanta,GA,7597
+EVT-00859,Local Tulsa Photography Walk,Photography Walk,2026-03-17,Tulsa Waterfront,Tulsa,OK,52
+EVT-00860,Winter Worcester Outdoor Movie Night,Outdoor Movie Night,2026-06-04,Worcester Amphitheater,Worcester,MA,169
+EVT-00861,Local San Antonio Flea Market,Flea Market,2025-05-26,San Antonio Fairgrounds,San Antonio,TX,1482
+EVT-00862,Community Fort Wayne Sports Watch Party,Sports Watch Party,2025-03-09,Fort Wayne Sports Bar,Fort Wayne,IN,454
+EVT-00863,Local Ann Arbor Escape Room,Escape Room,2024-08-03,The Ann Arbor Escape,Ann Arbor,MI,10
+EVT-00864,Summer Pittsburgh Language Exchange,Language Exchange,2026-05-28,Lingua Pittsburgh,Pittsburgh,PA,16
+EVT-00865,Premier Tucson Flea Market,Flea Market,2025-12-25,Tucson Parking Lot,Tucson,AZ,1870
+EVT-00866,Weekend Pittsburgh Beer Festival,Beer Festival,2025-07-11,Downtown Pittsburgh Park,Pittsburgh,PA,2499
+EVT-00867,Evening Honolulu Food Festival,Food Festival,2025-07-30,Honolulu Waterfront Park,Honolulu,HI,2133
+EVT-00868,Premier Los Angeles Ghost Tour,Ghost Tour,2026-12-16,Los Angeles Historic District,Los Angeles,CA,58
+EVT-00869,Weekend Scottsdale Comedy Night,Comedy Night,2024-01-13,The Scottsdale Improv,Scottsdale,AZ,121
+EVT-00870,Special Birmingham Concert,Concert,2024-11-11,Birmingham Amphitheater,Birmingham,AL,14693
+EVT-00871,Local Little Rock Sports Watch Party,Sports Watch Party,2025-04-20,Little Rock Sports Bar,Little Rock,AR,351
+EVT-00872,Premier Honolulu Photography Walk,Photography Walk,2024-03-07,Honolulu Historic District,Honolulu,HI,58
+EVT-00873,Community Richmond Picnic in the Park,Picnic in the Park,2026-03-17,Richmond Riverside Park,Richmond,VA,296
+EVT-00874,Weekend Portland Jazz Night,Jazz Night,2025-06-06,The Portland Speakeasy,Portland,OR,274
+EVT-00875,Annual Houston Wine Tasting,Wine Tasting,2026-05-10,Vino Houston,Houston,TX,39
+EVT-00876,Summer Orlando Art Exhibition,Art Exhibition,2025-04-28,The Orlando Gallery,Orlando,FL,165
+EVT-00877,Community Charlotte Sunset Cruise,Sunset Cruise,2025-11-18,Charlotte Marina,Charlotte,NC,82
+EVT-00878,Downtown Overland Park Meditation Session,Meditation Session,2026-06-20,Overland Park Yoga & Meditation,Overland Park,KS,36
+EVT-00879,Community Tacoma Board Game Cafe,Board Game Cafe,2024-11-25,Tacoma Game Cafe,Tacoma,WA,40
+EVT-00880,Downtown Denver Charity Gala,Charity Gala,2025-06-04,Denver Convention Center,Denver,CO,616
+EVT-00881,Weekend Philadelphia Sports Watch Party,Sports Watch Party,2024-06-03,Philadelphia Sports Bar,Philadelphia,PA,68
+EVT-00882,Summer Las Vegas Farmers Market,Farmers Market,2024-07-12,Las Vegas Central Park,Las Vegas,NV,254
+EVT-00883,Weekend Newark Tech Meetup,Tech Meetup,2025-08-27,WeWork Newark,Newark,NJ,136
+EVT-00884,Monthly Knoxville Art Exhibition,Art Exhibition,2024-02-02,The Knoxville Gallery,Knoxville,TN,79
+EVT-00885,Annual Ann Arbor Language Exchange,Language Exchange,2026-10-18,Ann Arbor Cultural Center,Ann Arbor,MI,41
+EVT-00886,Downtown Charleston Marathon,Marathon,2025-01-20,Charleston Riverfront,Charleston,SC,6499
+EVT-00887,Fall Fort Wayne Volunteer Day,Volunteer Day,2025-03-22,Fort Wayne Food Bank,Fort Wayne,IN,70
+EVT-00888,Fall Salt Lake City Picnic in the Park,Picnic in the Park,2025-02-11,Salt Lake City Riverside Park,Salt Lake City,UT,82
+EVT-00889,Downtown Grand Rapids Ghost Tour,Ghost Tour,2024-01-21,Old Town Grand Rapids,Grand Rapids,MI,39
+EVT-00890,Local Wichita Picnic in the Park,Picnic in the Park,2025-04-03,Wichita Green,Wichita,KS,227
+EVT-00891,Winter Lincoln Concert,Concert,2025-05-26,Lincoln Arena,Lincoln,NE,11375
+EVT-00892,Grand Las Vegas Ghost Tour,Ghost Tour,2024-08-05,Las Vegas Historic District,Las Vegas,NV,36
+EVT-00893,Special Overland Park Sports Watch Party,Sports Watch Party,2025-04-01,The Overland Park Grill,Overland Park,KS,112
+EVT-00894,Fall Little Rock Hiking Trip,Hiking Trip,2024-02-10,Little Rock State Park,Little Rock,AR,15
+EVT-00895,Weekend Lexington Karaoke Night,Karaoke Night,2025-04-13,The Lexington Lounge,Lexington,KY,55
+EVT-00896,Evening Wichita Picnic in the Park,Picnic in the Park,2024-03-22,Wichita Botanical Garden,Wichita,KS,49
+EVT-00897,Spring Overland Park Rooftop Party,Rooftop Party,2025-01-14,The Overland Park Penthouse,Overland Park,KS,50
+EVT-00898,Monthly Albuquerque Networking Event,Networking Event,2024-04-28,The Albuquerque Club,Albuquerque,NM,150
+EVT-00899,Downtown Kansas City Language Exchange,Language Exchange,2026-05-06,Kansas City Cultural Center,Kansas City,MO,67
+EVT-00900,Local Naperville Tech Meetup,Tech Meetup,2025-06-09,Naperville Innovation Hub,Naperville,IL,267
+EVT-00901,Winter Tucson Marathon,Marathon,2026-06-28,Tucson Riverfront,Tucson,AZ,8061
+EVT-00902,Spring Lexington Escape Room,Escape Room,2025-09-13,Puzzle House Lexington,Lexington,KY,7
+EVT-00903,Special San Francisco Outdoor Movie Night,Outdoor Movie Night,2025-06-01,San Francisco Waterfront,San Francisco,CA,303
+EVT-00904,Local Columbus Street Fair,Street Fair,2024-07-16,Columbus Arts District,Columbus,OH,9948
+EVT-00905,Winter Dallas Ghost Tour,Ghost Tour,2025-11-20,Dallas Historic District,Dallas,TX,23
+EVT-00906,Premier Columbia Farmers Market,Farmers Market,2025-03-25,Columbia Community Plaza,Columbia,SC,131
+EVT-00907,Evening Richmond Trivia Night,Trivia Night,2024-06-21,Richmond Pub,Richmond,VA,56
+EVT-00908,Winter San Antonio Networking Event,Networking Event,2024-12-10,San Antonio Rooftop Lounge,San Antonio,TX,125
+EVT-00909,Special Anchorage Speed Dating,Speed Dating,2026-08-30,Anchorage Social Club,Anchorage,AK,52
+EVT-00910,Winter Milwaukee Speed Dating,Speed Dating,2025-04-13,Milwaukee Social Club,Milwaukee,WI,25
+EVT-00911,Monthly Eugene Food Festival,Food Festival,2024-12-31,Eugene Fairgrounds,Eugene,OR,2108
+EVT-00912,Winter Boston Photography Walk,Photography Walk,2026-07-23,Boston Historic District,Boston,MA,60
+EVT-00913,Grand Raleigh Pottery Workshop,Pottery Workshop,2025-02-18,Raleigh Arts Co-op,Raleigh,NC,11
+EVT-00914,Summer Cedar Rapids Karaoke Night,Karaoke Night,2024-12-19,Cedar Rapids Karaoke Bar,Cedar Rapids,IA,95
+EVT-00915,Fall Tulsa Cultural Festival,Cultural Festival,2026-02-17,Tulsa Cultural Park,Tulsa,OK,3308
+EVT-00916,Premier San Francisco Beer Festival,Beer Festival,2025-05-31,San Francisco Fairgrounds,San Francisco,CA,2092
+EVT-00917,Monthly Tacoma Fitness Bootcamp,Fitness Bootcamp,2025-10-11,Tacoma Sports Park,Tacoma,WA,33
+EVT-00918,Monthly St. Louis Open Mic Night,Open Mic Night,2025-07-04,St. Louis Arts Cafe,St. Louis,MO,162
+EVT-00919,Spring Santa Fe Meditation Session,Meditation Session,2024-06-16,Calm Santa Fe,Santa Fe,NM,7
+EVT-00920,Downtown Baltimore Comedy Night,Comedy Night,2025-10-17,Laugh Factory Baltimore,Baltimore,MD,351
+EVT-00921,Winter Durham Picnic in the Park,Picnic in the Park,2025-01-12,Durham Botanical Garden,Durham,NC,126
+EVT-00922,Monthly Columbia Fitness Bootcamp,Fitness Bootcamp,2025-06-11,Columbia Sports Park,Columbia,SC,29
+EVT-00923,Annual Baton Rouge Marathon,Marathon,2025-10-21,Baton Rouge Riverfront,Baton Rouge,LA,3343
+EVT-00924,Local Memphis Movie Screening,Movie Screening,2025-02-03,Memphis Rooftop Cinema,Memphis,TN,165
+EVT-00925,Downtown San Antonio Comedy Night,Comedy Night,2024-12-03,The San Antonio Improv,San Antonio,TX,235
+EVT-00926,Local Baltimore Karaoke Night,Karaoke Night,2026-08-06,The Baltimore Lounge,Baltimore,MD,49
+EVT-00927,Fall Dallas Street Fair,Street Fair,2024-03-29,Downtown Dallas,Dallas,TX,3221
+EVT-00928,Fall Annapolis Cooking Class,Cooking Class,2026-01-23,Annapolis Culinary School,Annapolis,MD,30
+EVT-00929,Special Des Moines Food Festival,Food Festival,2026-12-13,Des Moines Waterfront Park,Des Moines,IA,2609
+EVT-00930,Fall San Antonio Book Club,Book Club,2025-10-31,The San Antonio Bookshop,San Antonio,TX,7
+EVT-00931,Evening Tulsa Farmers Brunch,Farmers Brunch,2025-12-04,Tulsa Rooftop Garden,Tulsa,OK,96
+EVT-00932,Evening Baton Rouge Wine Tasting,Wine Tasting,2026-03-10,Vino Baton Rouge,Baton Rouge,LA,73
+EVT-00933,Premier Provo Craft Fair,Craft Fair,2024-06-15,Provo Arts Center,Provo,UT,1356
+EVT-00934,Local Tulsa Cycling Tour,Cycling Tour,2025-07-20,Tulsa Bike Path,Tulsa,OK,229
+EVT-00935,Downtown San Jose Scavenger Hunt,Scavenger Hunt,2026-11-06,San Jose Waterfront,San Jose,CA,38
+EVT-00936,Summer San Jose Picnic in the Park,Picnic in the Park,2026-05-05,San Jose Riverside Park,San Jose,CA,274
+EVT-00937,Summer Philadelphia Beer Festival,Beer Festival,2024-08-09,Philadelphia Fairgrounds,Philadelphia,PA,489
+EVT-00938,Spring Honolulu Fitness Bootcamp,Fitness Bootcamp,2025-11-02,FitCamp Honolulu,Honolulu,HI,21
+EVT-00939,Annual Kansas City Jazz Night,Jazz Night,2025-01-13,Kansas City Jazz Club,Kansas City,MO,200
+EVT-00940,Downtown New York City Farmers Market,Farmers Market,2024-07-25,Downtown New York City Square,New York City,NY,367
+EVT-00941,Evening Baltimore Flea Market,Flea Market,2024-04-28,Baltimore Fairgrounds,Baltimore,MD,497
+EVT-00942,Downtown Tulsa Picnic in the Park,Picnic in the Park,2026-11-07,Tulsa Botanical Garden,Tulsa,OK,218
+EVT-00943,Weekend Albuquerque Karaoke Night,Karaoke Night,2024-01-19,Albuquerque Karaoke Bar,Albuquerque,NM,56
+EVT-00944,Special Sacramento Ghost Tour,Ghost Tour,2024-03-30,Sacramento Historic District,Sacramento,CA,16
+EVT-00945,Special Charleston Food Festival,Food Festival,2024-05-17,Downtown Charleston Plaza,Charleston,SC,1158
+EVT-00946,Premier Lexington Rooftop Party,Rooftop Party,2024-06-07,Sky Bar Lexington,Lexington,KY,70
+EVT-00947,Community Pittsburgh Scavenger Hunt,Scavenger Hunt,2024-07-25,Pittsburgh Waterfront,Pittsburgh,PA,18
+EVT-00948,Monthly Detroit Comedy Night,Comedy Night,2026-09-06,Detroit Comedy Club,Detroit,MI,87
+EVT-00949,Spring Las Vegas Jazz Night,Jazz Night,2024-12-27,Blue Note Las Vegas,Las Vegas,NV,188
+EVT-00950,Special Naperville Concert,Concert,2026-03-12,Naperville Live,Naperville,IL,7068
+EVT-00951,Fall Cambridge Trivia Night,Trivia Night,2026-03-18,Cambridge Pub,Cambridge,MA,146
+EVT-00952,Fall Columbus Fitness Bootcamp,Fitness Bootcamp,2026-12-18,Columbus Sports Park,Columbus,OH,49
+EVT-00953,Summer Tucson Game Night,Game Night,2024-10-16,Tucson Arcade Bar,Tucson,AZ,78
+EVT-00954,Summer Virginia Beach Beer Festival,Beer Festival,2024-11-02,Downtown Virginia Beach Park,Virginia Beach,VA,1161
+EVT-00955,Special Miami Volunteer Day,Volunteer Day,2024-02-28,Miami Habitat Site,Miami,FL,149
+EVT-00956,Fall Oklahoma City Art Exhibition,Art Exhibition,2026-04-13,Oklahoma City Arts Center,Oklahoma City,OK,258
+EVT-00957,Evening Norfolk Dance Class,Dance Class,2026-01-29,Norfolk Dance Studio,Norfolk,VA,32
+EVT-00958,Fall New York City Board Game Cafe,Board Game Cafe,2025-02-13,New York City Board Room,New York City,NY,53
+EVT-00959,Special Salem Tech Meetup,Tech Meetup,2024-12-04,WeWork Salem,Salem,OR,128
+EVT-00960,Special Salt Lake City Farmers Brunch,Farmers Brunch,2024-12-26,Salt Lake City Rooftop Garden,Salt Lake City,UT,111
+EVT-00961,Evening Tampa Hackathon,Hackathon,2025-09-25,Tampa Tech Campus,Tampa,FL,117
+EVT-00962,Fall Des Moines Flea Market,Flea Market,2024-01-01,Des Moines Fairgrounds,Des Moines,IA,373
+EVT-00963,Premier Detroit Singles Mixer,Singles Mixer,2026-06-19,The Detroit Social,Detroit,MI,47
+EVT-00964,Special Boston Outdoor Movie Night,Outdoor Movie Night,2026-12-02,Boston Waterfront,Boston,MA,501
+EVT-00965,Grand Buffalo Meditation Session,Meditation Session,2024-06-28,Calm Buffalo,Buffalo,NY,15
+EVT-00966,Weekend Grand Rapids Food Festival,Food Festival,2026-04-22,Grand Rapids Waterfront Park,Grand Rapids,MI,4474
+EVT-00967,Spring Birmingham Open Mic Night,Open Mic Night,2025-06-09,Birmingham Coffee House,Birmingham,AL,172
+EVT-00968,Special Buffalo Sunset Cruise,Sunset Cruise,2024-12-27,Buffalo Waterfront Dock,Buffalo,NY,142
+EVT-00969,Community Salt Lake City Charity Gala,Charity Gala,2024-01-23,The Salt Lake City Hotel,Salt Lake City,UT,584
+EVT-00970,Local Baton Rouge Painting Class,Painting Class,2024-03-29,Baton Rouge Art Studio,Baton Rouge,LA,26
+EVT-00971,Premier Aurora Open Mic Night,Open Mic Night,2026-03-28,Aurora Coffee House,Aurora,IL,67
+EVT-00972,Premier Dallas Beer Festival,Beer Festival,2026-09-14,Dallas Fairgrounds,Dallas,TX,2547
+EVT-00973,Downtown Louisville Yoga Class,Yoga Class,2024-08-19,Louisville Yoga Studio,Louisville,KY,42
+EVT-00974,Grand Philadelphia Hiking Trip,Hiking Trip,2026-05-08,Philadelphia Nature Reserve,Philadelphia,PA,36
+EVT-00975,Fall Cincinnati Yoga Class,Yoga Class,2026-05-14,Zen Cincinnati,Cincinnati,OH,33
+EVT-00976,Premier Naperville Painting Class,Painting Class,2024-04-30,Naperville Creative Space,Naperville,IL,30
+EVT-00977,Local Charleston Street Fair,Street Fair,2026-09-28,Charleston Main Street,Charleston,SC,10849
+EVT-00978,Weekend Colorado Springs Holiday Market,Holiday Market,2025-11-30,Colorado Springs Winter Village,Colorado Springs,CO,2553
+EVT-00979,Premier Newark Cooking Class,Cooking Class,2026-05-04,The Newark Kitchen,Newark,NJ,27
+EVT-00980,Annual Reno Concert,Concert,2026-03-01,Reno Amphitheater,Reno,NV,9996
+EVT-00981,Local Birmingham Sports Watch Party,Sports Watch Party,2025-02-18,Birmingham Fan Zone,Birmingham,AL,410
+EVT-00982,Annual Lexington Singles Mixer,Singles Mixer,2024-05-28,The Lexington Social,Lexington,KY,52
+EVT-00983,Grand Savannah Wine Tasting,Wine Tasting,2026-05-14,Vino Savannah,Savannah,GA,34
+EVT-00984,Premier Detroit Beer Festival,Beer Festival,2024-01-28,Detroit Fairgrounds,Detroit,MI,1858
+EVT-00985,Summer Houston Beer Festival,Beer Festival,2026-12-27,Houston Brewery District,Houston,TX,864
+EVT-00986,Grand Annapolis Food Festival,Food Festival,2025-07-07,Annapolis Fairgrounds,Annapolis,MD,4265
+EVT-00987,Grand Birmingham Painting Class,Painting Class,2024-01-14,Birmingham Art Studio,Birmingham,AL,38
+EVT-00988,Premier Salem Tech Meetup,Tech Meetup,2024-10-04,WeWork Salem,Salem,OR,268
+EVT-00989,Local Cleveland Game Night,Game Night,2024-01-19,Cleveland Game Lounge,Cleveland,OH,52
+EVT-00990,Evening San Francisco Game Night,Game Night,2024-06-26,San Francisco Game Lounge,San Francisco,CA,24
+EVT-00991,Fall Saint Paul Hackathon,Hackathon,2024-01-15,Saint Paul Innovation Center,Saint Paul,MN,163
+EVT-00992,Fall Boulder Singles Mixer,Singles Mixer,2025-06-26,Boulder Rooftop Bar,Boulder,CO,94
+EVT-00993,Monthly Salt Lake City Cooking Class,Cooking Class,2026-12-17,Salt Lake City Culinary School,Salt Lake City,UT,31
+EVT-00994,Evening Omaha Flea Market,Flea Market,2025-05-26,Omaha Open Market,Omaha,NE,246
+EVT-00995,Weekend Knoxville Flea Market,Flea Market,2025-08-11,Knoxville Parking Lot,Knoxville,TN,614
+EVT-00996,Grand Minneapolis Farmers Market,Farmers Market,2024-01-19,Downtown Minneapolis Square,Minneapolis,MN,582
+EVT-00997,Spring Honolulu Hackathon,Hackathon,2025-05-25,Honolulu Tech Campus,Honolulu,HI,183
+EVT-00998,Downtown Spokane Beer Festival,Beer Festival,2025-10-05,Downtown Spokane Park,Spokane,WA,999
+EVT-00999,Local Des Moines Fitness Bootcamp,Fitness Bootcamp,2026-02-21,Des Moines Athletic Club,Des Moines,IA,28
+EVT-01000,Winter Anchorage Karaoke Night,Karaoke Night,2025-07-16,The Anchorage Lounge,Anchorage,AK,20

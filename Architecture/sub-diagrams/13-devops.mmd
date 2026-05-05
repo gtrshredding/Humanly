@@ -1,0 +1,65 @@
+graph TB
+    subgraph DevOps["Observability, DevOps and Compliance"]
+
+        subgraph Observability["P0 - Observability"]
+            MON["P0 - Azure Monitor - Metrics and Alerts"]
+            APPINS["P0 - Application Insights - Distributed Tracing"]
+            LOGS["P0 - Log Analytics Workspace"]
+            DASH["P1 - North Star Metrics Dashboard"]
+        end
+
+        subgraph CICD["P0 - CI/CD - Azure DevOps"]
+            PIPELINE["P0 - Build and Release Pipelines"]
+            AKS_DEPLOY["P0 - AKS Rolling Deployments"]
+            IaC["P0 - Infrastructure as Code - Bicep or Terraform"]
+        end
+
+        subgraph Compliance["P0 - Security and Compliance"]
+            POLICY["P0 - Azure Policy - GDPR and CCPA Guardrails"]
+            DEFENDER["P0 - Microsoft Defender for Cloud"]
+            KEYVAULT["P0 - Azure Key Vault - Secrets Rotation"]
+            AUDIT["P0 - Audit Logs - Data Access Tracking"]
+        end
+
+        subgraph NorthStar["North Star Metrics Tracking"]
+            T1["P0 - Tier 1 - Daily Habit - 4 Meaningful Sessions per Day"]
+            T2["P0 - Tier 2 - Real-Life Activations per User per Week"]
+            T3["P3 - Tier 3 - DAU/MAU, Retention D1/D7/D30, NPS"]
+        end
+    end
+
+    MON --> APPINS
+    MON --> LOGS
+    LOGS --> DASH
+    DASH --> T1
+    DASH --> T2
+    DASH --> T3
+    PIPELINE --> AKS_DEPLOY
+    PIPELINE --> IaC
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style MON fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style APPINS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LOGS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style PIPELINE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style AKS_DEPLOY fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style IaC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style POLICY fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style DEFENDER fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style KEYVAULT fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style AUDIT fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style T1 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style T2 fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style DASH fill:#e8a020,color:#fff,stroke:#b87a10
+    style T3 fill:#9b59b6,color:#fff,stroke:#7d3c98

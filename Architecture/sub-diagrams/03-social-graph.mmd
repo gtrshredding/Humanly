@@ -1,0 +1,67 @@
+graph TB
+    subgraph SocialGraph["P0 - Social Graph Engine - AKS"]
+        SS["P0 - Social Graph Service"]
+        SPH["P0 - Sphere Service - Community Definition"]
+
+        subgraph GraphOps["Graph Operations"]
+            FoF["P0 - Friends of Friends Traversal"]
+            BRIDGE["P0 - Community Bridge Detection"]
+            WEAK["P0 - Weak Tie Identification"]
+            CLUSTER["P0 - Cluster and Sphere Discovery"]
+            CROSS["P0 - Cross-Sphere Interconnection"]
+        end
+
+        subgraph SphereTypes["P0 - Sphere Ontology"]
+            CHURCH["P0 - Church and Faith"]
+            GYM["P0 - Gym and Sports"]
+            COWORK["P0 - Coworking Space"]
+            HOOD["P0 - Neighborhood"]
+            UNI["P0 - University"]
+            HOTEL["P0 - Hotel and Hostel"]
+            COMPANY["P0 - Company"]
+        end
+    end
+
+    subgraph DataStore["P0 - Data"]
+        COSMOS_GRAPH["P0 - Cosmos DB Gremlin API - Social Graph"]
+        COSMOS_DOC["P0 - Cosmos DB Core API - Sphere Metadata"]
+    end
+
+    SS --> GraphOps
+    SPH --> SphereTypes
+    SS --> COSMOS_GRAPH
+    SPH --> COSMOS_DOC
+    FoF --> COSMOS_GRAPH
+    BRIDGE --> COSMOS_GRAPH
+    WEAK --> COSMOS_GRAPH
+    CLUSTER --> COSMOS_GRAPH
+    CROSS --> COSMOS_GRAPH
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style SS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style SPH fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style FoF fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style BRIDGE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style WEAK fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CLUSTER fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CROSS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COSMOS_GRAPH fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COSMOS_DOC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CHURCH fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style GYM fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COWORK fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style HOOD fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style UNI fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style HOTEL fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style COMPANY fill:#1a7a3c,color:#fff,stroke:#0f5c2c

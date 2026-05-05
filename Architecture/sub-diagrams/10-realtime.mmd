@@ -1,0 +1,72 @@
+graph TB
+    subgraph Realtime["Real-Time and Messaging Infrastructure"]
+
+        subgraph Ingest["P0 - Event Ingestion"]
+            EH["P0 - Azure Event Hubs - High-throughput Behavioral Stream"]
+            EH_CI["P0 - Check-in Events"]
+            EH_LOC["P0 - Location Updates"]
+            EH_SOCIAL["P0 - Social Interactions"]
+        end
+
+        subgraph Processing["P0 - Stream Processing"]
+            ASA["P0 - Azure Stream Analytics"]
+            AGG["P0 - Heatmap Aggregation - Privacy Threshold Enforced"]
+            GEO_CLUSTER["P0 - Geo-clustering - Min User Threshold"]
+            ANOMALY["P1 - Anomaly Detection - Safety Signals"]
+        end
+
+        subgraph Push["P0 - Real-time Push"]
+            SIGNALR["P0 - Azure SignalR Service"]
+            MAP_UPD["P0 - Live Map Updates"]
+            PRESENCE_UPD["P0 - Presence Updates"]
+            NOTIF["P1 - Real-time Notifications and Nudges"]
+        end
+
+        subgraph Async["Async Service Messaging"]
+            SB["P0 - Azure Service Bus"]
+            NS["P1 - Notification Service"]
+            RS["P2 - Reward Service - Badge Triggers"]
+        end
+    end
+
+    EH_CI --> EH
+    EH_LOC --> EH
+    EH_SOCIAL --> EH
+    EH --> ASA
+    ASA --> AGG
+    ASA --> GEO_CLUSTER
+    ASA --> ANOMALY
+    AGG --> SIGNALR
+    SIGNALR --> MAP_UPD
+    SIGNALR --> PRESENCE_UPD
+    SIGNALR --> NOTIF
+    SB --> NS
+    SB --> RS
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style EH fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style EH_CI fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style EH_LOC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style EH_SOCIAL fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style ASA fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style AGG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style GEO_CLUSTER fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style SIGNALR fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style MAP_UPD fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style PRESENCE_UPD fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style SB fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style ANOMALY fill:#e8a020,color:#fff,stroke:#b87a10
+    style NOTIF fill:#e8a020,color:#fff,stroke:#b87a10
+    style NS fill:#e8a020,color:#fff,stroke:#b87a10
+    style RS fill:#9b59b6,color:#fff,stroke:#7d3c98

@@ -1,0 +1,149 @@
+{
+  "version": "1.0",
+  "description": "Sphere definitions representing customer preference clusters. A customer may belong to one or many spheres.",
+  "spheres": [
+
+    {
+      "id": "SPHERE_OUTDOOR",
+      "name": "Outdoor Adventurer",
+      "description": "Customers who love nature, physical outdoor activities, and exploration.",
+      "color": "#2E7D32",
+      "icon": "🏕️",
+      "matching_rules": {
+        "hobbies":        ["Hiking", "Cycling", "Rock Climbing", "Kayaking", "Fishing", "Foraging", "Birdwatching", "Surfing", "Skiing", "Paragliding", "Skydiving"],
+        "personalities":  ["Adventurous", "Energetic", "Independent"],
+        "min_hobby_hits": 1
+      },
+      "event_type_affinity": ["Hiking Trip", "Cycling Tour", "5K Run", "Marathon", "Scavenger Hunt", "Ghost Tour", "Sunset Cruise"]
+    },
+
+    {
+      "id": "SPHERE_WELLNESS",
+      "name": "Wellness & Mindfulness",
+      "description": "Customers focused on mental and physical wellbeing, balance, and self-care.",
+      "color": "#7B1FA2",
+      "icon": "🧘",
+      "matching_rules": {
+        "hobbies":        ["Yoga", "Meditation", "Running", "Swimming", "Weightlifting", "Martial Arts"],
+        "personalities":  ["Calm", "Gentle", "Sensitive", "Thoughtful", "Reserved"],
+        "min_hobby_hits": 1
+      },
+      "event_type_affinity": ["Yoga Class", "Meditation Session", "Fitness Bootcamp", "5K Run", "Marathon"]
+    },
+
+    {
+      "id": "SPHERE_CREATIVE",
+      "name": "Creative & Artistic",
+      "description": "Customers driven by artistic expression, craftsmanship, and creative hobbies.",
+      "color": "#E65100",
+      "icon": "🎨",
+      "matching_rules": {
+        "hobbies":        ["Painting", "Drawing", "Sculpting", "Pottery", "Photography", "Writing", "Calligraphy", "Origami", "Knitting", "Woodworking", "Scrapbooking", "Candle Making"],
+        "personalities":  ["Creative", "Sensitive", "Thoughtful", "Introverted"],
+        "min_hobby_hits": 1
+      },
+      "event_type_affinity": ["Painting Class", "Pottery Workshop", "Art Exhibition", "Photography Walk", "Craft Fair", "Open Mic Night"]
+    },
+
+    {
+      "id": "SPHERE_FOODIE",
+      "name": "Food & Drink Enthusiast",
+      "description": "Customers who are passionate about food, cooking, wine, and culinary experiences.",
+      "color": "#BF360C",
+      "icon": "🍷",
+      "matching_rules": {
+        "hobbies":        ["Cooking", "Baking", "Wine Tasting", "Gardening", "Foraging", "Beekeeping"],
+        "personalities":  ["Sociable", "Curious", "Laid-back", "Humorous"],
+        "min_hobby_hits": 1
+      },
+      "event_type_affinity": ["Cooking Class", "Food Festival", "Wine Tasting", "Beer Festival", "Farmers Market", "Farmers Brunch"]
+    },
+
+    {
+      "id": "SPHERE_SOCIAL",
+      "name": "Social Butterfly",
+      "description": "Customers who thrive in social settings, enjoy meeting people, and love nightlife.",
+      "color": "#F57F17",
+      "icon": "🦋",
+      "matching_rules": {
+        "hobbies":        ["Dancing", "Music", "Gaming", "Board Games"],
+        "personalities":  ["Extroverted", "Sociable", "Spontaneous", "Humorous", "Confident"],
+        "min_hobby_hits": 0,
+        "min_personality_hits": 2
+      },
+      "event_type_affinity": ["Rooftop Party", "Karaoke Night", "Speed Dating", "Singles Mixer", "Comedy Night", "Trivia Night", "Concert", "Beer Festival"]
+    },
+
+    {
+      "id": "SPHERE_INTELLECTUAL",
+      "name": "Intellectual & Curious",
+      "description": "Customers who love learning, deep thinking, reading, and intellectual discourse.",
+      "color": "#1565C0",
+      "icon": "📚",
+      "matching_rules": {
+        "hobbies":        ["Reading", "Writing", "Astronomy", "Podcasting", "Coding", "Journaling"],
+        "personalities":  ["Analytical", "Curious", "Thoughtful", "Idealistic", "Pragmatic"],
+        "min_hobby_hits": 1
+      },
+      "event_type_affinity": ["Book Club", "Tech Meetup", "Hackathon", "Startup Pitch Night", "Language Exchange", "Trivia Night"]
+    },
+
+    {
+      "id": "SPHERE_TECH",
+      "name": "Tech & Innovation",
+      "description": "Customers interested in technology, startups, coding, and digital culture.",
+      "color": "#006064",
+      "icon": "💻",
+      "matching_rules": {
+        "hobbies":        ["Coding", "Gaming", "Podcasting", "Astronomy"],
+        "personalities":  ["Analytical", "Ambitious", "Pragmatic", "Curious"],
+        "min_hobby_hits": 1
+      },
+      "event_type_affinity": ["Hackathon", "Tech Meetup", "Startup Pitch Night", "Game Night", "Board Game Cafe"]
+    },
+
+    {
+      "id": "SPHERE_COMMUNITY",
+      "name": "Community & Purpose",
+      "description": "Customers motivated by giving back, social causes, and community connection.",
+      "color": "#558B2F",
+      "icon": "🤝",
+      "matching_rules": {
+        "hobbies":        ["Volunteering", "Gardening", "Beekeeping", "Foraging"],
+        "personalities":  ["Compassionate", "Empathetic", "Idealistic", "Cooperative", "Humble"],
+        "min_hobby_hits": 0,
+        "min_personality_hits": 2
+      },
+      "event_type_affinity": ["Volunteer Day", "Charity Gala", "Cultural Festival", "Farmers Market", "Language Exchange"]
+    },
+
+    {
+      "id": "SPHERE_SPORTS",
+      "name": "Sports & Competition",
+      "description": "Customers who are passionate about sports, fitness, and competitive activities.",
+      "color": "#D32F2F",
+      "icon": "🏆",
+      "matching_rules": {
+        "hobbies":        ["Basketball", "Soccer", "Tennis", "Golf", "Archery", "Martial Arts", "Weightlifting", "Running", "Cycling", "Swimming", "Surfing", "Skiing"],
+        "personalities":  ["Competitive", "Energetic", "Assertive", "Ambitious"],
+        "min_hobby_hits": 1
+      },
+      "event_type_affinity": ["Sports Watch Party", "Marathon", "5K Run", "Fitness Bootcamp", "Cycling Tour"]
+    },
+
+    {
+      "id": "SPHERE_CULTURE",
+      "name": "Culture & Travel",
+      "description": "Customers who love exploring cultures, traveling, music, and diverse experiences.",
+      "color": "#4527A0",
+      "icon": "🌍",
+      "matching_rules": {
+        "hobbies":        ["Traveling", "Music", "Dancing", "Photography", "Writing"],
+        "personalities":  ["Adventurous", "Curious", "Optimistic", "Sociable", "Open-minded"],
+        "min_hobby_hits": 1
+      },
+      "event_type_affinity": ["Cultural Festival", "Street Fair", "Jazz Night", "Concert", "Ghost Tour", "Sunset Cruise", "Holiday Market"]
+    }
+
+  ]
+}

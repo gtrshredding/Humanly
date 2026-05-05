@@ -1,0 +1,60 @@
+graph TB
+    subgraph Safety["Safety, Privacy and Trust Engine - AKS"]
+
+        subgraph TrustScore["P0 - Trust Score Engine"]
+            TS["P0 - Trust Score Service"]
+            BEHAVIORAL["P0 - Behavioral Signals - Showed Up, Verified, Active"]
+            ASYMMETRIC["P0 - Asymmetric - Used by System, Never Public"]
+            FEEDBACK["P0 - Binary Post-interaction Feedback"]
+            PROGRESSIVE["P0 - Progressive Unlocking - Maps to Verification Levels"]
+        end
+
+        subgraph Moderation["P1 - Moderation - Minimal and Community-driven"]
+            AI_MOD["P1 - Azure AI Services - Content Moderation"]
+            COMMUNITY_MOD["P1 - Community Leader Moderation"]
+            SPAM["P1 - Spam and Scam Detection"]
+            REPORT["P1 - Anonymous Reporting System"]
+        end
+
+        subgraph Privacy["P0 - Privacy and Data Compliance"]
+            GDPR["P0 - GDPR and CCPA Compliance - Azure Policy"]
+            CONSENT["P0 - Granular Consent Management"]
+            PORTABILITY["P0 - Data Portability - Export Anytime"]
+            TRANSPARENCY["P0 - Transparency Dashboard - What Data, How Used"]
+            EDGE_PROC["P0 - Edge Processing - Proximity on Device"]
+            ENCRYPT["P0 - Encryption - E2E Messages, At-rest Personal Data"]
+        end
+    end
+
+    TS --> BEHAVIORAL
+    TS --> ASYMMETRIC
+    TS --> FEEDBACK
+    TS --> PROGRESSIVE
+
+    subgraph Legend["Legend"]
+        LG["P0 - Must Have"]
+        LO["P1 - Should Have"]
+        LP["P2/P3 - Future"]
+        LB["Azure Infrastructure"]
+    end
+
+    style LG fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style LO fill:#e8a020,color:#fff,stroke:#b87a10
+    style LP fill:#9b59b6,color:#fff,stroke:#7d3c98
+    style LB fill:#0078d4,color:#fff,stroke:#005a9e
+
+    style TS fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style BEHAVIORAL fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style ASYMMETRIC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style FEEDBACK fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style PROGRESSIVE fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style GDPR fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style CONSENT fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style PORTABILITY fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style TRANSPARENCY fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style EDGE_PROC fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style ENCRYPT fill:#1a7a3c,color:#fff,stroke:#0f5c2c
+    style AI_MOD fill:#e8a020,color:#fff,stroke:#b87a10
+    style COMMUNITY_MOD fill:#e8a020,color:#fff,stroke:#b87a10
+    style SPAM fill:#e8a020,color:#fff,stroke:#b87a10
+    style REPORT fill:#e8a020,color:#fff,stroke:#b87a10
