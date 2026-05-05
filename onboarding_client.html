@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humanly Onboarding</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 700px;
+            height: 80vh;
+            max-height: 800px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 28px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 15px;
+            opacity: 0.95;
+        }
+
+        .status {
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 13px;
+            font-weight: 500;
+            color: #666;
+            background: #f5f5f5;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .status.connected {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status.error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 24px;
+            background: #f9f9f9;
+        }
+
+        .message {
+            margin-bottom: 20px;
+            display: flex;
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .message.agent {
+            justify-content: flex-start;
+        }
+
+        .message.user {
+            justify-content: flex-end;
+        }
+
+        .message-content {
+            max-width: 75%;
+            padding: 14px 18px;
+            border-radius: 18px;
+            line-height: 1.6;
+            font-size: 15px;
+            word-wrap: break-word;
+        }
+
+        .message.agent .message-content {
+            background: white;
+            color: #2c3e50;
+            border-bottom-left-radius: 4px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .message.user .message-content {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-bottom-right-radius: 4px;
+            box-shadow: 0 2px 10px rgba(102, 126, 234, 0.3);
+        }
+
+        .input-area {
+            padding: 20px 24px;
+            background: white;
+            border-top: 1px solid #e5e5e5;
+            display: flex;
+            gap: 12px;
+        }
+
+        #messageInput {
+            flex: 1;
+            padding: 14px 20px;
+            border: 2px solid #e5e5e5;
+            border-radius: 28px;
+            font-size: 15px;
+            outline: none;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        #messageInput:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        button {
+            padding: 14px 28px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 28px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+        }
+
+        button:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            box-shadow: none;
+            transform: none;
+        }
+
+        .profile-card {
+            background: white;
+            padding: 24px;
+            border-radius: 16px;
+            margin: 16px 0;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+            border: 2px solid #667eea;
+        }
+
+        .profile-card h3 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .profile-field {
+            margin-bottom: 14px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .profile-field strong {
+            color: #2c3e50;
+            display: inline-block;
+            width: 150px;
+            font-weight: 600;
+        }
+
+        .profile-field span {
+            color: #555;
+        }
+
+        .config-panel {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: white;
+            padding: 16px;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+            font-size: 13px;
+            max-width: 250px;
+        }
+
+        .config-panel label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .config-panel input {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .config-panel button {
+            width: 100%;
+            padding: 10px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+            .config-panel {
+                position: static;
+                margin: 20px;
+                max-width: none;
+            }
+
+            .container {
+                height: 90vh;
+            }
+
+            .message-content {
+                max-width: 85%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="config-panel">
+        <label for="wsUrl">WebSocket URL:</label>
+        <input 
+            type="text" 
+            id="wsUrl" 
+            value="ws://localhost:8000/ws/onboard"
+            placeholder="ws://localhost:8000/ws/onboard"
+        />
+        <button onclick="connect()">Connect</button>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🌟 Welcome to Humanly</h1>
+            <p>Let's get to know you — this will only take a few minutes</p>
+        </div>
+        <div id="status" class="status">Not connected</div>
+        <div id="messages" class="messages"></div>
+        <div class="input-area">
+            <input 
+                type="text" 
+                id="messageInput" 
+                placeholder="Type your message..."
+                disabled
+            />
+            <button id="sendBtn" disabled>Send</button>
+        </div>
+    </div>
+
+    <script>
+        const messagesDiv = document.getElementById('messages');
+        const statusDiv = document.getElementById('status');
+        const input = document.getElementById('messageInput');
+        const sendBtn = document.getElementById('sendBtn');
+        const wsUrlInput = document.getElementById('wsUrl');
+        
+        let ws = null;
+        let isComplete = false;
+
+        function connect() {
+            const wsUrl = wsUrlInput.value.trim();
+            if (!wsUrl) {
+                alert('Please enter a WebSocket URL');
+                return;
+            }
+
+            if (ws && ws.readyState === WebSocket.OPEN) {
+                ws.close();
+            }
+
+            statusDiv.textContent = 'Connecting...';
+            statusDiv.className = 'status';
+            
+            ws = new WebSocket(wsUrl);
+            
+            ws.onopen = () => {
+                statusDiv.textContent = '✓ Connected';
+                statusDiv.className = 'status connected';
+                input.disabled = false;
+                sendBtn.disabled = false;
+                input.focus();
+                console.log('WebSocket connected');
+            };
+            
+            ws.onmessage = (event) => {
+                const data = JSON.parse(event.data);
+                console.log('Received:', data);
+                
+                if (data.type === 'message') {
+                    addMessage('agent', data.content);
+                } else if (data.type === 'complete') {
+                    isComplete = true;
+                    addMessage('agent', '✅ Your profile is complete!');
+                    displayProfile(data.customer_id, data.profile);
+                    input.disabled = true;
+                    sendBtn.disabled = true;
+                    statusDiv.textContent = `✓ Profile saved: ${data.customer_id}`;
+                    statusDiv.className = 'status connected';
+                } else if (data.type === 'error') {
+                    addMessage('agent', `⚠️ ${data.message}`);
+                    statusDiv.textContent = '⚠ Error occurred';
+                    statusDiv.className = 'status error';
+                }
+            };
+            
+            ws.onerror = (error) => {
+                console.error('WebSocket error:', error);
+                statusDiv.textContent = '✗ Connection error';
+                statusDiv.className = 'status error';
+            };
+            
+            ws.onclose = () => {
+                console.log('WebSocket closed');
+                if (!isComplete) {
+                    statusDiv.textContent = '✗ Disconnected';
+                    statusDiv.className = 'status error';
+                    input.disabled = true;
+                    sendBtn.disabled = true;
+                }
+            };
+        }
+        
+        function addMessage(sender, content) {
+            const msgDiv = document.createElement('div');
+            msgDiv.className = `message ${sender}`;
+            
+            const contentDiv = document.createElement('div');
+            contentDiv.className = 'message-content';
+            contentDiv.textContent = content;
+            
+            msgDiv.appendChild(contentDiv);
+            messagesDiv.appendChild(msgDiv);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+        
+        function sendMessage() {
+            const text = input.value.trim();
+            if (!text || !ws || ws.readyState !== WebSocket.OPEN) return;
+            
+            addMessage('user', text);
+            ws.send(JSON.stringify({ type: 'message', content: text }));
+            input.value = '';
+            input.focus();
+        }
+        
+        function displayProfile(customerId, profile) {
+            const card = document.createElement('div');
+            card.className = 'profile-card';
+            
+            let html = `<h3>✓ Profile Created: ${customerId}</h3>`;
+            
+            const fields = [
+                ['Name', profile.name],
+                ['Location', `${profile.city || ''}, ${profile.state || ''}`],
+                ['Age', profile.age],
+                ['Gender', profile.gender],
+                ['Marital Status', profile.marital_status],
+                ['Hobbies', profile.hobbies],
+                ['Personality', profile.personalities],
+                ['Spheres', profile.spheres],
+                ['Group Preference', profile.group_size_preference],
+                ['Spontaneity', profile.spontaneity],
+                ['Life Stage', profile.life_stage],
+                ['Social Wishes', profile.social_wishes],
+                ['Social Goal', profile.social_goal],
+                ['Why Humanly', profile.what_brought_them],
+            ];
+            
+            fields.forEach(([label, value]) => {
+                if (value) {
+                    html += `<div class="profile-field"><strong>${label}:</strong> <span>${value}</span></div>`;
+                }
+            });
+            
+            card.innerHTML = html;
+            messagesDiv.appendChild(card);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+        
+        sendBtn.addEventListener('click', sendMessage);
+        input.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') sendMessage();
+        });
+        
+        // Auto-connect on load if default URL is present
+        if (wsUrlInput.value) {
+            connect();
+        }
+    </script>
+</body>
+</html>
