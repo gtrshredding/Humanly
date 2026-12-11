@@ -35,178 +35,43 @@ API
     {"type": "error", "message": "<error description>"}
 """
 
-import os
-import csv
 import json
 import uuid
 import argparse
-from datetime import datetime
-from pathlib import Path
 from typing import Optional
 
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import HTMLResponse
-from dotenv import load_dotenv
 
-load_dotenv()
-
-# ─────────────────────────────────────────────────────────────────────────────
-# LLM Client
-# ─────────────────────────────────────────────────────────────────────────────
-
-class LLMClient:
-    """Thin wrapper that works with either OpenAI or Anthropic."""
-
-    def __init__(self, provider: str = "auto"):
-        self.provider = self._resolve_provider(provider)
-        self.model    = self._resolve_model()
-        self.client   = self._build_client()
-
-    def _resolve_provider(self, provider: str) -> str:
-        if provider != "auto":
-            return provider
-        if os.getenv("OPENAI_API_KEY"):
-            return "openai"
-        if os.getenv("ANTHROPIC_API_KEY"):
-            return "anthropic"
-        raise EnvironmentError(
-            "No API key found. Set OPENAI_API_KEY or ANTHROPIC_API_KEY in your .env file."
-        )
-
-    def _resolve_model(self) -> str:
-        if self.provider == "openai":
-            return os.getenv("OPENAI_MODEL", "gpt-4o")
-        return os.getenv("ANTHROPIC_MODEL", "claude-3-5-sonnet-20241022")
-
-    def _build_client(self):
-        if self.provider == "openai":
-            key = os.getenv("OPENAI_API_KEY")
-            if not key:
-                raise EnvironmentError("OPENAI_API_KEY is not set.")
-            from openai import OpenAI
-            return OpenAI(api_key=key)
-        else:
-            key = os.getenv("ANTHROPIC_API_KEY")
-            if not key:
-                raise EnvironmentError("ANTHROPIC_API_KEY is not set.")
-            import anthropic
-            return anthropic.Anthropic(api_key=key)
-
-    def chat(self, system: str, messages: list[dict]) -> str:
-        """Send a multi-turn conversation and return the assistant's reply."""
-        if self.provider == "openai":
-            response = self.client.chat.completions.create(
-                model=self.model,
-                temperature=0.7,
-                messages=[{"role": "system", "content": system}] + messages,
-            )
-            return response.choices[0].message.content.strip()
-        else:
-            response = self.client.messages.create(
-                model=self.model,
-                max_tokens=1024,
-                temperature=0.7,
-                system=system,
-                messages=messages,
-            )
-            return response.content[0].text.strip()
-
+# Import from the interactive onboarding agent
+from onboarding_agent_interactive import (
+    LLMClient,
+    ONBOARDING_SYSTEM,
+    EXTRACTION_SYSTEM,
+    save_customer,
+)
 
 # ─────────────────────────────────────────────────────────────────────────────
-# System prompts
+# Configuration
 # ─────────────────────────────────────────────────────────────────────────────
-
-ONBOARDING_SYSTEM = """
-You are Humanly's onboarding companion — warm, curious, and concise.
-Humanly is a social platform that helps people meet and connect in real life
-across communities, events, places, and cities.
-
-Your job is to guide a new user through a short, friendly onboarding conversation
-and collect the information listed below. Keep it feeling like a natural chat,
-not a form. Ask one or two things at a time. Be encouraging and brief.
-
-INFORMATION TO COLLECT (in roughly this order):
-  Phase 1 — Spark
-    • First name
-    • City and state they live in
-    • What brought them to Humanly (e.g., new to the city, want to meet people, find events)
-
-  Phase 2 — Identity Sketch
-    • Age (or birth year — you can infer)
-    • Gender
-    • Primary spheres / communities they belong to or want to join
-      (e.g., church, gym, coworking, neighborhood, university, sports club, etc.)
-    • 3–5 hobbies or interests (be specific — not just "sports" but "rock climbing")
-    • Relationship / marital status (single, in a relationship, married, divorced, etc.)
-
-  Phase 3 — Social Style
-    • Personality vibe — pick 1–3 words that feel true
-      (e.g., introverted, adventurous, creative, laid-back, ambitious, spontaneous…)
-    • Preferred group size for social activities (1-on-1, small group 3–8, large gatherings)
-    • Spontaneity level (loves last-minute plans vs. prefers to plan ahead)
-
-  Phase 4 — Life Context
-    • Current life stage (e.g., student, new to city, working professional, parent, retired)
-    • What kind of social life they wish they had more of
-      (e.g., more outdoor adventures, deeper friendships, professional networking, fun events)
-    • One social goal for the next 3 months
-
-  Phase 5 — Wrap-Up
-    • Confirm the summary you've built and ask if anything is missing or wrong.
-    • Thank them warmly and tell them their profile is ready.
-
-RULES:
-- Keep each message SHORT (2–4 sentences max).
-- Never ask more than 2 questions at once.
-- If the user gives a vague answer, gently probe once for specifics.
-- Infer what you can (e.g., if they say "I'm 28", record age as 28).
-- Stay warm, human, and encouraging throughout.
-- When you have enough information, move to the next phase naturally.
-- Do NOT output JSON during the conversation — only natural language.
-""".strip()
-
-EXTRACTION_SYSTEM = """
-You are a data extraction assistant. Given a completed onboarding conversation,
-extract the user's profile into a JSON object.
-
-Return ONLY valid JSON — no markdown, no extra text.
-
-Schema:
-{
-  "name": "<first name or full name if given>",
-  "city": "<city>",
-  "state": "<2-letter US state code, or country if outside US>",
-  "age": <integer or null>,
-  "gender": "<Male | Female | Non-binary | Prefer not to say | null>",
-  "birthday": "<YYYY-MM-DD if calculable from age, else null>",
-  "hobbies": "<comma-separated list of hobbies/interests>",
-  "personalities": "<comma-separated personality traits>",
-  "marital_status": "<Single | Married | Divorced | In a Relationship | Separated | Widowed | null>",
-  "spheres": "<comma-separated list of communities/spheres>",
-  "group_size_preference": "<1-on-1 | Small group | Large gatherings | Mixed>",
-  "spontaneity": "<Spontaneous | Planner | Mixed>",
-  "life_stage": "<e.g., Student | New to city | Working professional | Parent | Retired | Other>",
-  "social_wishes": "<what kind of social life they want more of>",
-  "social_goal": "<their 3-month social goal>",
-  "what_brought_them": "<why they joined Humanly>"
-}
-
-If a field was not mentioned, use null.
-For age: if the user gave their birth year, calculate age as of today (2026).
-For birthday: if only age is known, estimate as YYYY-01-01 where YYYY = 2026 - age.
-For state: if the user mentioned a city but not a state, infer the state if obvious.
-""".strip()
 
 DONE_SIGNALS = [
-    "profile is ready", "all set", "you're all set", "welcome to humanly",
-    "onboarding is complete", "good to go", "ready to go", "see you inside",
-    "let's get started", "you're in", "you are in",
+    "you're all set", "you are all set",
+    "welcome to humanly", "profile is ready",
+    "good to go", "you're good to go", "you are good to go",
+    "see you inside", "see you out there",
+    "you're in", "you are in",
+    "onboarding is complete", "all set",
+    "let's get you out there", "let's get started",
+    "ready to explore", "ready to go",
 ]
+
+OUTPUT_CSV = "onboarded_customers.csv"
 
 
 # ─────────────────────────────────────────────────────────────────────────────
-# Profile extraction & storage
+# Profile extraction
 # ─────────────────────────────────────────────────────────────────────────────
 
 def extract_profile(llm: LLMClient, conversation: list[dict]) -> Optional[dict]:
@@ -225,59 +90,6 @@ def extract_profile(llm: LLMClient, conversation: list[dict]) -> Optional[dict]:
     except Exception as e:
         print(f"Profile extraction error: {e}")
         return None
-
-
-def next_customer_id(output_path: str) -> str:
-    """Generate the next sequential CUST-XXXXX id."""
-    path = Path(output_path)
-    if not path.exists():
-        return "CUST-00001"
-    
-    with open(path, encoding="utf-8") as f:
-        rows = list(csv.DictReader(f))
-    
-    if not rows:
-        return "CUST-00001"
-    
-    max_num = 0
-    for row in rows:
-        cid = row.get("customer_id", "")
-        if cid.startswith("CUST-"):
-            try:
-                num = int(cid.split("-")[1])
-                max_num = max(max_num, num)
-            except ValueError:
-                pass
-    
-    return f"CUST-{max_num + 1:05d}"
-
-
-CSV_FIELDS = [
-    "customer_id", "name", "gender", "birthday", "age",
-    "hobbies", "personalities", "marital_status",
-    "city", "state",
-    "spheres", "group_size_preference", "spontaneity",
-    "life_stage", "social_wishes", "social_goal", "what_brought_them",
-    "onboarded_at",
-]
-
-
-def save_customer(profile: dict, output_path: str) -> str:
-    """Save customer profile to CSV. Returns customer_id."""
-    path = Path(output_path)
-    write_header = not path.exists() or path.stat().st_size == 0
-    
-    customer_id = next_customer_id(output_path)
-    profile["customer_id"] = customer_id
-    profile["onboarded_at"] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    
-    with open(path, "a", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=CSV_FIELDS, extrasaction="ignore")
-        if write_header:
-            writer.writeheader()
-        writer.writerow(profile)
-    
-    return customer_id
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -348,14 +160,21 @@ async def onboard_websocket(websocket: WebSocket):
     
     conversation: list[dict] = []
     turn_count = 0
-    max_turns = 20
+    max_turns = 30  # Match interactive agent's generous cap
     
     try:
-        # Send opening message
+        # Send opening message (using interactive agent's natural opening)
         opening = llm_client.chat(ONBOARDING_SYSTEM, [
-            {"role": "user", "content": "Hi, I'd like to join Humanly."}
+            {
+                "role": "user",
+                "content": (
+                    "[System: A new user just opened the Humanly app for the first time. "
+                    "Start the conversation — greet them and open naturally. "
+                    "Do not mention this system note.]"
+                ),
+            }
         ])
-        conversation.append({"role": "user", "content": "Hi, I'd like to join Humanly."})
+        # Don't add the system note to conversation history
         conversation.append({"role": "assistant", "content": opening})
         
         await websocket.send_json({

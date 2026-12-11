@@ -331,26 +331,37 @@ git push heroku main
 
 ## Architecture
 
+The service is built on top of `onboarding_agent_interactive.py`, which provides:
+- **LLMClient** — unified interface for OpenAI and Anthropic
+- **ONBOARDING_SYSTEM** — the interactive, conversational system prompt
+- **EXTRACTION_SYSTEM** — profile extraction from natural conversation
+- **save_customer()** — CSV storage with sequential customer IDs
+
+The WebSocket service wraps this with:
+- Real-time bidirectional communication
+- Session management
+- Error handling and reconnection
+- Built-in web UI
+
 ```
-┌─────────────┐         WebSocket          ┌──────────────────┐
-│   Client    │ ◄─────────────────────────► │  FastAPI Server  │
-│  (Browser)  │                              │                  │
-└─────────────┘                              │  ┌────────────┐  │
-                                             │  │ LLM Client │  │
-                                             │  └────────────┘  │
-                                             │        │         │
-                                             │        ▼         │
-                                             │  ┌────────────┐  │
-                                             │  │  Profile   │  │
-                                             │  │ Extractor  │  │
-                                             │  └────────────┘  │
-                                             │        │         │
-                                             └────────┼─────────┘
-                                                      ▼
-                                             ┌─────────────────┐
-                                             │ CSV Storage     │
-                                             │ (customers.csv) │
-                                             └─────────────────┘
+┌─────────────┐         WebSocket          ┌──────────────────────────────┐
+│   Client    │ ◄─────────────────────────► │  FastAPI Server              │
+│  (Browser)  │                              │                              │
+└─────────────┘                              │  ┌────────────────────────┐  │
+                                             │  │ onboarding_agent_      │  │
+                                             │  │ interactive.py         │  │
+                                             │  │                        │  │
+                                             │  │  • LLMClient           │  │
+                                             │  │  • System Prompts      │  │
+                                             │  │  • Profile Extraction  │  │
+                                             │  │  • CSV Storage         │  │
+                                             │  └────────────────────────┘  │
+                                             └──────────────┬───────────────┘
+                                                            ▼
+                                                   ┌─────────────────┐
+                                                   │ CSV Storage     │
+                                                   │ (customers.csv) │
+                                                   └─────────────────┘
 ```
 
 ---
